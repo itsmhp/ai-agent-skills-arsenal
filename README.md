@@ -1,75 +1,87 @@
 # AI Agent Skills Arsenal
 
-Gudang pusat **22 Agent Skills (`SKILL.md`)** lintas-AI untuk membangun **presentasi HTML interaktif satu file (*zero-dependency*)**, simulator aplikasi hidup (*live mini-simulators*), sistem desain UI/UX modern, dan diagram arsitektur HTML+SVG beranimasi.
+A cross-AI collection of **22 specialized Agent Skills (`SKILL.md`)** for building **self-contained, zero-dependency interactive HTML presentations**, live browser-native simulators, production UI/UX design systems, and animated HTML+SVG architecture diagrams.
 
-Dirancang agar langsung kompatibel dan bisa dipasang dalam **1 perintah** ke semua AI Coding & Desktop Agents:
+Designed for **one-command installation** across every major AI coding and desktop agent:
 - **Google Antigravity / Gemini CLI**
 - **Claude Code & Claude Desktop**
 - **ChatGPT / OpenAI Codex**
 - **Kiro IDE & KiroCrew**
-- **Cursor, Windsurf, GitHub Copilot, OpenCode, Cline, Roo**
+- **Cursor, Windsurf, GitHub Copilot, OpenCode, Cline, and Roo**
 
 ---
 
-## Quick Start (Pasang di PC Baru — Windows / macOS / Linux)
+## How Cross-AI Sync Works
 
-### 1. Clone Repository
+```mermaid
+flowchart LR
+    Repo["ai-agent-skills-arsenal\n(.agents/skills/ — 22 Skills)"] --> Installer["install-skills.py / .ps1 / .sh"]
+    Installer --> Universal["Universal Hub\n~/.agents/skills/\n(Cursor, Windsurf, Copilot, OpenCode)"]
+    Installer --> Antigravity["Google Antigravity\n~/.gemini/config/plugins/\nhtml-presentation-studio/"]
+    Installer --> Claude["Claude Code & Desktop\n~/.claude/skills/"]
+    Installer --> Codex["ChatGPT / OpenAI Codex\n~/.codex/skills/"]
+    Installer --> Kiro["Kiro IDE & KiroCrew\n~/.kiro/skills/ & ~/.kiro/crew/skills/"]
+```
+
+---
+
+## Quick Start (Windows / macOS / Linux)
+
+### 1. Clone the Repository
 ```bash
 git clone https://github.com/itsmhp/ai-agent-skills-arsenal.git
 cd ai-agent-skills-arsenal
 ```
 
-### 2. Jalankan Installer Global (1 Perintah)
+### 2. Run the Global Installer (One Command)
 
-* **Semua OS dengan Python 3 (Windows / macOS / Linux):**
+- **Windows / macOS / Linux (Python 3 — Recommended):**
   ```bash
   python install-skills.py
   ```
-* **Windows PowerShell (Tanpa Python sekalipun):**
+- **Windows PowerShell (Zero dependencies, no Python required):**
   ```powershell
   .\install-skills.ps1
   ```
-* **macOS / Linux (Bash):**
+- **macOS / Linux (Bash):**
   ```bash
   chmod +x install-skills.sh
   ./install-skills.sh
   ```
-* **Via `skills` CLI (`npx`) — Opsional:**
+- **Via `skills` CLI (`npx`) — Optional:**
   ```bash
   npx skills add itsmhp/ai-agent-skills-arsenal
   ```
 
-Setelah dijalankan, ke-22 skill langsung aktif secara **Global** di semua project dan folder pada PC tersebut!
+Once installed, all 22 skills are available **globally** across every project and workspace on your machine.
 
 ---
 
-## Opsi Perintah Lanjutan (`install-skills.py`)
+## Advanced Installer Options (`install-skills.py`)
 
 ```bash
-# Lihat daftar lengkap semua skill beserta deskripsinya
+# List all skills in the arsenal with descriptions
 python install-skills.py --list
 
-# Simulasi (preview) tanpa menulis file apa pun
+# Preview changes without writing any files
 python install-skills.py --dry-run
 
-# Pasang hanya skill tertentu
+# Install only specific skills
 python install-skills.py --only interactive-workshop-deck,frontend-slides,frontend-design
 
-# Pasang langsung ke dalam satu folder project spesifik (misal untuk repo tim)
+# Install directly into a specific team project repository
 python install-skills.py --project /path/to/my-team-project
 
-# Update semua skill di PC setelah git pull
+# Pull the latest updates and re-sync all local AI agents
 git pull
 python install-skills.py
 ```
 
 ---
 
-## Peta Lokasi Instalasi Lintas-AI
+## Supported AI Platforms & Target Paths
 
-Installer secara otomatis menyinkronkan skill ke direktori resmi masing-masing AI:
-
-| Platform AI | Lokasi Global | Lokasi Project (`--project`) |
+| AI Platform | Global Install Path | Project Install Path (`--project`) |
 | :--- | :--- | :--- |
 | **Google Antigravity** | `~/.gemini/config/plugins/html-presentation-studio/` | `.agents/skills/` + `AGENTS.md` |
 | **Claude (Code & Desktop)** | `~/.claude/skills/` | `.claude/skills/` + `CLAUDE.md` |
@@ -77,69 +89,82 @@ Installer secara otomatis menyinkronkan skill ke direktori resmi masing-masing A
 | **Kiro IDE & KiroCrew** | `~/.kiro/skills/` & `~/.kiro/crew/skills/`* | `.kiro/skills/` + `.kiro/steering/` |
 | **Universal (`skills.sh`)** *(Cursor, Windsurf, Copilot, Cline, OpenCode)* | `~/.agents/skills/` | `.agents/skills/` + `AGENTS.md` |
 
-*\*Catatan: Pada `~/.kiro/crew/skills/`, installer secara cerdas menjaga skill bawaan KiroCrew tetap utuh tanpa menimpanya.*
+*\*Note: For `~/.kiro/crew/skills/`, the installer preserves existing built-in KiroCrew skills by default unless `--force-crew` is explicitly passed.*
 
-> **Tips untuk ChatGPT Web (`chatgpt.com`) / Claude Web (`claude.ai`):**
-> Jika menggunakan versi browser cloud murni, unggah file `.agents/skills/interactive-workshop-deck/SKILL.md` beserta folder `references/`-nya ke dalam **Project Files / Project Knowledge**.
+> **Using ChatGPT Web (`chatgpt.com`) or Claude Web (`claude.ai`)?**
+> Upload `.agents/skills/interactive-workshop-deck/SKILL.md` along with the two files in its `references/` folder directly into **Project Files / Project Knowledge**.
 
 ---
 
-## Katalog 22 Skill di Dalam Arsenal
+## Presentation Authoring Pipeline
+
+```mermaid
+flowchart TD
+    Brief["Topic & Audience Brief"] --> Stage["1. Stage & Deck Engine\ninteractive-workshop-deck\nfrontend-slides / html-ppt-skill"]
+    Stage --> Design["2. Visual System & Tokens\nfrontend-design / ui-ux-pro-max\ndesign-system / theme-factory"]
+    Design --> Diagrams["3. Diagrams, SVG & Charts\nvisual-explainer / diagram-design\ndom-anchored-svg-connectors / evident-charts"]
+    Diagrams --> Motion["4. Motion Physics & Simulators\nliving-ui / living-ui-blocks\ngsap / explain-for"]
+    Motion --> Output["Single-File Interactive HTML Deck\n(1440x810 Auto-Scale, Light/Dark, Live Widgets)"]
+```
+
+---
+
+## Complete Catalog (22 Skills)
 
 ### 1. Flagship Interactive Presentation Engine
-| Skill | Fungsi Utama |
+| Skill | Primary Purpose |
 | :--- | :--- |
-| **`interactive-workshop-deck`** | **Skill Utama:** Kanvas `1440×810` (16:9) *auto-scaled* tanpa scroll internal, 14 zona warna CSS `color-mix()` (*Light/Dark/Auto*), *annotated screenshot hotspot tour* + popup `<dialog>` *region zoom*, *section rail* proporsional, *collapsible TOC*, *searchable copy-snippets drawer*, diagram kabel SVG animasi, dan *engine* simulator `Deck.W.*`. |
+| **`interactive-workshop-deck`** | **Core Engine:** Fixed `1440×810` (16:9) auto-scaled stage with zero internal scroll, 14 semantic CSS `color-mix()` zones (Light/Dark/Auto), annotated screenshot hotspot tours + `<dialog>` region zoom, proportional section rail, collapsible TOC, searchable copy-snippets drawer, animated HTML+SVG wire diagrams, and `Deck.W.*` live simulator lifecycle. |
 
 ### 2. HTML Slide Layouts & Deck Generators
-| Skill | Fungsi Utama |
+| Skill | Primary Purpose |
 | :--- | :--- |
-| **`frontend-slides`** | Presentasi HTML *single-file zero-dependency*, aturan ketat *16:9 viewport-fitting*, navigasi keyboard/touch, dan estetika *anti-AI-slop*. |
-| **`html-ppt-skill`** | Studio template layout slide beragam (*cover*, *hero opener*, *split code*, *grid cards*) dan transisi halus. |
-| **`html-presentations`** | Pembuatan slide HTML satu file berbasis Vanilla CSS/JS dan diagram SVG *inline*. |
-| **`slides`** | Strategi narasi slide, *copywriting* presentasi, komponen KPI/Chart, dan *design tokens* slide. |
+| **`frontend-slides`** | Single-file zero-dependency HTML presentations, strict 16:9 viewport-fitting rules, keyboard/touch navigation, and anti-AI-slop aesthetics. |
+| **`html-ppt-skill`** | Template-driven HTML slide studio with diverse layout archetypes (cover, hero opener, split code, card grids) and smooth transitions. |
+| **`html-presentations`** | Minimalist single-file HTML slide decks using vanilla CSS/JS and inline SVG diagrams. |
+| **`slides`** | Strategic presentation storytelling, copywriting formulas, KPI/Chart.js exhibits, and contextual slide design tokens. |
 
-### 3. UI/UX Design Systems, Typography & Visual Polish
-| Skill | Fungsi Utama |
+### 3. UI/UX Design Systems, Typography & Visual Craft
+| Skill | Primary Purpose |
 | :--- | :--- |
-| **`frontend-design`** | Standar desain antarmuka kelas produksi, komposisi tipografi tajam, warna kontekstual, dan *micro-interactions*. |
-| **`ui-ux-pro-max`** | *Design intelligence* lengkap: palet warna produk, pasangan font, aturan kontras *light/dark*, dan pedoman UX. |
-| **`design-system`** | Arsitektur *3-layer tokens* (`primitive → semantic → component`), skala jarak, dan spesifikasi komponen. |
-| **`theme-factory`** | *Toolkit* tema warna & tipografi siap pakai maupun pembuatan tema kustom untuk *deck* dan *artifacts*. |
-| **`frontend-design-workflow`** | Alur kerja *mockup-before-code*, pembuktian visual, dan evaluasi *zero-context usability*. |
-| **`canvas-design`** | Komposisi seni visual, poster, dan tata letak estetis berpresisi tinggi. |
-| **`web-artifacts-builder`** | Pembuatan aplikasi/artefak web interaktif multi-komponen yang kompleks. |
+| **`frontend-design`** | Production-grade aesthetic direction, expressive typography, intentional color hierarchy, and refined micro-interactions. |
+| **`ui-ux-pro-max`** | Comprehensive design intelligence: product palettes, font pairings, light/dark contrast rules, and UX guidelines. |
+| **`design-system`** | Three-layer token architecture (`primitive -> semantic -> component`), spacing scales, and component specifications. |
+| **`theme-factory`** | Ready-to-use visual themes and on-the-fly custom theme generation for decks, docs, and web artifacts. |
+| **`frontend-design-workflow`** | Mockup-before-code workflow, visual evidence verification, and fresh-user usability review. |
+| **`canvas-design`** | High-craft visual composition, poster-grade layouts, and typographic art direction. |
+| **`web-artifacts-builder`** | Building rich, multi-component interactive web artifacts when state complexity grows. |
 
 ### 4. Interactive Explainers, Architecture Diagrams, Connectors & Charts
-| Skill | Fungsi Utama |
+| Skill | Primary Purpose |
 | :--- | :--- |
-| **`visual-explainer`** | Mengubah konsep sistem, matriks perbandingan, dan arsitektur teknis menjadi halaman/slide HTML interaktif mandiri. |
-| **`diagram-design`** | Puluhan tipe diagram teknis (*architecture, swimlane, sequence, state machine, Sankey, Wardley, data flow*) dalam HTML/SVG. |
-| **`draw-better-svg`** | Perencanaan geometri, pembuatan, inspeksi visual, dan animasi vektor SVG *editable* yang rapi. |
-| **`dom-anchored-svg-connectors`** | Menghubungkan kartu/elemen HTML menggunakan garis/panah SVG berbasis ukuran `getBoundingClientRect()` asli agar tidak pernah meleset. |
-| **`data-visualization-master`** | Prinsip persepsi grafis (Cleveland & McGill, Tufte, Nature Methods) untuk grafik dan dashboard berkualitas publikasi. |
-| **`evident-charts`** | Pembuatan grafik penjelas (*explanatory charts*) dengan pengecekan deterministik atas *overlap*, *baseline*, dan palet warna. |
+| **`visual-explainer`** | Turns technical systems, architecture reviews, and comparison matrices into standalone interactive HTML explainers and decks. |
+| **`diagram-design`** | Branded architecture, swimlane, sequence, state machine, Sankey, Wardley, and data-flow diagrams in HTML/SVG. |
+| **`draw-better-svg`** | Geometry planning, clean editable vector authoring, visual inspection, and SVG animation techniques. |
+| **`dom-anchored-svg-connectors`** | Draws crisp SVG connectors anchored to measured DOM rects (`getBoundingClientRect()`) so lines never drift from boxes. |
+| **`data-visualization-master`** | Graphical perception principles (Cleveland & McGill, Tufte, Nature Methods) for publication-grade figures and dashboards. |
+| **`evident-charts`** | Explanatory chart design with deterministic checks for overlaps, baselines, dual axes, and accessible palettes. |
 
 ### 5. Motion Physics, Animation & Audience Calibration
-| Skill | Fungsi Utama |
+| Skill | Primary Purpose |
 | :--- | :--- |
-| **`living-ui`** | Aturan rasa gerak (*spring & exponential follow*), satu titik fokus visual, *idle tour*, aksesibilitas keyboard, dan `prefers-reduced-motion`. |
-| **`living-ui-blocks`** | Blok kode helper JS siap tempel (`loop`, `follow`, `spring`, dll.) pendamping `living-ui`. |
-| **`gsap`** | Referensi *tween*, *timeline*, *stagger*, *easing*, dan performa animasi berbasis transform. |
-| **`explain-for`** | Menyesuaikan kedalaman materi, kosakata, dan analogi untuk satu profil audiens spesifik (pemula, engineer, manajer, peserta workshop). |
+| **`living-ui`** | Time-based `requestAnimationFrame` motion feel (springs, exponential follow), single-focus highlighting, idle tours, and `prefers-reduced-motion`. |
+| **`living-ui-blocks`** | Copy-ready JS helper blocks (`loop`, `follow`, `spring`, etc.) paired with `living-ui`. |
+| **`gsap`** | Tween, timeline, stagger, easing, and transform-performance reference for choreographed animations. |
+| **`explain-for`** | Calibrates vocabulary, analogies, tone, and depth for a specific target audience (executives, engineers, beginners, workshop attendees). |
 
 ---
 
-## Contoh Prompt Siap Pakai
+## Example Prompt
 
-Setelah terpasang, cukup panggil AI favorit Anda di folder mana pun dengan prompt seperti:
+Once installed, open any workspace with your preferred AI agent and prompt:
 
-> *"Buatkan presentasi workshop HTML satu file tentang **[Topik Anda]** menggunakan skill `interactive-workshop-deck`, `frontend-design`, dan `dom-anchored-svg-connectors`. Gunakan kanvas 1440×810 dengan zona warna berbeda tiap bab, dark/light mode, diagram alur SVG beranimasi, popup detail (`data-pop`), drawer teks siap salin, serta minimal 2 simulator interaktif (`Deck.W.*`) agar peserta bisa mencoba skenario secara langsung."*
+> *"Build a self-contained single-file interactive HTML workshop presentation about **[Your Topic]** using `interactive-workshop-deck`, `frontend-design`, and `dom-anchored-svg-connectors`. Use a 1440×810 auto-scaled stage with distinct color zones per section, Light/Dark mode, animated SVG architecture diagrams, clickable detail popups (`data-pop`), a searchable copy-snippets drawer, and at least 2 stateful interactive mini-simulators (`Deck.W.*`)."*
 
 ---
 
-## Cara Menambah Skill Baru ke Arsenal
+## Adding New Skills to the Arsenal
 
-1. Buat atau salin folder skill baru ke `.agents/skills/<nama-skill>/SKILL.md` (pastikan *frontmatter* YAML memiliki `name: <nama-skill>` yang sama persis dengan nama foldernya, serta `description`).
-2. Jalankan `python install-skills.py` untuk menyebarkan skill baru tersebut ke semua AI di PC Anda.
-3. Commit & push ke GitHub agar siap di-`git pull` di PC lainnya!
+1. Create or copy a new skill folder into `.agents/skills/<skill-name>/SKILL.md` (ensure the YAML frontmatter has `name: <skill-name>` matching the folder name, plus a clear `description`).
+2. Run `python install-skills.py` to sync the new skill to all AI agents on your machine.
+3. Commit and push to GitHub so every other machine can sync with `git pull && python install-skills.py`.

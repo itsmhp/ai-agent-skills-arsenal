@@ -17,7 +17,7 @@ $RepoRoot = Split-Path -Parent $MyInvocation.MyCommand.Path
 $SkillsSrc = Join-Path $RepoRoot ".agents\skills"
 
 if (-not (Test-Path $SkillsSrc)) {
-  Write-Error "Folder .agents\skills tidak ditemukan di $RepoRoot"
+  Write-Error "Skills source folder not found: $SkillsSrc"
   exit 1
 }
 
@@ -47,13 +47,13 @@ function Sync-SkillsToTarget {
     Copy-Item -Path $sk.FullName -Destination $dest -Recurse -Force
     $synced++
   }
-  $note = if ($skipped -gt 0) { " ($skipped dipertahankan)" } else { "" }
-  Write-Host "  [OK] ${Label}: $synced skill dipasang$note" -ForegroundColor Green
+  $note = if ($skipped -gt 0) { " ($skipped existing preserved)" } else { "" }
+  Write-Host "  [OK] ${Label}: $synced skill(s) synced$note" -ForegroundColor Green
 }
 
 if ($ProjectPath -ne "") {
   $ResolvedProj = (Resolve-Path $ProjectPath).Path
-  Write-Host "Memasang $($SkillFolders.Count) skill ke project: $ResolvedProj`n" -ForegroundColor Cyan
+  Write-Host "Installing $($SkillFolders.Count) skill(s) into project: $ResolvedProj`n" -ForegroundColor Cyan
   Sync-SkillsToTarget -Label ".agents\skills" -TargetRoot (Join-Path $ResolvedProj ".agents\skills")
   Sync-SkillsToTarget -Label ".claude\skills" -TargetRoot (Join-Path $ResolvedProj ".claude\skills")
   Sync-SkillsToTarget -Label ".kiro\skills"   -TargetRoot (Join-Path $ResolvedProj ".kiro\skills")
@@ -67,7 +67,7 @@ if ($ProjectPath -ne "") {
     Copy-Item $AgentsMd (Join-Path $SteerDir "presentation-skills.md") -Force
   }
 } else {
-  Write-Host "Memasang $($SkillFolders.Count) skill secara GLOBAL untuk user: $env:USERPROFILE`n" -ForegroundColor Cyan
+  Write-Host "Installing $($SkillFolders.Count) skill(s) globally for user: $env:USERPROFILE`n" -ForegroundColor Cyan
   Sync-SkillsToTarget -Label "Universal (~/.agents/skills)"       -TargetRoot "$env:USERPROFILE\.agents\skills"
   Sync-SkillsToTarget -Label "Claude (~/.claude/skills)"          -TargetRoot "$env:USERPROFILE\.claude\skills"
   Sync-SkillsToTarget -Label "ChatGPT / Codex (~/.codex/skills)"  -TargetRoot "$env:USERPROFILE\.codex\skills"
@@ -85,10 +85,10 @@ if ($ProjectPath -ne "") {
   [System.IO.File]::WriteAllText("$AgyPlugin\plugin.json", $PluginJson, (New-Object System.Text.UTF8Encoding $false))
   Sync-SkillsToTarget -Label "Google Antigravity Plugin"          -TargetRoot "$AgyPlugin\skills"
 
-  # KiroCrew (jika ada di PC ini)
+  # KiroCrew (if installed on this machine)
   if (Test-Path "$env:USERPROFILE\.kiro\crew") {
     Sync-SkillsToTarget -Label "KiroCrew (~/.kiro/crew/skills)"   -TargetRoot "$env:USERPROFILE\.kiro\crew\skills" -PreserveExisting $true
   }
 }
 
-Write-Host "`nSelesai! Semua AI di PC ini siap menggunakan ke-$($SkillFolders.Count) skill." -ForegroundColor Cyan
+Write-Host "`nDone! All AI agents on this machine are ready to use the $($SkillFolders.Count) skills." -ForegroundColor Cyan
