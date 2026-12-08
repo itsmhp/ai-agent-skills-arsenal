@@ -1,0 +1,11 @@
+# Keep .agents/skills/ as the single source of truth in Git
+# Local junctions/mirrors for Claude and Kiro inside this repo are ignored to avoid 3x repo size
+.claude/skills
+.kiro/skills
+
+# OS & Python artifacts
+.DS_Store
+Thumbs.db
+Desktop.ini
+__pycache__/
+*.py[cod]
