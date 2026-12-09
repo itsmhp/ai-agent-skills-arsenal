@@ -1,0 +1,293 @@
+﻿{
+    "name":  "slide-writer",
+    "source":  "https://github.com/FeeiCN/slide-writer.git",
+    "commit":  "3c4524c4abb3310fdee106282d0a64f156fd4ff6",
+    "source_root":  "C:\\Users\\muham\\.agents\\presentation-sources\\slide-writer",
+    "entrypoint":  "SKILL.md",
+    "license":  "MIT",
+    "local_role":  "Narrative and business-slide composition; no startup updates",
+    "installed_at":  "2026-09-15T15:44:06.2069383+07:00",
+    "source_files":  [
+                         {
+                             "path":  ".gitignore",
+                             "sha256":  "d69f89edc762421f4361c9eb72489b9bd11f0e9a228cf980d4011e94d63dea31"
+                         },
+                         {
+                             "path":  "components.md",
+                             "sha256":  "c8f4ce26b87890e067154332dcb79e8e02136cd65427d463a04d0631f6a59e09"
+                         },
+                         {
+                             "path":  "icons.md",
+                             "sha256":  "baf37aeb08cc101cac654bed94d7f3d15de63c8b410fa00d7e09bab3f831607a"
+                         },
+                         {
+                             "path":  "LICENSE",
+                             "sha256":  "25ff0241953942c200c08b57229d4cb9a4c783f79d4df83c1ca8af4f62016bdf"
+                         },
+                         {
+                             "path":  "README.md",
+                             "sha256":  "e62f825d5d0839b1dd821618cfffb367abaecefe565fa44aa9a293bcfd24031b"
+                         },
+                         {
+                             "path":  "README.zh-CN.md",
+                             "sha256":  "a1df91d1c5aa7a56f1e802c93a08b532681e376afa3c1c3666f6b83a96634ecc"
+                         },
+                         {
+                             "path":  "SKILL.md",
+                             "sha256":  "ebc87908faa2f3bb536861e541552d0b0e7ad199956fe0782da6f68a3606a7c5"
+                         },
+                         {
+                             "path":  "template.html",
+                             "sha256":  "15f0eeeb57b4e4dd73860efa1e70ce6db8b7a690e53725adf5957f3df9b974d9"
+                         },
+                         {
+                             "path":  "TESTING.md",
+                             "sha256":  "0f3fe63d7a619b3208e7470f2a723aedf7c9d627e594b7ce6823c7dfbff853a2"
+                         },
+                         {
+                             "path":  ".claude/settings.local.json",
+                             "sha256":  "ef4d4aeaaae7f19b275c1e72bdc27d61d8cdd6785398d41b633f53ef926507cc"
+                         },
+                         {
+                             "path":  "examples/alibaba-ai-rollout.md",
+                             "sha256":  "2879b11ff68f0e690cb05e60087776a5504a21d9cecad090b7a0c8462b26efa6"
+                         },
+                         {
+                             "path":  "examples/alibaba-jack-ma.html",
+                             "sha256":  "4cd0cb03d565208ef2e62aa5bc595b1853b15344f63c660c558f48e95cbf56fc"
+                         },
+                         {
+                             "path":  "examples/alibaba-jack-ma.md",
+                             "sha256":  "357135fd8f1d23cca140eb97562b1bf48d981c6f51f547aad283c47b64635787"
+                         },
+                         {
+                             "path":  "examples/antgroup-eric.md",
+                             "sha256":  "62925ed0a0a2957676380a85b0d9abfecf370f8e79b14d20a47fe64b14583625"
+                         },
+                         {
+                             "path":  "examples/antgroup-quarterly-review.md",
+                             "sha256":  "0ef46523934f08467b228ae55d3a15684edc75118662b82269a488da8a9f6f49"
+                         },
+                         {
+                             "path":  "examples/bai-juyi-life.html",
+                             "sha256":  "2f8050221431d2d943c937600861c07acac555a1eedf81facc40683898a3f523"
+                         },
+                         {
+                             "path":  "examples/before-after.html",
+                             "sha256":  "9072ad0ddcab27be9ec3559a399c97a011997f11617471427f7fe55204072f4c"
+                         },
+                         {
+                             "path":  "examples/before-after.png",
+                             "sha256":  "b6fdf6a275502c383ce0d300a62242cccf724670464f8b1289112196a18f2cd5"
+                         },
+                         {
+                             "path":  "examples/index.html",
+                             "sha256":  "4923708f3f17f548a1d1127601a36398d83669f675f06ac7a7bdb6a484d8d120"
+                         },
+                         {
+                             "path":  "examples/revise-existing-deck.md",
+                             "sha256":  "34fbc1b19711502ea38bfcf2d971304cab12001cc675bef99b4522ce9cadb06d"
+                         },
+                         {
+                             "path":  "examples/shenzhen-reform-experience.html",
+                             "sha256":  "2b1040788a497325ed62e9d1ebe0e4b92eac5b737d15f581cd4a62e0642115cd"
+                         },
+                         {
+                             "path":  "examples/slide-writer.png",
+                             "sha256":  "12873bb5f147f808fd3181280aa1ac5d15ec1b2ecb4bd50fd5f75823cc8e59e5"
+                         },
+                         {
+                             "path":  "examples/tencent-pony-ma.html",
+                             "sha256":  "7be9ea452414ea7d5d08182e147b21af8fb888874fde35b28a0801dd853a4c4d"
+                         },
+                         {
+                             "path":  "examples/tencent-pony-ma.md",
+                             "sha256":  "03544131dbd24ef1ce977b589a6c8ad415f7b6c2643e964f752f96d590b32247"
+                         },
+                         {
+                             "path":  "examples/test-alibaba-jack-ma.png",
+                             "sha256":  "e989af4b19b57d496947b144c19289fb0b7011a040a6f94b652cba218e647cd0"
+                         },
+                         {
+                             "path":  "examples/test-antgroup-eric.png",
+                             "sha256":  "f4abe5371d4d61c6697ae30390e8c63d08b05925622abc795d92d77dbe7372f1"
+                         },
+                         {
+                             "path":  "examples/test-tencent-pony-ma.png",
+                             "sha256":  "b515d1b03e0065487a59fcd9736173a99339b50425cb280822c0b66d29a632e2"
+                         },
+                         {
+                             "path":  "examples/why-eat.html",
+                             "sha256":  "b86898c739100e8a23d383ce3a0442293aab5d69278bda77e6c64368cb3dc4c4"
+                         },
+                         {
+                             "path":  "examples/why-exercise.html",
+                             "sha256":  "8aee842077351810c128619952cf5cdf26c343807f1bfd173eb5000c5aae04f6"
+                         },
+                         {
+                             "path":  "examples/why-sleep.html",
+                             "sha256":  "e3e8e1c943c37af7ef1c47a6755dc37c5ef27ca7355490f9b456fddfda3f79e4"
+                         },
+                         {
+                             "path":  "examples/zhuge-liang-life.html",
+                             "sha256":  "3cddb7a9b1c7d72c5024e0f0aae6d417fbc0b5917d430f3135a3cddd1bd13e12"
+                         },
+                         {
+                             "path":  "scripts/apply-template-branding.py",
+                             "sha256":  "56b48ce3e389f8a53ac0e39f3b9970e650a389457fea9152aa44ebffca7884c1"
+                         },
+                         {
+                             "path":  "scripts/inline-images.py",
+                             "sha256":  "b0035d6afc2d5baaf9e25dd171c1c5f13e3ee2b4d52a357b3a35b20c4236a037"
+                         },
+                         {
+                             "path":  "scripts/preview.sh",
+                             "sha256":  "282719b53fd32f8cf0dca48bfa3ae66a9a2188c6f738de4120cf7eced1a1ca19"
+                         },
+                         {
+                             "path":  "scripts/smoke-test.sh",
+                             "sha256":  "7b4701d323ada6271efba2ecc2682ef78d6d55b88f575d1793c5f71a52569fb6"
+                         },
+                         {
+                             "path":  "themes/alibaba.md",
+                             "sha256":  "8cfac9be55a9fb1929b275a5a6f1afa9181a4be9934d785fcbdd8daf8f913918"
+                         },
+                         {
+                             "path":  "themes/ant-group.md",
+                             "sha256":  "eeeccc3caccc940aaf1f99f8727387840a450a763bdd1b176fa755efa1566567"
+                         },
+                         {
+                             "path":  "themes/apple.md",
+                             "sha256":  "6e077b6013978036884fd5b6fe6af6eb9d28f1cb212369c176573db30ccf2eb9"
+                         },
+                         {
+                             "path":  "themes/baidu.md",
+                             "sha256":  "fbe93f0f37ac9d1af3a1ff479ad481c5602a2d9446995b2cb21c67bd963d96e4"
+                         },
+                         {
+                             "path":  "themes/bytedance.md",
+                             "sha256":  "c4523ba03320f089b75734f5ea7d110155364867879c499ca787c5477c1ace46"
+                         },
+                         {
+                             "path":  "themes/didi.md",
+                             "sha256":  "4725cedb6c9e3ad9e1c2990e21e7503f2270c6b787d667ff58c3ee8d0a54bde6"
+                         },
+                         {
+                             "path":  "themes/google.md",
+                             "sha256":  "d995122f0cb08fde584894fd1adabc52baac0b41bb4c45f699744c7501977d67"
+                         },
+                         {
+                             "path":  "themes/huawei.md",
+                             "sha256":  "1f79b2d56e934e8873a0119fc1a9db11146413c3ca14867ff43b39013f598a00"
+                         },
+                         {
+                             "path":  "themes/jd.md",
+                             "sha256":  "cc5c42788ad7fb0b17d0625a903610b7e574b8093390a9166407f385a927938b"
+                         },
+                         {
+                             "path":  "themes/meituan.md",
+                             "sha256":  "cbb05558c6f4f7ebcb44552ea386fb4e1ee09d6c6589f198b61049024f2f5d53"
+                         },
+                         {
+                             "path":  "themes/microsoft.md",
+                             "sha256":  "726d9d285c3127fcf77d0355a1249f447ac6f58645ff9685141f61d80e71b5e8"
+                         },
+                         {
+                             "path":  "themes/netease.md",
+                             "sha256":  "c3b06a80deca2123e290e58525075416c38d2fdde596b6c9209659d61d5707c6"
+                         },
+                         {
+                             "path":  "themes/tencent.md",
+                             "sha256":  "92e2b5a45dd6a0c20d840f2be291ec0cb4773e56883ab8b0a157f293e37277fe"
+                         },
+                         {
+                             "path":  "themes/xiaomi.md",
+                             "sha256":  "e688a28f1580edfe1a77018bbd2e7af5d993596c8dc1c5608f00c15a6dabe783"
+                         },
+                         {
+                             "path":  "themes/_index.md",
+                             "sha256":  "67ee0615a1e98f55d4ea5fa0d6a7e24b5c325869b3204398c0b3b7edfc2c74d2"
+                         },
+                         {
+                             "path":  "themes/logos/alibaba-color.png",
+                             "sha256":  "112515c766d85229db0f5f09236f98cc48c54ad27224f6ec442aa26239741898"
+                         },
+                         {
+                             "path":  "themes/logos/alibaba-color.txt",
+                             "sha256":  "ce05391a4f85d2bce7808377b8edbafe9ae76b6cd8bd781a9622274de4168ae7"
+                         },
+                         {
+                             "path":  "themes/logos/alipay-color.png",
+                             "sha256":  "3081a1e345918c76f0e0245548591d4b83817b0a880fa25debba9778e97a246d"
+                         },
+                         {
+                             "path":  "themes/logos/alipay-color.txt",
+                             "sha256":  "2fb3a771d5be43de9fc9642d4af22b6249be8f08bf669b9ecbc6a7bbb0e6cfcc"
+                         },
+                         {
+                             "path":  "themes/logos/alipay-white.png",
+                             "sha256":  "4787fd0646dc4355815a64e6c3000af6c5007046c6f9ab97e717a898bea2dbc7"
+                         },
+                         {
+                             "path":  "themes/logos/alipay-white.txt",
+                             "sha256":  "d1b035c12c2c5717ca776173a76e0d3cf9ab2365ca53bae910b4b3759aa6f50f"
+                         },
+                         {
+                             "path":  "themes/logos/ant-group-color.png",
+                             "sha256":  "4b115a85663bf9f1d931e256d0cc0f3b66d4d6f21a0025ab7093713cb1f2eb99"
+                         },
+                         {
+                             "path":  "themes/logos/ant-group-color.txt",
+                             "sha256":  "0625a125ebf856a8b0a87178da99e4ab9b288b165d7aa6294b4cfac6f3a99b20"
+                         },
+                         {
+                             "path":  "themes/logos/ant-group-white.png",
+                             "sha256":  "f6d58ffdf66184e3e0f251ebf2de66fd97b5a3c7ba2f351fac3617d22ff80a17"
+                         },
+                         {
+                             "path":  "themes/logos/ant-group-white.txt",
+                             "sha256":  "a653bd8cea2f46d157a69ca5593bca61c30a8f081e24cd0a84e0ac40b1e940d3"
+                         },
+                         {
+                             "path":  "themes/logos/mybank-color.png",
+                             "sha256":  "566fe2bb0c5e66727ece94c962790d847822bd69ec119d663f1dd2cfda0a3cfe"
+                         },
+                         {
+                             "path":  "themes/logos/mybank-color.txt",
+                             "sha256":  "8efd4f4d2cab8e98a581bc79d06f9e78593942ff624833868cb6a4e6f6711bed"
+                         },
+                         {
+                             "path":  "themes/logos/mybank-white.png",
+                             "sha256":  "1c50559ba11596549fd29ce5ec53cd5c6f92bf03a6b74926b599aef39c37395f"
+                         },
+                         {
+                             "path":  "themes/logos/mybank-white.txt",
+                             "sha256":  "c88e89456ea09b0205726a6bb3716edc493c490b6d6724077b14b3b79746fff5"
+                         },
+                         {
+                             "path":  "themes/logos/slide-writer.txt",
+                             "sha256":  "6b1c7c87fca0d242ba52f439cdf2658523d69da2e138a60f20c9d32bb7ce41ab"
+                         },
+                         {
+                             "path":  "themes/logos/tencent-color.png",
+                             "sha256":  "73ac5e34d5823d60b12b88594cf8a97f6634b506edad0e522f298dbe55e860e1"
+                         },
+                         {
+                             "path":  "themes/logos/tencent-color.txt",
+                             "sha256":  "6646c2594cac6bbca818857cfde860a59377a41a3801ece74302ffab2222201d"
+                         },
+                         {
+                             "path":  "themes/logos/tencent-white.png",
+                             "sha256":  "f850b539bee6832a211751f0f57180936b9c224eef2be921c5bcfd95bee0157e"
+                         },
+                         {
+                             "path":  "themes/logos/tencent-white.txt",
+                             "sha256":  "dc19010c8e65d35aff3d130d89f0146e9dd09581ea8579759524110a613a6c18"
+                         }
+                     ],
+    "source_code_executed":  false,
+    "plugin_or_mcp_registered":  false,
+    "dependencies_auto_installed":  false,
+    "automatic_updates":  false,
+    "wrapper":  "Locally authored SKILL.md references an unchanged source tree outside automatic skill discovery"
+}

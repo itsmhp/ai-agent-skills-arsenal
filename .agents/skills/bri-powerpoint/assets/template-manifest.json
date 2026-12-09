@@ -1,0 +1,506 @@
+﻿{
+    "Input":  "C:\\Users\\muham\\.agents\\skills\\bri-powerpoint\\assets\\BRI_Internal_DS_v5.potx",
+    "PowerPoint":  "16.0",
+    "Width":  960,
+    "Height":  540,
+    "Layouts":  [
+                    {
+                        "Design":  "Office Theme",
+                        "Name":  "BRI_Cover_Dark",
+                        "Shapes":  [
+                                       {
+                                           "Name":  "bri.title",
+                                           "Id":  3,
+                                           "PlaceholderType":  1,
+                                           "X":  48,
+                                           "Y":  131.999924,
+                                           "W":  792,
+                                           "H":  164
+                                       },
+                                       {
+                                           "Name":  "bri.subtitle",
+                                           "Id":  4,
+                                           "PlaceholderType":  4,
+                                           "X":  48,
+                                           "Y":  320,
+                                           "W":  808,
+                                           "H":  80
+                                       },
+                                       {
+                                           "Name":  "bri.date",
+                                           "Id":  5,
+                                           "PlaceholderType":  16,
+                                           "X":  48,
+                                           "Y":  492,
+                                           "W":  220,
+                                           "H":  20
+                                       },
+                                       {
+                                           "Name":  "bri.classification",
+                                           "Id":  6,
+                                           "PlaceholderType":  15,
+                                           "X":  274,
+                                           "Y":  492,
+                                           "W":  532,
+                                           "H":  20
+                                       },
+                                       {
+                                           "Name":  "bri.slide_number",
+                                           "Id":  7,
+                                           "PlaceholderType":  13,
+                                           "X":  852,
+                                           "Y":  492,
+                                           "W":  60,
+                                           "H":  20
+                                       },
+                                       {
+                                           "Name":  "bri.logo",
+                                           "Id":  9,
+                                           "PlaceholderType":  0,
+                                           "X":  868,
+                                           "Y":  48,
+                                           "W":  40,
+                                           "H":  40
+                                       }
+                                   ]
+                    },
+                    {
+                        "Design":  "Office Theme",
+                        "Name":  "BRI_Section_Dark",
+                        "Shapes":  [
+                                       {
+                                           "Name":  "bri.title",
+                                           "Id":  3,
+                                           "PlaceholderType":  1,
+                                           "X":  48,
+                                           "Y":  131.999924,
+                                           "W":  792,
+                                           "H":  164
+                                       },
+                                       {
+                                           "Name":  "bri.subtitle",
+                                           "Id":  4,
+                                           "PlaceholderType":  4,
+                                           "X":  48,
+                                           "Y":  320,
+                                           "W":  808,
+                                           "H":  80
+                                       },
+                                       {
+                                           "Name":  "bri.date",
+                                           "Id":  5,
+                                           "PlaceholderType":  16,
+                                           "X":  48,
+                                           "Y":  492,
+                                           "W":  220,
+                                           "H":  20
+                                       },
+                                       {
+                                           "Name":  "bri.classification",
+                                           "Id":  6,
+                                           "PlaceholderType":  15,
+                                           "X":  274,
+                                           "Y":  492,
+                                           "W":  532,
+                                           "H":  20
+                                       },
+                                       {
+                                           "Name":  "bri.slide_number",
+                                           "Id":  7,
+                                           "PlaceholderType":  13,
+                                           "X":  852,
+                                           "Y":  492,
+                                           "W":  60,
+                                           "H":  20
+                                       },
+                                       {
+                                           "Name":  "bri.logo",
+                                           "Id":  9,
+                                           "PlaceholderType":  0,
+                                           "X":  868,
+                                           "Y":  48,
+                                           "W":  40,
+                                           "H":  40
+                                       }
+                                   ]
+                    },
+                    {
+                        "Design":  "Office Theme",
+                        "Name":  "BRI_Content_Light",
+                        "Shapes":  [
+                                       {
+                                           "Name":  "bri.title",
+                                           "Id":  3,
+                                           "PlaceholderType":  1,
+                                           "X":  48,
+                                           "Y":  54,
+                                           "W":  792,
+                                           "H":  96
+                                       },
+                                       {
+                                           "Name":  "bri.date",
+                                           "Id":  5,
+                                           "PlaceholderType":  16,
+                                           "X":  48,
+                                           "Y":  492,
+                                           "W":  220,
+                                           "H":  20
+                                       },
+                                       {
+                                           "Name":  "bri.classification",
+                                           "Id":  6,
+                                           "PlaceholderType":  15,
+                                           "X":  274,
+                                           "Y":  492,
+                                           "W":  532,
+                                           "H":  20
+                                       },
+                                       {
+                                           "Name":  "bri.slide_number",
+                                           "Id":  7,
+                                           "PlaceholderType":  13,
+                                           "X":  852,
+                                           "Y":  492,
+                                           "W":  60,
+                                           "H":  20
+                                       },
+                                       {
+                                           "Name":  "bri.logo_backing",
+                                           "Id":  8,
+                                           "PlaceholderType":  0,
+                                           "X":  864,
+                                           "Y":  44,
+                                           "W":  48,
+                                           "H":  48
+                                       },
+                                       {
+                                           "Name":  "bri.logo",
+                                           "Id":  10,
+                                           "PlaceholderType":  0,
+                                           "X":  868,
+                                           "Y":  48,
+                                           "W":  40,
+                                           "H":  40
+                                       }
+                                   ]
+                    },
+                    {
+                        "Design":  "Office Theme",
+                        "Name":  "BRI_Closing_Dark",
+                        "Shapes":  [
+                                       {
+                                           "Name":  "bri.title",
+                                           "Id":  3,
+                                           "PlaceholderType":  1,
+                                           "X":  48,
+                                           "Y":  131.999924,
+                                           "W":  792,
+                                           "H":  164
+                                       },
+                                       {
+                                           "Name":  "bri.subtitle",
+                                           "Id":  4,
+                                           "PlaceholderType":  4,
+                                           "X":  48,
+                                           "Y":  320,
+                                           "W":  808,
+                                           "H":  80
+                                       },
+                                       {
+                                           "Name":  "bri.date",
+                                           "Id":  5,
+                                           "PlaceholderType":  16,
+                                           "X":  48,
+                                           "Y":  492,
+                                           "W":  220,
+                                           "H":  20
+                                       },
+                                       {
+                                           "Name":  "bri.classification",
+                                           "Id":  6,
+                                           "PlaceholderType":  15,
+                                           "X":  274,
+                                           "Y":  492,
+                                           "W":  532,
+                                           "H":  20
+                                       },
+                                       {
+                                           "Name":  "bri.slide_number",
+                                           "Id":  7,
+                                           "PlaceholderType":  13,
+                                           "X":  852,
+                                           "Y":  492,
+                                           "W":  60,
+                                           "H":  20
+                                       },
+                                       {
+                                           "Name":  "bri.logo",
+                                           "Id":  9,
+                                           "PlaceholderType":  0,
+                                           "X":  868,
+                                           "Y":  48,
+                                           "W":  40,
+                                           "H":  40
+                                       }
+                                   ]
+                    }
+                ],
+    "Slides":  [
+                   {
+                       "Index":  1,
+                       "Id":  256,
+                       "Layout":  "BRI_Cover_Dark",
+                       "Shapes":  [
+                                      {
+                                          "Id":  2,
+                                          "Name":  "Title 1",
+                                          "PlaceholderType":  1,
+                                          "Text":  "",
+                                          "X":  48,
+                                          "Y":  131.999924,
+                                          "W":  792,
+                                          "H":  164,
+                                          "HasChart":  false,
+                                          "HasTable":  false
+                                      },
+                                      {
+                                          "Id":  3,
+                                          "Name":  "Subtitle 2",
+                                          "PlaceholderType":  4,
+                                          "Text":  "",
+                                          "X":  48,
+                                          "Y":  320,
+                                          "W":  808,
+                                          "H":  80,
+                                          "HasChart":  false,
+                                          "HasTable":  false
+                                      },
+                                      {
+                                          "Id":  4,
+                                          "Name":  "Date Placeholder 3",
+                                          "PlaceholderType":  16,
+                                          "Text":  "Tanggal",
+                                          "X":  48,
+                                          "Y":  492,
+                                          "W":  220,
+                                          "H":  20,
+                                          "HasChart":  false,
+                                          "HasTable":  false
+                                      },
+                                      {
+                                          "Id":  5,
+                                          "Name":  "Footer Placeholder 4",
+                                          "PlaceholderType":  15,
+                                          "Text":  "Klasifikasi",
+                                          "X":  274,
+                                          "Y":  492,
+                                          "W":  532,
+                                          "H":  20,
+                                          "HasChart":  false,
+                                          "HasTable":  false
+                                      },
+                                      {
+                                          "Id":  6,
+                                          "Name":  "Slide Number Placeholder 5",
+                                          "PlaceholderType":  13,
+                                          "Text":  "1",
+                                          "X":  852,
+                                          "Y":  492,
+                                          "W":  60,
+                                          "H":  20,
+                                          "HasChart":  false,
+                                          "HasTable":  false
+                                      }
+                                  ]
+                   },
+                   {
+                       "Index":  2,
+                       "Id":  257,
+                       "Layout":  "BRI_Section_Dark",
+                       "Shapes":  [
+                                      {
+                                          "Id":  2,
+                                          "Name":  "Title 1",
+                                          "PlaceholderType":  1,
+                                          "Text":  "",
+                                          "X":  48,
+                                          "Y":  131.999924,
+                                          "W":  792,
+                                          "H":  164,
+                                          "HasChart":  false,
+                                          "HasTable":  false
+                                      },
+                                      {
+                                          "Id":  3,
+                                          "Name":  "Subtitle 2",
+                                          "PlaceholderType":  4,
+                                          "Text":  "",
+                                          "X":  48,
+                                          "Y":  320,
+                                          "W":  808,
+                                          "H":  80,
+                                          "HasChart":  false,
+                                          "HasTable":  false
+                                      },
+                                      {
+                                          "Id":  4,
+                                          "Name":  "Date Placeholder 3",
+                                          "PlaceholderType":  16,
+                                          "Text":  "Tanggal",
+                                          "X":  48,
+                                          "Y":  492,
+                                          "W":  220,
+                                          "H":  20,
+                                          "HasChart":  false,
+                                          "HasTable":  false
+                                      },
+                                      {
+                                          "Id":  5,
+                                          "Name":  "Footer Placeholder 4",
+                                          "PlaceholderType":  15,
+                                          "Text":  "Klasifikasi",
+                                          "X":  274,
+                                          "Y":  492,
+                                          "W":  532,
+                                          "H":  20,
+                                          "HasChart":  false,
+                                          "HasTable":  false
+                                      },
+                                      {
+                                          "Id":  6,
+                                          "Name":  "Slide Number Placeholder 5",
+                                          "PlaceholderType":  13,
+                                          "Text":  "1",
+                                          "X":  852,
+                                          "Y":  492,
+                                          "W":  60,
+                                          "H":  20,
+                                          "HasChart":  false,
+                                          "HasTable":  false
+                                      }
+                                  ]
+                   },
+                   {
+                       "Index":  3,
+                       "Id":  258,
+                       "Layout":  "BRI_Content_Light",
+                       "Shapes":  [
+                                      {
+                                          "Id":  2,
+                                          "Name":  "Title 1",
+                                          "PlaceholderType":  1,
+                                          "Text":  "",
+                                          "X":  48,
+                                          "Y":  54,
+                                          "W":  792,
+                                          "H":  96,
+                                          "HasChart":  false,
+                                          "HasTable":  false
+                                      },
+                                      {
+                                          "Id":  3,
+                                          "Name":  "Date Placeholder 2",
+                                          "PlaceholderType":  16,
+                                          "Text":  "Tanggal",
+                                          "X":  48,
+                                          "Y":  492,
+                                          "W":  220,
+                                          "H":  20,
+                                          "HasChart":  false,
+                                          "HasTable":  false
+                                      },
+                                      {
+                                          "Id":  4,
+                                          "Name":  "Footer Placeholder 3",
+                                          "PlaceholderType":  15,
+                                          "Text":  "Klasifikasi",
+                                          "X":  274,
+                                          "Y":  492,
+                                          "W":  532,
+                                          "H":  20,
+                                          "HasChart":  false,
+                                          "HasTable":  false
+                                      },
+                                      {
+                                          "Id":  5,
+                                          "Name":  "Slide Number Placeholder 4",
+                                          "PlaceholderType":  13,
+                                          "Text":  "1",
+                                          "X":  852,
+                                          "Y":  492,
+                                          "W":  60,
+                                          "H":  20,
+                                          "HasChart":  false,
+                                          "HasTable":  false
+                                      }
+                                  ]
+                   },
+                   {
+                       "Index":  4,
+                       "Id":  259,
+                       "Layout":  "BRI_Closing_Dark",
+                       "Shapes":  [
+                                      {
+                                          "Id":  2,
+                                          "Name":  "Title 1",
+                                          "PlaceholderType":  1,
+                                          "Text":  "",
+                                          "X":  48,
+                                          "Y":  131.999924,
+                                          "W":  792,
+                                          "H":  164,
+                                          "HasChart":  false,
+                                          "HasTable":  false
+                                      },
+                                      {
+                                          "Id":  3,
+                                          "Name":  "Subtitle 2",
+                                          "PlaceholderType":  4,
+                                          "Text":  "",
+                                          "X":  48,
+                                          "Y":  320,
+                                          "W":  808,
+                                          "H":  80,
+                                          "HasChart":  false,
+                                          "HasTable":  false
+                                      },
+                                      {
+                                          "Id":  4,
+                                          "Name":  "Date Placeholder 3",
+                                          "PlaceholderType":  16,
+                                          "Text":  "Tanggal",
+                                          "X":  48,
+                                          "Y":  492,
+                                          "W":  220,
+                                          "H":  20,
+                                          "HasChart":  false,
+                                          "HasTable":  false
+                                      },
+                                      {
+                                          "Id":  5,
+                                          "Name":  "Footer Placeholder 4",
+                                          "PlaceholderType":  15,
+                                          "Text":  "Klasifikasi",
+                                          "X":  274,
+                                          "Y":  492,
+                                          "W":  532,
+                                          "H":  20,
+                                          "HasChart":  false,
+                                          "HasTable":  false
+                                      },
+                                      {
+                                          "Id":  6,
+                                          "Name":  "Slide Number Placeholder 5",
+                                          "PlaceholderType":  13,
+                                          "Text":  "1",
+                                          "X":  852,
+                                          "Y":  492,
+                                          "W":  60,
+                                          "H":  20,
+                                          "HasChart":  false,
+                                          "HasTable":  false
+                                      }
+                                  ]
+                   }
+               ]
+}

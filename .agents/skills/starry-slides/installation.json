@@ -1,0 +1,277 @@
+﻿{
+    "name":  "starry-slides",
+    "source":  "https://github.com/StarryKit/starrykit-plugin.git",
+    "commit":  "0e57d121ac2f1b70cd8c1b7b65d603f4e2f21816",
+    "source_root":  "C:\\Users\\muham\\.agents\\presentation-sources\\starry-slides",
+    "entrypoint":  "skills/starrykit/SKILL.md",
+    "license":  "MIT",
+    "local_role":  "Design guidance only; hosted MCP and OAuth not configured",
+    "installed_at":  "2026-09-15T15:43:52.9871488+07:00",
+    "source_files":  [
+                         {
+                             "path":  ".app.json",
+                             "sha256":  "0635c488cf194ee2ce499bfa30fedd6d17d5228a3946313d4270a5e6d9fb2a11"
+                         },
+                         {
+                             "path":  ".gitignore",
+                             "sha256":  "645609b2ea5c478e1a66af67874ca97d00e63d8a483028baa5fdebf49d363641"
+                         },
+                         {
+                             "path":  ".mcp.json",
+                             "sha256":  "8e89ec626a70f23430e8d4f8e6169dec166bc35fbf424f74cd30a0aa13cb6bd6"
+                         },
+                         {
+                             "path":  "LICENSE",
+                             "sha256":  "43fadb27d55a1339a9555f017f07a18c8ae8b6c303a860837da270a7028335bc"
+                         },
+                         {
+                             "path":  "mcp.json",
+                             "sha256":  "8e89ec626a70f23430e8d4f8e6169dec166bc35fbf424f74cd30a0aa13cb6bd6"
+                         },
+                         {
+                             "path":  "package.json",
+                             "sha256":  "fee8d5506203e7240eaadb2d160dc25fced82bff1cf4d3a842e19a1d99e75cfb"
+                         },
+                         {
+                             "path":  "plugin-user-experience-workdoc.md",
+                             "sha256":  "1b57d038e886304eddfb80bceef042f4c6ed07a8f28f2ffa3799cd44e36d430e"
+                         },
+                         {
+                             "path":  "README.md",
+                             "sha256":  "3632bb59f57df8f472a14b7c6044b45f8c726f929b6d26f5d5709894f0e9a5ba"
+                         },
+                         {
+                             "path":  "README.zh-CN.md",
+                             "sha256":  "e6b90e920a9f45f569b616b72eca6d5b4585201b7f23ae6d98fa892a43219830"
+                         },
+                         {
+                             "path":  ".agents/plugins/marketplace.json",
+                             "sha256":  "5fd50b5beafed390ddaee136a6b5afd5d6e857183178474930733d48b466d461"
+                         },
+                         {
+                             "path":  ".claude-plugin/marketplace.json",
+                             "sha256":  "23f7acbf74d00801e0bfb7ad7d5eb94523b6b751970860a822111552f0b02388"
+                         },
+                         {
+                             "path":  ".claude-plugin/plugin.json",
+                             "sha256":  "40ee9c35b4f3bff2fca8c76468c3be3e56497c39ead82b465cab2a4ed5a057a7"
+                         },
+                         {
+                             "path":  ".codex-plugin/plugin.json",
+                             "sha256":  "fe8668ee7bcd87207218fffa32b2874144e903962e7aab007ec715e4b0295cf4"
+                         },
+                         {
+                             "path":  ".cursor-plugin/plugin.json",
+                             "sha256":  "c5b0603f1b53e52dffa16947f4fb9295ce275f741fb57342004ccd25b99025b2"
+                         },
+                         {
+                             "path":  ".github/workflows/validation.yml",
+                             "sha256":  "1c990e5ec046f96b92479206c464570c2f2fbb4c6345bd9d0e3159e7e2cfc65a"
+                         },
+                         {
+                             "path":  ".grok-plugin/plugin.json",
+                             "sha256":  "f29540247a0b3e25f32561b62123a9dafec27aeef15c86a8ac8fa1f7505a2fce"
+                         },
+                         {
+                             "path":  "assets/brand/starrykit-app-icon.png",
+                             "sha256":  "5a243f02f6f39d33401120e8dd056634cb3ff9c360b426d5b4d9032a4ba32b78"
+                         },
+                         {
+                             "path":  "assets/brand/starrykit-logo.svg",
+                             "sha256":  "167b3e1950ed7ddf672400ce12b6811791a1ed8897b29d3b86e8d9d9648069e1"
+                         },
+                         {
+                             "path":  "assets/brand/starrykit-wordmark-on-purple.svg",
+                             "sha256":  "3c52ce1f5755e4ccd20cd1989fdb2b28a0430f2db423ff5fd8acee9221053d73"
+                         },
+                         {
+                             "path":  "assets/brand/starrykit-wordmark.svg",
+                             "sha256":  "228e41d862d2efd6d09ee629e4643a18df152ff69e44773be3fe26e9e3b4bef7"
+                         },
+                         {
+                             "path":  "assets/demos/event-design.gif",
+                             "sha256":  "363888bdf122872457b6ce683b3be706465bbdb7ce0453227113856d051a373e"
+                         },
+                         {
+                             "path":  "assets/demos/gallery-card-years-look-good.webp",
+                             "sha256":  "a7127f8824f4208b8b2594f869efb2f378e811d3a9b8ae8883c9555dffddfd3b"
+                         },
+                         {
+                             "path":  "assets/demos/gallery-dark-telemetry.webp",
+                             "sha256":  "bac506d364f1aebba31cda1b2e94628d5d820fed733efae4d9be8f1e6dba7477"
+                         },
+                         {
+                             "path":  "assets/demos/gallery-diagram-event-delivery.webp",
+                             "sha256":  "fce1ffa48ed972f190a40baef9570cef07f9e8176ef4abecd7b483d79da6b373"
+                         },
+                         {
+                             "path":  "assets/demos/gallery-email-decision-drag.webp",
+                             "sha256":  "2d005f58f341c70b52920b82f1507f7f9b6a56db1ce136866333e57450c01d31"
+                         },
+                         {
+                             "path":  "assets/demos/gallery-email-green-hour.webp",
+                             "sha256":  "f7c94638e3d364c0e629c0edac8bc0bc8c906694be4d763434b95df2f66097a4"
+                         },
+                         {
+                             "path":  "assets/demos/gallery-infographic-reform.webp",
+                             "sha256":  "f3be4b58a54db405918eca29fa82f06e68b57fca75bb53621d46c97f946f08c6"
+                         },
+                         {
+                             "path":  "assets/demos/gallery-morrow-formworks.webp",
+                             "sha256":  "62744caf1a306c32367b4001dcb2a7c84312e38552bf9ee5230883ffcecec4a4"
+                         },
+                         {
+                             "path":  "assets/demos/gallery-noon-loop.webp",
+                             "sha256":  "6c85bbc8021e408442a8351c692cd008b67d94efa9c5600f988d0e1c22dd7b37"
+                         },
+                         {
+                             "path":  "assets/demos/gallery-noriform.webp",
+                             "sha256":  "4bfb728464abd74788966bc13965527d017920a9f05ecb5d3083492f88cf5713"
+                         },
+                         {
+                             "path":  "assets/demos/gallery-poster-orbit-04.webp",
+                             "sha256":  "74a184e96feeb593595a25c853f1a64f38ae0bc372fb04c8c4267f8ce336871d"
+                         },
+                         {
+                             "path":  "assets/demos/gallery-poster-unfinished.webp",
+                             "sha256":  "6eb44823aaa13d56cea63039a1d4f8128cd42dba5df5c34dc41d735dd899afa8"
+                         },
+                         {
+                             "path":  "assets/demos/gallery-poster-vector-shift.webp",
+                             "sha256":  "03ce5df8aaab90235c1b1f6cc5f0821d27d02c80d8466782ec7c706268179bb5"
+                         },
+                         {
+                             "path":  "assets/demos/gallery-relay-one.webp",
+                             "sha256":  "556e372bef921cb6047b93ddb482275b1f2deb93ed40c4fd86450af801d689d8"
+                         },
+                         {
+                             "path":  "assets/demos/gallery-social-orbit-drop-01.webp",
+                             "sha256":  "8fff2146b47f4fd97ffd7161eecc903f1106abd8ba9ddf2f98c84cfff2dae8bc"
+                         },
+                         {
+                             "path":  "assets/demos/gallery-social-type-index.webp",
+                             "sha256":  "45550e95207b83af070a4e8ce0dcdc3a2b12ccea08673e5049def962c67754f4"
+                         },
+                         {
+                             "path":  "assets/demos/gallery-social-weak-signals.webp",
+                             "sha256":  "5759c20fef9ba98a14382027367af02f6a86024ecfa86694f8c544e130d8ff0a"
+                         },
+                         {
+                             "path":  "assets/demos/gallery-ui-data-canvas.webp",
+                             "sha256":  "180533b9f25f489000b0b6b6fb5dbd3dcff5210fa5692fe2b46ab642bedc7072"
+                         },
+                         {
+                             "path":  "assets/demos/gallery-web-loop-01.webp",
+                             "sha256":  "b257c7d592d01511d7fec1cf79b491578cda34def790cd167507bfdfb7e84a8e"
+                         },
+                         {
+                             "path":  "assets/demos/roadtrip-editing.gif",
+                             "sha256":  "78020c5cfcdbfa0ba5bb2c13d957f8116ed45907ac1919298500775f97f9fca8"
+                         },
+                         {
+                             "path":  "docs/development.md",
+                             "sha256":  "52acac78483ae4c1f333c2a15062beb22cda02b17d1c3adb78c380678222606d"
+                         },
+                         {
+                             "path":  "docs/README.md",
+                             "sha256":  "ccf3ee760c4bfd676ad7c3a146956044eb7a2883d6e13c9ef4a9af90534b9bdd"
+                         },
+                         {
+                             "path":  "docs/README.zh-CN.md",
+                             "sha256":  "57c6d191c0675e3d6b229a31c3c93105ac163e4df49416923467a8c885f15803"
+                         },
+                         {
+                             "path":  "docs/claude-code/README.md",
+                             "sha256":  "fae6a1387c2f13c8aff4d828a977fdb227272b67b1a3af255e36b5289c4c2f42"
+                         },
+                         {
+                             "path":  "docs/claude-code/README.zh-CN.md",
+                             "sha256":  "e738f41f8dc0e30fad1d6d317bca3f128bdb7183cafac24168d2428fcc1f6e9a"
+                         },
+                         {
+                             "path":  "docs/codex/README.md",
+                             "sha256":  "0493a3b45177f5a25686353033ded77bdb03eae2328ab2468fbf60cb5b982fc5"
+                         },
+                         {
+                             "path":  "docs/codex/README.zh-CN.md",
+                             "sha256":  "ef861b7b2a5e10a957fc8d867d1da90613b8dfd7be47cffbead5eed6471e6ef7"
+                         },
+                         {
+                             "path":  "docs/cursor/README.md",
+                             "sha256":  "7aec662c8dc14bbf0ebb490b63c8d92f9351ed4a369253234d702dd810294d3d"
+                         },
+                         {
+                             "path":  "docs/cursor/README.zh-CN.md",
+                             "sha256":  "7452878a2890b420adddd5dda3db31337830a2f763139670b6c0637f35b49f40"
+                         },
+                         {
+                             "path":  "docs/grok-build/README.md",
+                             "sha256":  "57d1b0e9b42a2682363387c702f8d698d6cc4848a2d53be031f6a1b3c678653e"
+                         },
+                         {
+                             "path":  "docs/grok-build/README.zh-CN.md",
+                             "sha256":  "bb82702c69da63159f49877d50f53e07593741305733b5c880225978b10d3927"
+                         },
+                         {
+                             "path":  "docs/openclaw/README.md",
+                             "sha256":  "932cb1a489a9a3af9abcde0ca0ee5146d2985e6da89fd7ad67990514abe9761b"
+                         },
+                         {
+                             "path":  "docs/openclaw/README.zh-CN.md",
+                             "sha256":  "3ef6f6585596512aaf28354f097d5071a9bf1fa74531da6f29f90040c8d8e2c8"
+                         },
+                         {
+                             "path":  "docs/opencode/README.md",
+                             "sha256":  "dbf2484ec3eb4d0c5e67a1657a36892e3a12efeb6eed1e6778c60f13965a1482"
+                         },
+                         {
+                             "path":  "docs/opencode/README.zh-CN.md",
+                             "sha256":  "558d045180fce1b1ba116af05c1a852b0e08db5fdfeb7a6703418ee7fca9ef39"
+                         },
+                         {
+                             "path":  "docs/other-hosts/README.md",
+                             "sha256":  "0e0b829d6f4c70dfba02911ad20c745300ed7b7349937ddc9bbcde3e87f48e2b"
+                         },
+                         {
+                             "path":  "docs/other-hosts/README.zh-CN.md",
+                             "sha256":  "8dcaf8bfa0cb8ff40eefc23230774269d92ca2b971ef844aea282fd1fab090cc"
+                         },
+                         {
+                             "path":  "docs/pi/README.md",
+                             "sha256":  "bdfef068eb829011057dd64cf4ee9181879ed7dccdc6bdc3212018ff017f3e79"
+                         },
+                         {
+                             "path":  "docs/pi/README.zh-CN.md",
+                             "sha256":  "9083a57b497a7de704349de5b2e807c8ba8a4f664e3c114f9b3c7eb0ded282a8"
+                         },
+                         {
+                             "path":  "skills/starrykit/SKILL.md",
+                             "sha256":  "8be508fbc9c90c74f60833c3c498084999a2fd1a669bb729843f9a147427728c"
+                         },
+                         {
+                             "path":  "skills/starrykit/agents/openai.yaml",
+                             "sha256":  "e47118a775607c08dd9d94efdbd842272626c4d08e515fa2734aae03c6aee961"
+                         },
+                         {
+                             "path":  "skills/starrykit/assets/starrykit-app-icon.png",
+                             "sha256":  "5a243f02f6f39d33401120e8dd056634cb3ff9c360b426d5b4d9032a4ba32b78"
+                         },
+                         {
+                             "path":  "skills/starrykit/assets/starrykit-app-icon.svg",
+                             "sha256":  "2801f1559ffcf9157a3e8002c531275e03be45b1a728a8e6e41a4fcff03a9ac4"
+                         },
+                         {
+                             "path":  "skills/starrykit/references/mcp-workflow.md",
+                             "sha256":  "ec7ec23190fa4eb97124d08ac2bc1d22e466803b549616941faaa6e8fc48c945"
+                         },
+                         {
+                             "path":  "tests/plugin.test.mjs",
+                             "sha256":  "7e8cc31cac8bce71a46133a486ca871c5cefdc496ef19ba6b1086d5c9375da43"
+                         }
+                     ],
+    "source_code_executed":  false,
+    "plugin_or_mcp_registered":  false,
+    "dependencies_auto_installed":  false,
+    "automatic_updates":  false,
+    "wrapper":  "Locally authored SKILL.md references an unchanged source tree outside automatic skill discovery"
+}

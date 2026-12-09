@@ -1,0 +1,429 @@
+﻿{
+    "name":  "image-to-editable-ppt-skill",
+    "source":  "https://github.com/ningzimu/image-to-editable-ppt-skill.git",
+    "commit":  "660660309490f19be257a51fc2d9d6d87ce21b64",
+    "source_root":  "C:\\Users\\muham\\.agents\\presentation-sources\\image-to-editable-ppt-skill",
+    "entrypoint":  "skills/image-to-editable-ppt/SKILL.md",
+    "license":  "MIT",
+    "local_role":  "Object separation principles; no OCR/image API or credential use authorized",
+    "installed_at":  "2026-09-15T15:44:05.0032754+07:00",
+    "source_files":  [
+                         {
+                             "path":  ".gitignore",
+                             "sha256":  "b46a20cebaefd5f557e5beedfc8522e5ac624cfc9b5a8660b13d37ef145690b4"
+                         },
+                         {
+                             "path":  "AGENTS.md",
+                             "sha256":  "2b7f971390d423f59fbc7969098d09fab502d940bd7a173141990d732ff16358"
+                         },
+                         {
+                             "path":  "CHANGELOG.md",
+                             "sha256":  "a862c5d6475e664e379b10a2b83c13f477713243d6ff5a99921c186ca914b160"
+                         },
+                         {
+                             "path":  "LICENSE",
+                             "sha256":  "1db20bcc78e95cf5e2d189ea05e0f47498c6e8b9b9aec089f1c073fcd6bcb822"
+                         },
+                         {
+                             "path":  "README.md",
+                             "sha256":  "e295353da1eff3dbf23021c864d84ea9eefdb724ae316b57fcdcf14011e90f02"
+                         },
+                         {
+                             "path":  "README_en.md",
+                             "sha256":  "5f54e7add7b4a85e4bf2a4fbc3d0e27836dd37eeefe0e116cdbfb44ba46cb4ae"
+                         },
+                         {
+                             "path":  "README_ko.md",
+                             "sha256":  "d8c842120bc6f10b7ce030918e88fcf23dee6f54f32331ec3c9867debc712bae"
+                         },
+                         {
+                             "path":  ".github/pull_request_template.md",
+                             "sha256":  "a878ca993ada8150ea6df066389b92bb237864d62f68d3aee7ae6526b53bf244"
+                         },
+                         {
+                             "path":  ".github/workflows/changelog-check.yml",
+                             "sha256":  "c0ee403401887c05d19154fe1ba28cd9ed0a65722277a57867fff03c647d9ca6"
+                         },
+                         {
+                             "path":  ".github/workflows/ci.yml",
+                             "sha256":  "4a4ef1035357ff974019dcc1a5e897f520758944279fa85344aa5af1fba36b64"
+                         },
+                         {
+                             "path":  ".github/workflows/pr-title.yml",
+                             "sha256":  "2298aaf25e79912cce1d2ed66df0538ff40b025ff5e13c67c259bbfc88cee1d3"
+                         },
+                         {
+                             "path":  ".github/workflows/release.yml",
+                             "sha256":  "15e2a0279b3bc4c976594e2bb7adb3cb8115e2dc47253f61b372e82bdea19f99"
+                         },
+                         {
+                             "path":  "assets/codex-full-access-permission.png",
+                             "sha256":  "915c5502739646595c07328e4f4de64ace14cfa414442ad59c4fa56ea56f29d9"
+                         },
+                         {
+                             "path":  "assets/codia-noteslide-logo.png",
+                             "sha256":  "6ac3bf833b263a87a4618e205aacf675501e84ab10c4605c539e3c7b273f90d8"
+                         },
+                         {
+                             "path":  "assets/image-to-editable-ppt-overview.png",
+                             "sha256":  "d386b4e6066b6976b1d5f22dc8ea2c189fea3afdab46565da2e09184d3dd4f35"
+                         },
+                         {
+                             "path":  "assets/showcase-editable-ppt-result-investment-platform.png",
+                             "sha256":  "19e4e596e58283f112f5dca178d935c593558639d3f6b03c4c14e38d530d19d5"
+                         },
+                         {
+                             "path":  "assets/showcase-editable-ppt-result-market-snapshot.png",
+                             "sha256":  "893d7d4af8f8f14aeacff499efc60b15fb6777695bf5ccfaee3891e4e4a0f79c"
+                         },
+                         {
+                             "path":  "assets/showcase-editable-ppt-result-mdt-kidney-cancer.png",
+                             "sha256":  "084c621fd7fcb9c7ad494df509d5b23a639b22f82bd94988c286db87fd74b1ff"
+                         },
+                         {
+                             "path":  "assets/showcase-editable-ppt-result-status-report.png",
+                             "sha256":  "4d920714faac779cd5f63dd70e44a6eb46a8b7b4880ab2d65d8e4abf5057bd60"
+                         },
+                         {
+                             "path":  "assets/showcase-origin-investment-platform.png",
+                             "sha256":  "67513b8bfd7e029a56f7093e441c03b38e074ec70d27fbaeb5ea7ab96b671224"
+                         },
+                         {
+                             "path":  "assets/showcase-origin-market-snapshot.png",
+                             "sha256":  "8b4001267c7fc3e49953109c86d0eff2da0d763d847eaf74f34e829fc36b6e13"
+                         },
+                         {
+                             "path":  "assets/showcase-origin-mdt-kidney-cancer.jpg",
+                             "sha256":  "6bfcb842a713df1a73ecb3b7d9a401ccd34667116f7f9ed3825c34ad53d09fc6"
+                         },
+                         {
+                             "path":  "assets/showcase-origin-status-report.png",
+                             "sha256":  "9e46b9c913b1898ed0835884bc571ae5a7e7413893627c9211b3da320495ede6"
+                         },
+                         {
+                             "path":  "assets/skill_duo_intro.pdf",
+                             "sha256":  "499d83998239856d81b8e248d61d4d8d65420b55cf5dc611de8be887a5446f7c"
+                         },
+                         {
+                             "path":  "docs/.nojekyll",
+                             "sha256":  "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+                         },
+                         {
+                             "path":  "docs/design.md",
+                             "sha256":  "26d8152067540fd84bbbbf95d1330c9a965b9e8a01977eaefc6fda2c3350fc1b"
+                         },
+                         {
+                             "path":  "docs/faq.md",
+                             "sha256":  "bbfeaa98c28e4a62222574700dbcf75f110a7e4084334843ee8e2b000cfb3478"
+                         },
+                         {
+                             "path":  "docs/index.html",
+                             "sha256":  "e30ffe17daf1da64abb80e0bbcb14e5b52d59f9fe44122bec93013d3f3067f94"
+                         },
+                         {
+                             "path":  "docs/installation.md",
+                             "sha256":  "683cc486f679c028c1e1e97945dbb4d27b1b8e0b7b3ed0abbd521fdf34ca26d9"
+                         },
+                         {
+                             "path":  "docs/prompts.md",
+                             "sha256":  "23c431a2758524604e547bde7e6dc14beaab7226ec8f80b202c7bff9cc364ed5"
+                         },
+                         {
+                             "path":  "docs/quickstart.md",
+                             "sha256":  "2a55599f2a3f0a088b590a6fb7fdab75af81b7b22c63f831344dfc91b5c0bcf6"
+                         },
+                         {
+                             "path":  "docs/README.md",
+                             "sha256":  "1573a426ce3fbf07642cfac6ba1b18ccf2ac2d3d5331e8a61032e03eabe59a69"
+                         },
+                         {
+                             "path":  "docs/workflow.md",
+                             "sha256":  "a8f8d669270aaa8d3e60567c525660eb178dfbe06166c4f284b00e2240376922"
+                         },
+                         {
+                             "path":  "docs/_navbar.md",
+                             "sha256":  "5afc9cc03d2f78eb8e246076b4f99b050d87e91f036535de8cfa2da1ae903836"
+                         },
+                         {
+                             "path":  "docs/_sidebar.md",
+                             "sha256":  "dc18752f408af268feedc94b54a92602fef9fa79458eac0e93c68c62a397d301"
+                         },
+                         {
+                             "path":  "docs/en/design.md",
+                             "sha256":  "10fc47ebfe33401aa1ab3a9dca8c7ca82bfc751d561f99d0b5e186f9a8cb9686"
+                         },
+                         {
+                             "path":  "docs/en/faq.md",
+                             "sha256":  "898fe140b914c9080234ddf385877155817bb90207be339af63bf780142ad4a8"
+                         },
+                         {
+                             "path":  "docs/en/installation.md",
+                             "sha256":  "257394583af0920001e3d42e77fa7ea8fa113f3f91bcc69dd557a00baccf2439"
+                         },
+                         {
+                             "path":  "docs/en/prompts.md",
+                             "sha256":  "e27a643f536f0bd579380c35a62c33c63a4a26a500a015a708a3e48d85a1cc6f"
+                         },
+                         {
+                             "path":  "docs/en/quickstart.md",
+                             "sha256":  "fbd307caed128d21175cbd8e7e9ece9a6fc70c1d0f8d2cd6321ab65adfc1bb27"
+                         },
+                         {
+                             "path":  "docs/en/README.md",
+                             "sha256":  "7339679a661856e5cb964d47012bf32a48d9631262ed168b49248080292bee9e"
+                         },
+                         {
+                             "path":  "docs/en/workflow.md",
+                             "sha256":  "33f7d158f82a9f654db4fcc15486a056669fae24811ca09de031924ca776c6c4"
+                         },
+                         {
+                             "path":  "docs/en/_navbar.md",
+                             "sha256":  "9d9d9eb6b474b3b30bc260cb0387f1e49295fa11854230484b9de72b8d6bb2ad"
+                         },
+                         {
+                             "path":  "docs/en/_sidebar.md",
+                             "sha256":  "d5c204ccbfd605c5153275f68005d6ef8999e36ecaabc7c58d1c441cf6d094f1"
+                         },
+                         {
+                             "path":  "docs/ko/design.md",
+                             "sha256":  "6881260d3ad65d1f2de1e9cf7942a3c411d3c382a4705b7189918a2d52f777f6"
+                         },
+                         {
+                             "path":  "docs/ko/faq.md",
+                             "sha256":  "7cbb9298c88bce3cf9e4136537886ee844147f5a7f6b9431703e90a7a224ab13"
+                         },
+                         {
+                             "path":  "docs/ko/installation.md",
+                             "sha256":  "27b3f71e4efea950f18a4d2c5530ccd53bdc364a3cab1e201ecc50efb66fb99f"
+                         },
+                         {
+                             "path":  "docs/ko/prompts.md",
+                             "sha256":  "06bbf46323ce9554337ce3c6ab2ab873995f91d17b4bca9c682f230c9f48c0a7"
+                         },
+                         {
+                             "path":  "docs/ko/quickstart.md",
+                             "sha256":  "9a1d8039cdd6415c25c8c39bbf5da546935dbe954892cf8b13e880f41bb3ddcd"
+                         },
+                         {
+                             "path":  "docs/ko/README.md",
+                             "sha256":  "9ac5d46304a2c0756266b55beaea3c51077a99b07ce292d6d07ac9988e4fe6cd"
+                         },
+                         {
+                             "path":  "docs/ko/workflow.md",
+                             "sha256":  "c1e4d9df5580ef8727ad18729c5b9fb8c353456f799b577f02e4ef5bde9f4dc4"
+                         },
+                         {
+                             "path":  "docs/ko/_navbar.md",
+                             "sha256":  "dd6a8305318e79eeee10a0c026e6850755f0d703d3f93b5073f3499b010cce17"
+                         },
+                         {
+                             "path":  "docs/ko/_sidebar.md",
+                             "sha256":  "c87da4a654c30c3599dcfd00281f82405c478977cf0e864e9da9c9420d9fa175"
+                         },
+                         {
+                             "path":  "skills/image-to-editable-ppt/SKILL.md",
+                             "sha256":  "b1f7e07d4a8f7ead35d95a0d7dd18230850f403c814ebacbf3f006d0221da85c"
+                         },
+                         {
+                             "path":  "skills/image-to-editable-ppt/agents/openai.yaml",
+                             "sha256":  "a971fe9fdce0d9350b11a04532054dd2c150994256f288d9ae7330b0ac7f1d9b"
+                         },
+                         {
+                             "path":  "skills/image-to-editable-ppt/cli/pyproject.toml",
+                             "sha256":  "4e4bf49b59aca58dfc26e0835c316f4f94916dfd8106e72478266c0f7c3e7780"
+                         },
+                         {
+                             "path":  "skills/image-to-editable-ppt/cli/editppt/cli.py",
+                             "sha256":  "fd49ed1fcf3abfd2bcb0929df1665e68d1bb68e7b4583ea79d3633088c8c81f3"
+                         },
+                         {
+                             "path":  "skills/image-to-editable-ppt/cli/editppt/__init__.py",
+                             "sha256":  "b6f403f4aa16c546d8031f24ada5f9994c5002bb17e835eb1e0789bd0cc85d52"
+                         },
+                         {
+                             "path":  "skills/image-to-editable-ppt/cli/editppt/runtime/build_pptx_from_manifest.py",
+                             "sha256":  "8b965ad2dc530e1090cc3288cc27e75eeeb427dc8845332660f315d67a05707d"
+                         },
+                         {
+                             "path":  "skills/image-to-editable-ppt/cli/editppt/runtime/configure_image_backend.py",
+                             "sha256":  "693f6a0584a3d2b553ab694a4a4bad052bf955c327f392a1a9c0a07930515da3"
+                         },
+                         {
+                             "path":  "skills/image-to-editable-ppt/cli/editppt/runtime/deck_run_state.py",
+                             "sha256":  "c880a6a212c6ac2e8956ce7e6995020231bc5e5931afb6b70d3be239d507441e"
+                         },
+                         {
+                             "path":  "skills/image-to-editable-ppt/cli/editppt/runtime/deck_text_hints.py",
+                             "sha256":  "d85aad0a1790688316d9ddc38d30d2d63247dd56a75424c076b5b26bfa1e4ca1"
+                         },
+                         {
+                             "path":  "skills/image-to-editable-ppt/cli/editppt/runtime/finalize_deck_run.py",
+                             "sha256":  "db2347b415c6f3ea6db129a2645596a5f044f7d3a6f8c9ffeeb4f4bce9676bd7"
+                         },
+                         {
+                             "path":  "skills/image-to-editable-ppt/cli/editppt/runtime/formula_renderer.py",
+                             "sha256":  "32d939bfa2e82ed87b891c914f67b54c2103f07a5f0f8e6da7ce9a96c9c1bcc4"
+                         },
+                         {
+                             "path":  "skills/image-to-editable-ppt/cli/editppt/runtime/image_gen.py",
+                             "sha256":  "0b56e8e289241b964929b9b4e36f1eba1574238525673daee52282a20cd759e5"
+                         },
+                         {
+                             "path":  "skills/image-to-editable-ppt/cli/editppt/runtime/main.py",
+                             "sha256":  "ff840e8235c8de25df6657d1858ea6665a1b3385905fc6c8f33b769dacd8b6e7"
+                         },
+                         {
+                             "path":  "skills/image-to-editable-ppt/cli/editppt/runtime/make_page_contact_sheet.py",
+                             "sha256":  "3bbbc5db4e7be8ee6166da8ea35c81d04e28be8d0fd9f5f1ab318280f113f348"
+                         },
+                         {
+                             "path":  "skills/image-to-editable-ppt/cli/editppt/runtime/native_tables.py",
+                             "sha256":  "29b4b05fcbe4d7a87b7979aa5b79c6abe19aba9bab3c3cdd3b86d8cc0982773b"
+                         },
+                         {
+                             "path":  "skills/image-to-editable-ppt/cli/editppt/runtime/paddle_text_hints.py",
+                             "sha256":  "d55f68fff77b481a065b07020dee7637767bfffe90b356e20498918950f2fa60"
+                         },
+                         {
+                             "path":  "skills/image-to-editable-ppt/cli/editppt/runtime/page_job_status.py",
+                             "sha256":  "7958849668d31dd222629a3059c9b00e36894b18155d99348ec33584801c1d6b"
+                         },
+                         {
+                             "path":  "skills/image-to-editable-ppt/cli/editppt/runtime/page_text_metrics.py",
+                             "sha256":  "5ff9f78e3e18d52443284ead5c8871143b1383ef7677aa699d68f5ceeeadb955"
+                         },
+                         {
+                             "path":  "skills/image-to-editable-ppt/cli/editppt/runtime/path_geometry.py",
+                             "sha256":  "883fbb7086764dca2a6f1b83e801938cd26ae7dc44fc839144413b93335c3987"
+                         },
+                         {
+                             "path":  "skills/image-to-editable-ppt/cli/editppt/runtime/prepare_deck_run.py",
+                             "sha256":  "02d949fc1b2d29be2631f35efcf57efd39c3f491533bdb9c3fb6b73dc320b8a0"
+                         },
+                         {
+                             "path":  "skills/image-to-editable-ppt/cli/editppt/runtime/process_asset_sheet.py",
+                             "sha256":  "9f2ca9c5491fa1fda0e4c897f7f0b41723ff7f63a46a5325d9bea617227a50c2"
+                         },
+                         {
+                             "path":  "skills/image-to-editable-ppt/cli/editppt/runtime/record_imagegen_result.py",
+                             "sha256":  "8c1eb4f50f2d67d45d3b1b4d53df84592337c69ad8ec9b3abd878829b56b8789"
+                         },
+                         {
+                             "path":  "skills/image-to-editable-ppt/cli/editppt/runtime/record_page_dispatch.py",
+                             "sha256":  "5e64bb0c4522f3b2bb6c5209949f4fbbd014fccbf426e373313d25d378c2c9d6"
+                         },
+                         {
+                             "path":  "skills/image-to-editable-ppt/cli/editppt/runtime/record_page_result.py",
+                             "sha256":  "012a0721e915f9c54e57ee882bf17f01e0b44f0475ace0726da8eb69df3fcdf8"
+                         },
+                         {
+                             "path":  "skills/image-to-editable-ppt/cli/editppt/runtime/remove_chroma_key.py",
+                             "sha256":  "a81844c908c32ae579f9885abf98112d801aef0882a94026db7b077a607965b2"
+                         },
+                         {
+                             "path":  "skills/image-to-editable-ppt/cli/editppt/runtime/reset_page_job.py",
+                             "sha256":  "8bb9d6ae5d32a2b00c547f480ca6824b8df3e6b1b8a60d78d579e395d6dcadaf"
+                         },
+                         {
+                             "path":  "skills/image-to-editable-ppt/cli/editppt/runtime/runtime_env.py",
+                             "sha256":  "170d7ffc7a10a81e2b0756c9e203add4dc342d81c6b5d23e9d237e4b88c9d38e"
+                         },
+                         {
+                             "path":  "skills/image-to-editable-ppt/cli/editppt/runtime/split_alpha_components.py",
+                             "sha256":  "d6518f49967d1a7ad94147272e7e7d2aef23ee7c5575f445feb64bb85e9dd408"
+                         },
+                         {
+                             "path":  "skills/image-to-editable-ppt/cli/editppt/runtime/text_hints.py",
+                             "sha256":  "a973e2b033ec188093abb9834d61c3aa60ce51142d339bd23c7c55e9676b6712"
+                         },
+                         {
+                             "path":  "skills/image-to-editable-ppt/cli/editppt/runtime/validate_pptx.py",
+                             "sha256":  "aa7e883b5a67d7be808132992646d6372d8f5ec00378c779ca0bc6f85dd4acb9"
+                         },
+                         {
+                             "path":  "skills/image-to-editable-ppt/cli/editppt/runtime/_input_normalization.py",
+                             "sha256":  "a6a94b66b45003cc514157e392a5151c483bab7e547321013f61ff1a6d165fec"
+                         },
+                         {
+                             "path":  "skills/image-to-editable-ppt/cli/editppt/runtime/_page_artifacts.py",
+                             "sha256":  "5a89534fc028f8a863b8c28b3851b8fb2c6f567dbbbfae2f7b60a2d4a6ccb281"
+                         },
+                         {
+                             "path":  "skills/image-to-editable-ppt/cli/editppt/runtime/__init__.py",
+                             "sha256":  "9bbccf398638395c225941aae78726da1b1ff0786b359d7854abb5dacad7475d"
+                         },
+                         {
+                             "path":  "skills/image-to-editable-ppt/prompts/page-worker.md",
+                             "sha256":  "323ed0eb56e65dc584e8e08ac61852e9f5e363f10a48c4a834245b82aacd8388"
+                         },
+                         {
+                             "path":  "skills/image-to-editable-ppt/references/cli-helper.md",
+                             "sha256":  "50590fc3d9a5e4e3c0c7756565d3c78905d59ac99df6a84e21d22c874390ab86"
+                         },
+                         {
+                             "path":  "skills/image-to-editable-ppt/references/manifest-schema.md",
+                             "sha256":  "f8e277feffa30702c1fd9e059b33a0868a43ad2b56a3bf506bc4e5fc061b5c93"
+                         },
+                         {
+                             "path":  "skills/image-to-editable-ppt/references/page-decision-tree.md",
+                             "sha256":  "532e1812027e1b1935b98b0632c377c81140ba6cd5e3094cff3a73a40e8bb173"
+                         },
+                         {
+                             "path":  "skills/image-to-editable-ppt/scripts/build-page-worker-prompt.py",
+                             "sha256":  "9c2b6b0b2cc257386eeac6e3705f465089f52cb067090ce3d40f8fdd6605c1fd"
+                         },
+                         {
+                             "path":  "tests/test_alpha_regions.py",
+                             "sha256":  "db687a10bcda4f3073ff8e2ebee5f22d2e63fd1e6889a0e0ee89b55b0c8c11b3"
+                         },
+                         {
+                             "path":  "tests/test_dispatch_concurrency.py",
+                             "sha256":  "681744bedfb1b71509275e946a0903a7f1864cfbd80f81a034133b9e4989cc73"
+                         },
+                         {
+                             "path":  "tests/test_formula_renderer.py",
+                             "sha256":  "22a0f26aeea5e02c379c2183829eda44bd20e6377f295a7059e0542ace5202be"
+                         },
+                         {
+                             "path":  "tests/test_image_models.py",
+                             "sha256":  "d7cabd400956cd65b354bebeeb70b30e19a2f141c885d5a27d0546454d0da1c6"
+                         },
+                         {
+                             "path":  "tests/test_multi_agent_backend.py",
+                             "sha256":  "f9214f08221b135a04526ee6062cc2401d1746c2abf5498dfac7c621824229d6"
+                         },
+                         {
+                             "path":  "tests/test_native_tables.py",
+                             "sha256":  "98f561ecdf2a635584422ec80420bdfe7f0585a47758fba80ed58235e6661e2b"
+                         },
+                         {
+                             "path":  "tests/test_page_hints.py",
+                             "sha256":  "7fd1e68c4e4b229c3a4f85403ffff1c8671c03d115c9ac65a30117ca3d8fd4af"
+                         },
+                         {
+                             "path":  "tests/test_path_geometry.py",
+                             "sha256":  "2011e1e17ff91953e2e6880c2a0b19d83e205ca9fcc413de164ec4727ffc6c14"
+                         },
+                         {
+                             "path":  "tests/test_quality_contracts.py",
+                             "sha256":  "ab742b23377cb685baeec1cead253fe67ba7789f8f7c79a1041e8592e370afe5"
+                         },
+                         {
+                             "path":  "tests/test_script_inventory.py",
+                             "sha256":  "455762255b5f89715c8b9bfdd7e2b50f8b7ba4a1e3af173145c31a5cf74f394b"
+                         },
+                         {
+                             "path":  "tests/test_slide_layout.py",
+                             "sha256":  "dba644241985c16a36699a8fcdabbca367e9a879d8e6985ac6128a6ae56d1158"
+                         },
+                         {
+                             "path":  "tests/test_table_validation.py",
+                             "sha256":  "14cfa517ce0d12d8d433787490b8b9a88a979e812121de39bcd55f06ed9d4502"
+                         }
+                     ],
+    "source_code_executed":  false,
+    "plugin_or_mcp_registered":  false,
+    "dependencies_auto_installed":  false,
+    "automatic_updates":  false,
+    "wrapper":  "Locally authored SKILL.md references an unchanged source tree outside automatic skill discovery"
+}

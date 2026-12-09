@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "provenance": {
+    "source": "BRI_Design_System_v5.html",
+    "sections": ["SC", "SLATE", "buildCSS"],
+    "status": "Internal presentation adaptation; not a corporate-approved BRI template"
+  },
+  "fonts": {"heading": "Inter SemiBold", "body": "Inter"},
+  "brand": {"blue": "00529C", "orange": "F37021", "orange_text": "8E380E", "orange_dark": "BF5118"},
+  "light": {"background": "FFFFFF", "surface": "F0F4F8", "card": "FFFFFF", "text": "0D1F35", "secondary": "4D6880", "muted": "8FA5BE", "border": "D0D9E5", "accent": "00529C"},
+  "dark": {"background": "091525", "deepest": "060D1A", "surface": "0D1E38", "alternate": "152B4E", "elevated": "1B3860", "text": "EAF2FC", "secondary": "7AAED8", "muted": "4A6880", "border": "274E80", "accent": "78ADE8", "orange": "FFB16E"},
+  "semantic": {"success": "065D46", "success_fill": "ECFDF6", "warning": "8C4204", "warning_fill": "FFFBEB", "error": "8D0D0D", "error_fill": "FFF1F1", "info": "002C57", "info_fill": "EBF4FF"},
+  "charts": {"light": ["00529C", "BF5118", "097970", "4338CA", "B01010"], "dark": ["78ADE8", "FFB16E", "5DE4DF", "A5B4FC", "FFA3A3"]},
+  "presentation": {
+    "width_pt": 960, "height_pt": 540, "margin_pt": 48,
+    "body": {"x": 48, "y": 170, "w": 864, "h": 280},
+    "font_ladder": [66, 40, 32, 24, 20, 16, 14, 12, 10, 8],
+    "max_sizes_per_slide": 3, "main_body_pt": 20, "reference_body_pt": 16, "furniture_pt": 12,
+    "text_contrast_min": 4.5, "nontext_contrast_min": 3.0,
+    "layouts": {"cover": "BRI_Cover_Dark", "section": "BRI_Section_Dark", "content": "BRI_Content_Light", "closing": "BRI_Closing_Dark"}
+  },
+  "pattern_order": ["brand_table", "native_line", "native_bar", "native_stack", "stat_row", "process_flow", "architecture", "comparison_spread", "photo_evidence", "statement", "editorial_columns"]
+}

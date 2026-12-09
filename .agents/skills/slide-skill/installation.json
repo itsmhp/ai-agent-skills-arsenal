@@ -1,0 +1,2317 @@
+﻿{
+    "name":  "slide-skill",
+    "source":  "https://github.com/icgma/slide-skill.git",
+    "commit":  "bf5c64265f4a9c6bc18f2274cf5520d7c8a6169d",
+    "source_root":  "C:\\Users\\muham\\.agents\\presentation-sources\\slide-skill",
+    "entrypoint":  "SKILL.md",
+    "license":  "MIT",
+    "local_role":  "Course narrative and SVG/native export guidance; runtime untested",
+    "installed_at":  "2026-09-15T15:44:02.7058316+07:00",
+    "source_files":  [
+                         {
+                             "path":  ".cursorrules",
+                             "sha256":  "40236cc7712efa1faf346ea13edea260fe5d20bcc05fde8129efdb3ee0440a4f"
+                         },
+                         {
+                             "path":  ".gitignore",
+                             "sha256":  "72e31427550872eb2bbbcfedd96c6f72aef78dd85b31e826709ecaf8cfc3f70e"
+                         },
+                         {
+                             "path":  "CONTRIBUTING.md",
+                             "sha256":  "973e2fd02c44b50ffeda167b6e2101eba2150fe5a1f47196d0afc17d631ebed3"
+                         },
+                         {
+                             "path":  "LICENSE",
+                             "sha256":  "48fa09bbcf713bbe6244a7b8e2c980c943050091bb7228aa4cbe46d23ad584d3"
+                         },
+                         {
+                             "path":  "NOTICE.md",
+                             "sha256":  "c62cbfcfdacf0f50484e39d49bfa6e74124bf05d493f2b9f131e4ceafc408a4c"
+                         },
+                         {
+                             "path":  "pyproject.toml",
+                             "sha256":  "bd70d6d46571382d20c367aa31e59d51f99a2c4b2d39726f580ade4a55bd7a08"
+                         },
+                         {
+                             "path":  "README.md",
+                             "sha256":  "554dfb314b9b0cf8781dbb8ac003355574e17019e8bd7c52b42c28dd133a48fe"
+                         },
+                         {
+                             "path":  "README.zh-CN.md",
+                             "sha256":  "ec1b08c43035da6d6498e7965811ec48d174720c1fba6c6743e0fd12bb540894"
+                         },
+                         {
+                             "path":  "requirements.txt",
+                             "sha256":  "f96808d289fa5a49e27e942e3f8d033cf7c7449a483cb4ce1f2e5e6da514d9a6"
+                         },
+                         {
+                             "path":  "SKILL.md",
+                             "sha256":  "c64b01e5e3f5c90d90a0db260ca6f044c3f6a58ef0dc246d685964dedc79e64a"
+                         },
+                         {
+                             "path":  ".github/copilot-instructions.md",
+                             "sha256":  "079392709aa75e1f89a1ff64a13dc0cb980eef5cc1d5431787959153dce046a8"
+                         },
+                         {
+                             "path":  "benchmarks/blind-review-results.md",
+                             "sha256":  "952d292456ed7bce221875be7a3b22e64202e059a298ab306fea5ee5d62da1b8"
+                         },
+                         {
+                             "path":  "benchmarks/comparison.svg",
+                             "sha256":  "84dee1044fbdfa3718b12df2aa2c0bbb0eef2c72e069adb4869d41829e0104be"
+                         },
+                         {
+                             "path":  "benchmarks/enumeration.svg",
+                             "sha256":  "5a18db1ce634f71d234c90c0dfd039a676fea683b9c4d0c23e048a37399bffb1"
+                         },
+                         {
+                             "path":  "benchmarks/hierarchy-definition.svg",
+                             "sha256":  "71778001eb28d66493a485a81b3aa13e22c8ce6f35aed51365c14cb29fb578f8"
+                         },
+                         {
+                             "path":  "benchmarks/local-renderer-decision.md",
+                             "sha256":  "c55b39c1016d33f42b97e5ca4643a1a69641dd95729ef8e75aedb3460b26f7dc"
+                         },
+                         {
+                             "path":  "benchmarks/metric.svg",
+                             "sha256":  "f8412cb86e9f16c3e5888a281ed764ca6acb891e7c24ea321041ded6faf39d33"
+                         },
+                         {
+                             "path":  "benchmarks/quote.svg",
+                             "sha256":  "d3ea9f2748420cc2733111f1c4ba48cf907401bb5c114138112e3b3509f6311f"
+                         },
+                         {
+                             "path":  "benchmarks/render-comparison.geometry.html",
+                             "sha256":  "0d8d8c7e3aadc2b9fda0e0d379bc683d5053bba23f3d5cf801e46944eee15229"
+                         },
+                         {
+                             "path":  "benchmarks/render-comparison.html",
+                             "sha256":  "84a2f81d01e45fafcf1d5dd1745b350af036a71f25d5bd50c4ec64bdaf6c70ec"
+                         },
+                         {
+                             "path":  "benchmarks/render-comparison.no-text.html",
+                             "sha256":  "e571fd3d0894068e7fcf117b6eb713ad7088a6875d186bffa0b7593afd9e5b8d"
+                         },
+                         {
+                             "path":  "benchmarks/render-comparison.no-text.png",
+                             "sha256":  "bbc613cc383439bdce8a837b5ef795d1bfc6a6cf9fe19fd6ee29aa32bfa403c6"
+                         },
+                         {
+                             "path":  "benchmarks/render-comparison.png",
+                             "sha256":  "ee236ef2d85dcdd4f426a76420987a64ca717e2bf28bc62b9518aa59b4323047"
+                         },
+                         {
+                             "path":  "benchmarks/render-enumeration.geometry.html",
+                             "sha256":  "3a61604f90dc3efb5974155dd5cbd535239ca0097b790239b98723d3fecc2ab4"
+                         },
+                         {
+                             "path":  "benchmarks/render-enumeration.html",
+                             "sha256":  "26c5215daf5ccbaeff7853258441adfe9c489d814105c3d5419358a50eb54988"
+                         },
+                         {
+                             "path":  "benchmarks/render-enumeration.no-text.html",
+                             "sha256":  "8e5abf3e938b6d34b607f1ccb19810c03858cedf009f7e30ed0446a9724e4bf1"
+                         },
+                         {
+                             "path":  "benchmarks/render-enumeration.no-text.png",
+                             "sha256":  "6c4182c4b26e2daec5e9485a2cff18ade179a73b5af5e5b71ec48e3868800801"
+                         },
+                         {
+                             "path":  "benchmarks/render-enumeration.png",
+                             "sha256":  "a0315c682214487561c55bbc7166fd9170e715f6ee4f95310b41fa3879a12156"
+                         },
+                         {
+                             "path":  "benchmarks/render-hierarchy-definition.geometry.html",
+                             "sha256":  "cef2b01d330e48e1ce2cd19df8e534a5c458dcfad83fc05459e2baf362b4f5bc"
+                         },
+                         {
+                             "path":  "benchmarks/render-hierarchy-definition.html",
+                             "sha256":  "5db7e341ec488d24c1ad9ddb452b2def6d04ff37b1b2c50bed57f15a4d16d5f7"
+                         },
+                         {
+                             "path":  "benchmarks/render-hierarchy-definition.no-text.html",
+                             "sha256":  "6de0e669460297d7c4a9d43613ad94633f37eccc3a278bb489f27ecfb2c5b13d"
+                         },
+                         {
+                             "path":  "benchmarks/render-hierarchy-definition.no-text.png",
+                             "sha256":  "3e07db416d76f88de2a385211de44bf0aa20ce5419a6b01b16633e389d8b9396"
+                         },
+                         {
+                             "path":  "benchmarks/render-hierarchy-definition.png",
+                             "sha256":  "987623be7f5c2a80103c3ed76d3391c95132bd90ee231531d70a30d54667bc22"
+                         },
+                         {
+                             "path":  "benchmarks/render-metric.geometry.html",
+                             "sha256":  "cc3ebdbf5cf8deb2037b8094fb0295c17a47c119aea349cabcce839eac48aa31"
+                         },
+                         {
+                             "path":  "benchmarks/render-metric.html",
+                             "sha256":  "0c22fd7c0d6c4fd7f6fd92db4ca799782652f54821a530ff14792ebfefdcd3ab"
+                         },
+                         {
+                             "path":  "benchmarks/render-metric.no-text.html",
+                             "sha256":  "f3aa93b5ae6f5feb457dadd3032bd3fd34ea1d8d8a2fe16f449c1fa0f44538d7"
+                         },
+                         {
+                             "path":  "benchmarks/render-metric.no-text.png",
+                             "sha256":  "079b8d4bd7e126677ecfdd11eb4321cbd3c928fe3909449afc906b5f5b96fb01"
+                         },
+                         {
+                             "path":  "benchmarks/render-metric.png",
+                             "sha256":  "70fe6010d7b5552ea6e1afc44957c7304ad35aebe5410dfd01bab142f01ebf6d"
+                         },
+                         {
+                             "path":  "benchmarks/render-quote.geometry.html",
+                             "sha256":  "c70a4ed176534b073eb550e30333cbc2723575050bcaab3d1746744d399a9f54"
+                         },
+                         {
+                             "path":  "benchmarks/render-quote.html",
+                             "sha256":  "5aa3cfb62fe576395b8ce76ece5c47a8f441a097d4f5651823ed750d3f6f3280"
+                         },
+                         {
+                             "path":  "benchmarks/render-quote.no-text.html",
+                             "sha256":  "c0cdfcb3ea26f286ec64af5911f39f41811a1dc242e9986ef54ebb0ad1842821"
+                         },
+                         {
+                             "path":  "benchmarks/render-quote.no-text.png",
+                             "sha256":  "878c397cfde67c8ad3d9ac51961b3e294604cebfe221cb01dce09926a2bbabea"
+                         },
+                         {
+                             "path":  "benchmarks/render-quote.png",
+                             "sha256":  "c8acea4d02012d473618676a87a194de0b3a096cd37b24156bbcdda7901395f0"
+                         },
+                         {
+                             "path":  "benchmarks/render-sequence.geometry.html",
+                             "sha256":  "ad614df3071482cf6e8af1880a4745275c4e92063fe27379012ec47e3756667b"
+                         },
+                         {
+                             "path":  "benchmarks/render-sequence.html",
+                             "sha256":  "5ddff31e22df5664a1de8f831976e6f07442279786c05c30af4431d0772f3f67"
+                         },
+                         {
+                             "path":  "benchmarks/render-sequence.no-text.html",
+                             "sha256":  "6ca41cf936106477c0357a47893ff23c5fa5ad1c953c83ab6fdc61cdb5bfbb13"
+                         },
+                         {
+                             "path":  "benchmarks/render-sequence.no-text.png",
+                             "sha256":  "8c73daf04206fd2ef9ac006b3ff02d75cc04db16e2f4d65e6af1d6cdbdd019f9"
+                         },
+                         {
+                             "path":  "benchmarks/render-sequence.png",
+                             "sha256":  "ec13cc267892c5d49db6abad050a7cf2f14209fce58b95804b3f46dc389bb39d"
+                         },
+                         {
+                             "path":  "benchmarks/sequence.svg",
+                             "sha256":  "9e66a16feae809323445090109c76661dcac8aa4287aa7b5b940516af2ef16ba"
+                         },
+                         {
+                             "path":  "benchmarks/six-family-manifest.json",
+                             "sha256":  "38e54d6dcbf3dc6d72706e030422fb103b131436a179d11d62f67cb1a91dc3f4"
+                         },
+                         {
+                             "path":  "benchmarks/briefs/comparison.md",
+                             "sha256":  "3c711242f4776d841b89875626f6d0c6d98d8174bffdac8020a4f46eba7945be"
+                         },
+                         {
+                             "path":  "benchmarks/briefs/enumeration.md",
+                             "sha256":  "a0c7e0bc0a29542a5ef6bcd29671f6766fa9fc74b59cbe85a2a7096ba59171eb"
+                         },
+                         {
+                             "path":  "benchmarks/briefs/hierarchy-definition.md",
+                             "sha256":  "ba77bfa926702fd1fac26a349f8125d4780af75bc9c70ae337a1aeaf5f64044a"
+                         },
+                         {
+                             "path":  "benchmarks/briefs/metric.md",
+                             "sha256":  "f634578cb0eba333c48160471ab98069de1744a23c948de54506e11bea256969"
+                         },
+                         {
+                             "path":  "benchmarks/briefs/quote.md",
+                             "sha256":  "1c93dd6fbacc9ebe2dd635e13fb492c7e9f756aafdc2571238ee5c5549aaccd5"
+                         },
+                         {
+                             "path":  "benchmarks/briefs/sequence.md",
+                             "sha256":  "9d4cd8824f403754e908927c3e3338c4074b6a30f2312230152b7ed618dae58e"
+                         },
+                         {
+                             "path":  "docs/.nojekyll",
+                             "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                         },
+                         {
+                             "path":  "docs/ARCHITECTURE.md",
+                             "sha256":  "a013eba81e7d470864dd12a259f2adb50b2f3c3323f09c2314a89b8f7f30a70d"
+                         },
+                         {
+                             "path":  "docs/CONFIGURATION.md",
+                             "sha256":  "5ba24a47c2d70b8d7a7d9a733baa9ec18fef2920958de1491c8063d2f838339a"
+                         },
+                         {
+                             "path":  "docs/DEVELOPMENT.md",
+                             "sha256":  "baa80deaf9f2442260029f8e6f62e6b2e29c66149f9f9f09f4136aa881228fe6"
+                         },
+                         {
+                             "path":  "docs/GETTING-STARTED.md",
+                             "sha256":  "f3b12e0af13117d099ba6fc4f7e5d627fd2aadbe2aaaf4af176597d5a19784e7"
+                         },
+                         {
+                             "path":  "docs/index.html",
+                             "sha256":  "89e9b1b0c8885d2d6b19b95e3a48835b61de020ce514f448257bae5c5c25c3b5"
+                         },
+                         {
+                             "path":  "docs/TEMPLATES.md",
+                             "sha256":  "e52a762ee6b35599a120e888e89a628d5b7432264a3148021e33cf4f35661408"
+                         },
+                         {
+                             "path":  "docs/TESTING.md",
+                             "sha256":  "aa9b7455f22a64dcfa20387e345f6eecd878265363a1ea371a2a07801a9508e5"
+                         },
+                         {
+                             "path":  "docs/USAGE.md",
+                             "sha256":  "134dee8b10ca5f2a7f3b4da4c7b1686480143d323e96ddda9e6eb7343425c55a"
+                         },
+                         {
+                             "path":  "docs/examples/aca-thesis/aca-thesis.pptx",
+                             "sha256":  "730413fc7ec75e71dd670ef61ce8b2fb610298851f8d557d46d7b4b18087ae17"
+                         },
+                         {
+                             "path":  "docs/examples/aca-thesis/cover.png",
+                             "sha256":  "07f28c9bc445d316570d6dba8fe23cd50cf79c9ef7280356971437b2e7d366db"
+                         },
+                         {
+                             "path":  "docs/examples/aca-thesis/preview.gif",
+                             "sha256":  "baa76189787033eb0dcbb0befb2d4d23f991bbf321d2aa0196c28af064b1b454"
+                         },
+                         {
+                             "path":  "docs/examples/biz-mck-strategy/biz-mck-strategy.pptx",
+                             "sha256":  "0a7fcf5490024802f622876a0030074af837cb6d09b0808ac598b88c74c9373d"
+                         },
+                         {
+                             "path":  "docs/examples/biz-mck-strategy/cover.png",
+                             "sha256":  "aa950764d53f0b6f4714e21099b35b5488c87f950bc07f384c2ccbfca086e103"
+                         },
+                         {
+                             "path":  "docs/examples/biz-mck-strategy/preview.gif",
+                             "sha256":  "8647bbf24d1960dc869e4f2f83a9677c262730456198aef9939aa48d85800f4a"
+                         },
+                         {
+                             "path":  "docs/examples/edu-stem/cover.png",
+                             "sha256":  "b21c337d79a3e7e79cbeeaca706efb84e09dcf5de98d9e901b9edf0f1730d6fa"
+                         },
+                         {
+                             "path":  "docs/examples/edu-stem/edu-stem.pptx",
+                             "sha256":  "e959f8085fbffd7defc33a8dd2f2a541299336f07f443b4d626ef88efe5247ad"
+                         },
+                         {
+                             "path":  "docs/examples/edu-stem/preview.gif",
+                             "sha256":  "95f07426d1d8ff97e3559fbf9caed4cf01123b3e43c57f8f095a24c63cefc6ad"
+                         },
+                         {
+                             "path":  "docs/examples/gov-work-report/cover.png",
+                             "sha256":  "3d83a0f7ed6f2d36ac20e4f21d2976c731372f7ff5067d62e7f49edfb589e455"
+                         },
+                         {
+                             "path":  "docs/examples/gov-work-report/gov-work-report.pptx",
+                             "sha256":  "139eca5c276b71034dbd347da88838815f4c06a24a9ba3e647043759ce19223c"
+                         },
+                         {
+                             "path":  "docs/examples/gov-work-report/preview.gif",
+                             "sha256":  "e95a58aad6bd6bc0de41cf7d7f3a200e95195a78f6136b95eea1fdc29d7c2a2f"
+                         },
+                         {
+                             "path":  "docs/examples/mkt-campaign/cover.png",
+                             "sha256":  "85c2dc8a9574f897157cb673cae15cd562d3c7997066e86adb173b2a086a2473"
+                         },
+                         {
+                             "path":  "docs/examples/mkt-campaign/mkt-campaign.pptx",
+                             "sha256":  "2db62c943334f985f700cdcb1df60d1289ce78376522bafbe356c95679976ab0"
+                         },
+                         {
+                             "path":  "docs/examples/mkt-campaign/preview.gif",
+                             "sha256":  "f5ae5cd5d00bd2925f1b43303bafb56ea17815a737b862fd5e4cf641db448a5f"
+                         },
+                         {
+                             "path":  "docs/examples/pitch-seed/cover.png",
+                             "sha256":  "ef6df7052be4e67598270af18950409fe1d25e086acf1f8e2ed8a662217fc0bb"
+                         },
+                         {
+                             "path":  "docs/examples/pitch-seed/pitch-seed.pptx",
+                             "sha256":  "b08b02017ce668f2de3ca1b7572d2ac0262b126d53ed9bcb89e745eadf85a64c"
+                         },
+                         {
+                             "path":  "docs/examples/pitch-seed/preview.gif",
+                             "sha256":  "3633dd197d6a83455693225607293812c43696bb6578898cd16a3ed01952805c"
+                         },
+                         {
+                             "path":  "docs/examples/prod-keynote/cover.png",
+                             "sha256":  "ab08b4f998e4dfa32ae35d16e7395633685ab7f3ea55fb27521b8dcce6e8ea28"
+                         },
+                         {
+                             "path":  "docs/examples/prod-keynote/preview.gif",
+                             "sha256":  "30a4aa7572cf1a8b7359d22bfbfe541930b80d32f1842ee303f19c226b44a715"
+                         },
+                         {
+                             "path":  "docs/examples/prod-keynote/prod-keynote.pptx",
+                             "sha256":  "9c8b9496403414ef649f6d1cb42e65138f25f0fcf752eccb989818fde9d1c10b"
+                         },
+                         {
+                             "path":  "docs/examples/rep-monthly/cover.png",
+                             "sha256":  "820bf9dd42bf36167f9d0cbd6a476319ebb7e1f95c1de81b7403e65efd9209f0"
+                         },
+                         {
+                             "path":  "docs/examples/rep-monthly/preview.gif",
+                             "sha256":  "b8eb5f4981baa10c0cbf92126b1cc450e11e4e8a11c13d648fda8e6f167afa45"
+                         },
+                         {
+                             "path":  "docs/examples/rep-monthly/rep-monthly.pptx",
+                             "sha256":  "37995c54df1e7743100f576c151b48e60a40f02c8c88d1c89b14740302a00df8"
+                         },
+                         {
+                             "path":  "docs/examples/tech-conf-talk/cover.png",
+                             "sha256":  "667d57eed9d078cb63764729fce0cc5ad5919c6b3b82f9ebfee283f9f9f2c865"
+                         },
+                         {
+                             "path":  "docs/examples/tech-conf-talk/preview.gif",
+                             "sha256":  "69089820127808bc9e421db1cfc0415ac8e4fc04c66444bba36227c638a2bae6"
+                         },
+                         {
+                             "path":  "docs/examples/tech-conf-talk/tech-conf-talk.pptx",
+                             "sha256":  "12f930fa8f753858b42af02c74dc19e0c8114c1c5fa95f0ab291898759c89272"
+                         },
+                         {
+                             "path":  "docs/examples/trn-onboarding/cover.png",
+                             "sha256":  "a655cbcaefb99018851b7c6b81d709e45641ee4397987d79cd43f01daa1fb8e6"
+                         },
+                         {
+                             "path":  "docs/examples/trn-onboarding/preview.gif",
+                             "sha256":  "b6c933b980441a46ccf260a57d5989aa20c1c1d4c38403a58b752d3a8199f98e"
+                         },
+                         {
+                             "path":  "docs/examples/trn-onboarding/trn-onboarding.pptx",
+                             "sha256":  "eed1b84e9defad47da8201f88a2cc75449be1352b313840ae77c87167ac4c478"
+                         },
+                         {
+                             "path":  "docs/screenshots/competition-outline.txt",
+                             "sha256":  "496c364bdbfec363bf9e8aebaa46b4ecf2dc1fe1b2d08c2d634ba7bf85e976d7"
+                         },
+                         {
+                             "path":  "docs/screenshots/competitions-list.txt",
+                             "sha256":  "5454ded3eefd9a8cab853ea9bfabbe774a4fabaa304858b8c2840ea9443ef3ce"
+                         },
+                         {
+                             "path":  "docs/screenshots/competition_outline.md",
+                             "sha256":  "496c364bdbfec363bf9e8aebaa46b4ecf2dc1fe1b2d08c2d634ba7bf85e976d7"
+                         },
+                         {
+                             "path":  "docs/screenshots/draft-notes-report.txt",
+                             "sha256":  "51d568dd5d38a9b0b70dbc57c21e692b5aa37f632856842b4843dd3038cd57ad"
+                         },
+                         {
+                             "path":  "docs/screenshots/gallery.html",
+                             "sha256":  "933d1e1df60037ee659bd9c7c8a110664da3ecaedbf62cc840c9616bd9fe1624"
+                         },
+                         {
+                             "path":  "docs/screenshots/mimo-voices.txt",
+                             "sha256":  "e996bde59d1ef8ce4a0975e5786bf25529ef6e97a0057688fb3dabec6d4f6a4f"
+                         },
+                         {
+                             "path":  "docs/screenshots/notes_example.md",
+                             "sha256":  "8c5d8854205ffcfd7ce3cd4c8efd693bcef24005a1933e3032936cdd5276b0f1"
+                         },
+                         {
+                             "path":  "docs/screenshots/rehearsal-report.txt",
+                             "sha256":  "6a415bae5ce06e0d135333ab4e9c8b93adbdb1902bf6a910836353e3667b5a1d"
+                         },
+                         {
+                             "path":  "docs/screenshots/slides/slide_01.svg",
+                             "sha256":  "86c0d36cd2432e9cfde1802740529a12962c805338ba142097336cf2c5adb3bf"
+                         },
+                         {
+                             "path":  "docs/screenshots/slides/slide_02.svg",
+                             "sha256":  "7565add395e84f5be2572e9c0bb2240d36696d65f4c9d0323a82932c8eb3f356"
+                         },
+                         {
+                             "path":  "docs/screenshots/slides/slide_03.svg",
+                             "sha256":  "97890b70310e825c2c28191558e631e9b4c00677ba5761af3aa6809ddc9154df"
+                         },
+                         {
+                             "path":  "docs/screenshots/slides/slide_04.svg",
+                             "sha256":  "1fd8f241551309dc054b9ff6db28c54f4357ee4e35f2c4e5a9fea1bbe7004860"
+                         },
+                         {
+                             "path":  "docs/screenshots/slides/slide_05.svg",
+                             "sha256":  "4b4e85b57c20b915a599420e1ee5c95100fe152576dafb21c00626f3f2ae6d57"
+                         },
+                         {
+                             "path":  "docs/screenshots/slides/slide_06.svg",
+                             "sha256":  "5abe82dcffb2ba905b1369c723e2cb00494163f807fb7ea578788198c3c73bab"
+                         },
+                         {
+                             "path":  "docs/screenshots/slides/slide_07.svg",
+                             "sha256":  "cf20c5b362fdd0b2e1b82a3baa0b285056ff87c20d808bc1ffaf8a07a9d55aae"
+                         },
+                         {
+                             "path":  "docs/screenshots/slides/slide_08.svg",
+                             "sha256":  "9d9375ca0357507aac6c5b16a6527c812ec8939797dba09897c81f20093d3c0f"
+                         },
+                         {
+                             "path":  "docs/screenshots/slides/slide_09.svg",
+                             "sha256":  "c0feeef950ceb1114770d8e70f868abe1d7fdb1d8d26616dc52e543cdf23c1b6"
+                         },
+                         {
+                             "path":  "examples/.gitignore",
+                             "sha256":  "1689921435492524a5146ef3d394c0f0e9e21f9721a718556d5b0c0d45dcb76d"
+                         },
+                         {
+                             "path":  "examples/animation-demo.md",
+                             "sha256":  "9f18513ef839c21a2d8ad69fe712e63c0d7dbcfe3a4cb63d3886040eba6bf141"
+                         },
+                         {
+                             "path":  "examples/demo.md",
+                             "sha256":  "43823cc39f676b923ee79620084d46bdc160a50d86831e08cf13c5ad819adc69"
+                         },
+                         {
+                             "path":  "examples/README.md",
+                             "sha256":  "0626e72ce79f1fcc6ad15ea8ba382d64ff761aa5fd064eebaed9f4e09667ebd8"
+                         },
+                         {
+                             "path":  "examples/RUN-LOG.md",
+                             "sha256":  "dbcc48dfe27c2eaa2c26b4ac4fcbf7212410a3e25311299887076b4cfea94513"
+                         },
+                         {
+                             "path":  "examples/sample.md",
+                             "sha256":  "a349c2fb43012609597ef84c514b436219d0833f327495ee2777cbb21a5df26b"
+                         },
+                         {
+                             "path":  "examples/sample.zh-CN.md",
+                             "sha256":  "98cb07d5f0a1e904fd669ecaaabdcc22bb8db5860fe6302fb97513385bf5553c"
+                         },
+                         {
+                             "path":  "examples/thesis-sample.zh.md",
+                             "sha256":  "9abc206b11452b901d90e253d97be6f5a88e5b3ac17c051baad661b6f38da951"
+                         },
+                         {
+                             "path":  "examples/xhs-post.md",
+                             "sha256":  "6aa2080a26c7d2842b90f5b0db1cbf33dbb6c4cfd0172a05c3fb44dee3a1dd1f"
+                         },
+                         {
+                             "path":  "examples/auto-render/README.md",
+                             "sha256":  "1a1da9503134ca4606369d82c23612c770544a3e18e8f49826d333f4782d5d73"
+                         },
+                         {
+                             "path":  "examples/auto-render/dark-tech/preview.gif",
+                             "sha256":  "0c2471722831fc0cc017c3b2efe84f7913f84c506be64c3ca9776f3e272bf132"
+                         },
+                         {
+                             "path":  "examples/auto-render/dark-tech/preview.mp4",
+                             "sha256":  "1a07c4210b1002dbcc1c4e3a5e8e44d6143261a0e3917fc5b488b9b4c41a4257"
+                         },
+                         {
+                             "path":  "examples/auto-render/dark-tech/slide_01.png",
+                             "sha256":  "4a8e739e00ad0b984af1696b37765d0d814b57f95f9be871d86f6ee0050b0111"
+                         },
+                         {
+                             "path":  "examples/auto-render/dark-tech/slide_01.svg",
+                             "sha256":  "9c17845a71aec854bb6abb50720db0508991160997a359924b8fecc76da6e26f"
+                         },
+                         {
+                             "path":  "examples/auto-render/dark-tech/slide_02.svg",
+                             "sha256":  "7de93c236035c6ddf83bd6a0445f6b29dc9a43a707550c83ef3e1d6ca01bfff9"
+                         },
+                         {
+                             "path":  "examples/auto-render/dark-tech/slide_03.png",
+                             "sha256":  "b47c22c2daeadc36361f21180a49165c03facd0e4d66464a6b8f133e2850c2bb"
+                         },
+                         {
+                             "path":  "examples/auto-render/dark-tech/slide_03.svg",
+                             "sha256":  "fbde9d5f2f0eaa18c63116b1de0dc3914d653fd612f516ebf562b9a73705a99e"
+                         },
+                         {
+                             "path":  "examples/auto-render/dark-tech/slide_04.svg",
+                             "sha256":  "e57ea14de14e119d38512590b3d4638bc0f94763b1ab154043427d1b5f03b7f3"
+                         },
+                         {
+                             "path":  "examples/auto-render/dark-tech/slide_05.png",
+                             "sha256":  "d4a9442ee5cfb97c90bea1bbc48e37463927c406774c8d8d916f38e7df694376"
+                         },
+                         {
+                             "path":  "examples/auto-render/dark-tech/slide_05.svg",
+                             "sha256":  "27f214d0c1ccc4b18faee31ba7475e340c7c1361e1245988ed2ad04566de3250"
+                         },
+                         {
+                             "path":  "examples/auto-render/dark-tech/slide_06.svg",
+                             "sha256":  "a715c0aef8dc47dafdf28df6315c92378969041932d4e4d59a0d92a690673896"
+                         },
+                         {
+                             "path":  "examples/auto-render/dark-tech/slide_07.svg",
+                             "sha256":  "7f435475038e67b046bfa0a6ca80557ad12c348873eafe2d75a7ca60fbe4b664"
+                         },
+                         {
+                             "path":  "examples/auto-render/dark-tech/slide_08.png",
+                             "sha256":  "e2927f4231310116ffd43bf609dc46d7416674648c06cad2fd080b8c95ec2ebc"
+                         },
+                         {
+                             "path":  "examples/auto-render/dark-tech/slide_08.svg",
+                             "sha256":  "a1144daf49ca7a3d24e4c449255dbf4344fd265453a74b98df37fabb72f4d012"
+                         },
+                         {
+                             "path":  "examples/auto-render/light-corporate/slide_01.svg",
+                             "sha256":  "0d7c3cc2f505c0f26720b5f1f0d65abfcd9e072e7c2a07884c34e920e01ecf8b"
+                         },
+                         {
+                             "path":  "examples/auto-render/light-corporate/slide_03.svg",
+                             "sha256":  "863a9930ff8b6fd227d862d8f7cd0cffb67e7a27a0f0b89c992ec05be0309fcd"
+                         },
+                         {
+                             "path":  "examples/auto-render/light-corporate/slide_05.svg",
+                             "sha256":  "5efcc401878729c6d67f2177e4af072f8f34ddd5c411d5ef9aefa3ed97c6ebaf"
+                         },
+                         {
+                             "path":  "examples/auto-render/light-corporate/slide_08.svg",
+                             "sha256":  "0a62c19bf5932036a4ff915026a3392ed7a158608e8fa71f05902c6d3abef5dc"
+                         },
+                         {
+                             "path":  "examples/auto-render/zh-CN/preview-zh.gif",
+                             "sha256":  "381b88ae433bb1c3026b91adbcd7cebc7aa75672a5e457e3703e1badb50d807f"
+                         },
+                         {
+                             "path":  "examples/auto-render/zh-CN/preview-zh.mp4",
+                             "sha256":  "db5456160045a4a8deb87f7b0ec95449a2533fadf356654b2f19524277afedc7"
+                         },
+                         {
+                             "path":  "examples/auto-render/zh-CN/slide_01.png",
+                             "sha256":  "c49d9c54aa73ee8bd685732916c92f1c9637e94d4194cc23096172bb79e86782"
+                         },
+                         {
+                             "path":  "examples/auto-render/zh-CN/slide_03.png",
+                             "sha256":  "46eb530844bb33b88870b06778fb958d73dc6c2bd9390a5e5265e499ee7540d4"
+                         },
+                         {
+                             "path":  "examples/auto-render/zh-CN/slide_05.png",
+                             "sha256":  "3062a3e8c8420677251ab0cb8cbc2e323f3453dca657f54d7e73b9b7bf92ba70"
+                         },
+                         {
+                             "path":  "examples/auto-render/zh-CN/slide_08.png",
+                             "sha256":  "3c74a2972eb3bb4a24c27bc99936192df8388a4032e26f056e56eed5d98f3134"
+                         },
+                         {
+                             "path":  "examples/competitions/README.md",
+                             "sha256":  "ae08e543c90136482f4f6a237c001c72e31033db3d14980bf9feb5b77ee08b48"
+                         },
+                         {
+                             "path":  "examples/competitions/challenge-cup/deck.pptx",
+                             "sha256":  "7e9e663bf93bf1d081859f737e24d1911d5257db4ed5cea0030f39fdfa862950"
+                         },
+                         {
+                             "path":  "examples/competitions/challenge-cup/source.md",
+                             "sha256":  "845d06f28adb320e48df46cb7689ef31a386dc12cbf59efb921e025cc3117e45"
+                         },
+                         {
+                             "path":  "examples/competitions/challenge-cup/notes/total.md",
+                             "sha256":  "84aadba76a840a5547c8c8532c20c6357587522c83134f23cb8095afa9ae9f6d"
+                         },
+                         {
+                             "path":  "examples/competitions/challenge-cup/qa/QA.md",
+                             "sha256":  "cefb5291dc7c6954a2a12d6f7c1acbb9c588676b521d09f7143e4a364944c1aa"
+                         },
+                         {
+                             "path":  "examples/competitions/challenge-cup/svg_output/slide_01.svg",
+                             "sha256":  "40516c2c95656010708aa2eb672ce9ba441d933248f40636ff6c18886b3f32fc"
+                         },
+                         {
+                             "path":  "examples/competitions/challenge-cup/svg_output/slide_02.svg",
+                             "sha256":  "8534a8f7ab434a603e9e418d074b39ba496b8d10dd3ad0e01cb7c83657dc5c63"
+                         },
+                         {
+                             "path":  "examples/competitions/challenge-cup/svg_output/slide_03.svg",
+                             "sha256":  "b2d35ec2bbfee1b9aebc645799894286c36ea98cf97175a4a91656efe4208ba6"
+                         },
+                         {
+                             "path":  "examples/competitions/challenge-cup/svg_output/slide_04.svg",
+                             "sha256":  "ac23cbd114270613809cd784ac4629a6b1f0cb319b7e589aa5b4b1f403bfded2"
+                         },
+                         {
+                             "path":  "examples/competitions/challenge-cup/svg_output/slide_05.svg",
+                             "sha256":  "0d599785decdba8c52da8fe93bd0531a57583d07d99c5efa36964f656b513b85"
+                         },
+                         {
+                             "path":  "examples/competitions/challenge-cup/svg_output/slide_06.svg",
+                             "sha256":  "72181a2470e1fe5530b18e1ef3b6ccf8413cc26cd46e7a2e5d5bfab3bcfc173e"
+                         },
+                         {
+                             "path":  "examples/competitions/challenge-cup/svg_output/slide_07.svg",
+                             "sha256":  "e563f46168f9964dce20a5c3374b43c3cf675328ec217f88b066a095f42d2742"
+                         },
+                         {
+                             "path":  "examples/competitions/challenge-cup/svg_output/slide_08.svg",
+                             "sha256":  "14c665bd1c86445b2e4bed4ff437c349624c2481d716d015c88cd0bcad0b981d"
+                         },
+                         {
+                             "path":  "examples/competitions/challenge-cup/svg_output/slide_09.svg",
+                             "sha256":  "8713145156fdae2d369e2d17d568ae8cc7fc88b64d27c99e1f2e05ca8e7dd95c"
+                         },
+                         {
+                             "path":  "examples/competitions/challenge-cup/svg_output/slide_10.svg",
+                             "sha256":  "b7ae60b0956562501c7777fd190117024d6b2073bb65102c7c5b0d88f688c9e6"
+                         },
+                         {
+                             "path":  "examples/competitions/challenge-cup/svg_output/slide_11.svg",
+                             "sha256":  "1843d59d829c91d49be373c303d45605a9697c874767b4fdc57b12cc69d9a18a"
+                         },
+                         {
+                             "path":  "examples/competitions/challenge-cup/svg_output/slide_12.svg",
+                             "sha256":  "e164e909f96885fe35ce1db739b2cef502ccfc77153d7157eca4ce2ee7ceec22"
+                         },
+                         {
+                             "path":  "examples/competitions/challenge-cup/svg_output/slide_13.svg",
+                             "sha256":  "5ffbfb2ae13c3628a51235e139e7ba208b79882fd63d2c4f16dacecfc8c5a765"
+                         },
+                         {
+                             "path":  "examples/competitions/challenge-cup/svg_output/slide_14.svg",
+                             "sha256":  "230307b5ce324fed8c43745f9b84b8f3b1bac24faf67a16e48b79e582866bb70"
+                         },
+                         {
+                             "path":  "examples/competitions/challenge-cup/svg_output/slide_15.svg",
+                             "sha256":  "c53c25bfbbcad4355a7cc1cc867a0cc4350b8227b10aef636f1c6d412a7a0c3c"
+                         },
+                         {
+                             "path":  "examples/competitions/challenge-cup/svg_output/slide_16.svg",
+                             "sha256":  "a5cecd3fd7fe1c76a695c1e28efe514fd990c9507ffeb53ab14a5df18aedeefa"
+                         },
+                         {
+                             "path":  "examples/competitions/course-presentation/deck.pptx",
+                             "sha256":  "dcf8460fcb721b3bb687b8521562581f4f4331f43979fc9a52c14819266049ad"
+                         },
+                         {
+                             "path":  "examples/competitions/course-presentation/source.md",
+                             "sha256":  "d6236d4beb93f09d7e861d456290f44636a241eee25d3ea313abd0c059a11e49"
+                         },
+                         {
+                             "path":  "examples/competitions/course-presentation/notes/total.md",
+                             "sha256":  "9fa32dc1f3dbacdb9089e042bb2dfd56cbcb65b78103095f1eb554025bd437a0"
+                         },
+                         {
+                             "path":  "examples/competitions/course-presentation/qa/QA.md",
+                             "sha256":  "37ebe4f6ce73436a184e9cd159b35291b3fffaa7019a9fb823409756063b7e8d"
+                         },
+                         {
+                             "path":  "examples/competitions/course-presentation/svg_output/slide_01.svg",
+                             "sha256":  "238a4fd64f54f284347813eb0f0790eb0f9c4bf39117f026023e363a2fb433f5"
+                         },
+                         {
+                             "path":  "examples/competitions/course-presentation/svg_output/slide_02.svg",
+                             "sha256":  "a8b6a4a6d4f5ab58f3f0a22c949b11344eaca7775f1fb6949fcf39c02fb62c65"
+                         },
+                         {
+                             "path":  "examples/competitions/course-presentation/svg_output/slide_03.svg",
+                             "sha256":  "2d3b2315c4564cac355e93b8e24716ddcada68c764bf2af727b12fc0fb05c4fd"
+                         },
+                         {
+                             "path":  "examples/competitions/course-presentation/svg_output/slide_04.svg",
+                             "sha256":  "d088711942218396bbbb153dbdfbbb14b0835f49c6ed80db8590675958b3b84e"
+                         },
+                         {
+                             "path":  "examples/competitions/course-presentation/svg_output/slide_05.svg",
+                             "sha256":  "d76a3157cef709189718ce38bdf38e22012d88da8970b54e8ae8b4ddc67cfbde"
+                         },
+                         {
+                             "path":  "examples/competitions/course-presentation/svg_output/slide_06.svg",
+                             "sha256":  "af8630906beb58cb89e24f5c2001086ea7b83df4a854361da3713c43322f57ae"
+                         },
+                         {
+                             "path":  "examples/competitions/course-presentation/svg_output/slide_07.svg",
+                             "sha256":  "c4590919d0fceb470678d1a4ae09a29a174348ac21374c74fb52e947ccb26ce9"
+                         },
+                         {
+                             "path":  "examples/competitions/course-presentation/svg_output/slide_08.svg",
+                             "sha256":  "d53415e277221df2f4e95570b02ec9599e7f731351590c71a6a3deab23aafcd0"
+                         },
+                         {
+                             "path":  "examples/competitions/course-presentation/svg_output/slide_09.svg",
+                             "sha256":  "3e2b0e158a9e4c20c25d20aa8d05fbae645e5b8d0f67a613a3f7f104a03f952f"
+                         },
+                         {
+                             "path":  "examples/competitions/course-presentation/svg_output/slide_10.svg",
+                             "sha256":  "5ecb849e25d657bb93754cb6ee28ce558d82d152bf5764505458e5646671e92e"
+                         },
+                         {
+                             "path":  "examples/competitions/innovation-training/deck.pptx",
+                             "sha256":  "2cc9de48abdd0ddc6afbf6fb98d58fdb97d5d3caf0beedb086bca7df1eea0c28"
+                         },
+                         {
+                             "path":  "examples/competitions/innovation-training/source.md",
+                             "sha256":  "7d8c14bebc772885dbe51b2f5681d4bf804db1e70232bb633d2e840005412c1d"
+                         },
+                         {
+                             "path":  "examples/competitions/innovation-training/notes/total.md",
+                             "sha256":  "45170f712f053aa5668183cec4b1fe50f318b9ad355a41b3724771ae3985011b"
+                         },
+                         {
+                             "path":  "examples/competitions/innovation-training/qa/QA.md",
+                             "sha256":  "34a105058fa12499df37b178d160437a545fabcb65690a2cde304ed6b1f66104"
+                         },
+                         {
+                             "path":  "examples/competitions/innovation-training/svg_output/slide_01.svg",
+                             "sha256":  "058ad78fea02a68ddc49a34f1bb9f975cd96a6cdbc30da57d9917db09db62e27"
+                         },
+                         {
+                             "path":  "examples/competitions/innovation-training/svg_output/slide_02.svg",
+                             "sha256":  "a3e9ccaecf6ab95de851690cf2dcc2da7993ebee6e2fdf267235bf5a31e28d07"
+                         },
+                         {
+                             "path":  "examples/competitions/innovation-training/svg_output/slide_03.svg",
+                             "sha256":  "5f3e236b5d30869c34c3118c9992e6e8d2dc7a2af33560a7926eb9ac23583e86"
+                         },
+                         {
+                             "path":  "examples/competitions/innovation-training/svg_output/slide_04.svg",
+                             "sha256":  "93c4df4203072bb4b72315d3a48342b9e5c82686fc2a1f11ca75343c7c462038"
+                         },
+                         {
+                             "path":  "examples/competitions/innovation-training/svg_output/slide_05.svg",
+                             "sha256":  "a03489ac816f21759d5e2f11507a198d697a3f45f95a47ba029f62629d39adf0"
+                         },
+                         {
+                             "path":  "examples/competitions/innovation-training/svg_output/slide_06.svg",
+                             "sha256":  "b3e9f630cb8044c8b8fe07114feadcf4270346003bd6a673f918a1f62fadf527"
+                         },
+                         {
+                             "path":  "examples/competitions/innovation-training/svg_output/slide_07.svg",
+                             "sha256":  "c5d65dd2ea4f499d6532e940432e43b5fecc476eac8f12335cd3e6b5ae992069"
+                         },
+                         {
+                             "path":  "examples/competitions/innovation-training/svg_output/slide_08.svg",
+                             "sha256":  "1a011a398587e20edbd0f7cc0e0d6142940d6b9c2b91a5fa0c706fc44b1568fe"
+                         },
+                         {
+                             "path":  "examples/competitions/innovation-training/svg_output/slide_09.svg",
+                             "sha256":  "c43fe68503fcad4c0ecf1327546f7e25ffa2a02287af58289fb8be4994e174e1"
+                         },
+                         {
+                             "path":  "examples/competitions/innovation-training/svg_output/slide_10.svg",
+                             "sha256":  "536a3efa61142e86c1c40c12ff5cf28c8cb372c01119098ac87dc83e32a0b40d"
+                         },
+                         {
+                             "path":  "examples/competitions/innovation-training/svg_output/slide_11.svg",
+                             "sha256":  "7200243406863a4dbb4b81080b5be1dfe936184f1a57caa9510d3c645e94e191"
+                         },
+                         {
+                             "path":  "examples/competitions/innovation-training/svg_output/slide_12.svg",
+                             "sha256":  "2ff4faf1bccb5af7b91acb948625ce1f43cd86163daa4006e13416969b9eaba0"
+                         },
+                         {
+                             "path":  "examples/competitions/innovation-training/svg_output/slide_13.svg",
+                             "sha256":  "d0208150d1dac14b0966d4ddd0c2266059de04e83a8e2762d662edd9ad354078"
+                         },
+                         {
+                             "path":  "examples/competitions/internet-plus/deck.pptx",
+                             "sha256":  "40580118188017fa596ebc7967d78943535bf714309c06eb1929576c6d5e5ffb"
+                         },
+                         {
+                             "path":  "examples/competitions/internet-plus/source.md",
+                             "sha256":  "dd3b0dd596246b7727e4f45d80110f24624ade7084880dd28a06b00790a6b3d9"
+                         },
+                         {
+                             "path":  "examples/competitions/internet-plus/notes/total.md",
+                             "sha256":  "eb1fdce1aa048bd7d12c5cf87b5ce06cbeb0f6a0bbd23642f5351884a146bef4"
+                         },
+                         {
+                             "path":  "examples/competitions/internet-plus/qa/QA.md",
+                             "sha256":  "c0a862a46cb3720beb06ddcd99521aae2c01206f644199bff708f48af9a75edb"
+                         },
+                         {
+                             "path":  "examples/competitions/internet-plus/svg_output/slide_01.svg",
+                             "sha256":  "0b0ad42479cbdd4fbd82b4e383981de16b97a455ec35bdcb9acce0799ad2683d"
+                         },
+                         {
+                             "path":  "examples/competitions/internet-plus/svg_output/slide_02.svg",
+                             "sha256":  "49511733eb35f1aadd6d521c51b4a2a656767deab54bba736870d30ac0ee4ecf"
+                         },
+                         {
+                             "path":  "examples/competitions/internet-plus/svg_output/slide_03.svg",
+                             "sha256":  "d71d32ad428263145a3a0f2411a4273d1688f1ac63e25bef245cdb814afd789a"
+                         },
+                         {
+                             "path":  "examples/competitions/internet-plus/svg_output/slide_04.svg",
+                             "sha256":  "0e43b6bccaef94ae5b6515e4aeadab849f594563e2a13a0beedff87f259ccb81"
+                         },
+                         {
+                             "path":  "examples/competitions/internet-plus/svg_output/slide_05.svg",
+                             "sha256":  "f99594b426d637c88191c16fa6cdeb79f50cdc9e0a00d329fcbbffc2410a12fd"
+                         },
+                         {
+                             "path":  "examples/competitions/internet-plus/svg_output/slide_06.svg",
+                             "sha256":  "cdbc4e0cc6087eee07a2cf8fb63b0dd16f5f47ba5bf228d2b0b181cce9fe8f1e"
+                         },
+                         {
+                             "path":  "examples/competitions/internet-plus/svg_output/slide_07.svg",
+                             "sha256":  "d1debdb8189f4c93a309314f22c5e3a821318fee5d8042f2c165dc52badad47e"
+                         },
+                         {
+                             "path":  "examples/competitions/internet-plus/svg_output/slide_08.svg",
+                             "sha256":  "3c5e0941c373d88a318306d152946f656843d57a9e2d9259093a95cedefdb2c1"
+                         },
+                         {
+                             "path":  "examples/competitions/internet-plus/svg_output/slide_09.svg",
+                             "sha256":  "18efc2ec08cf798682f85307fa0ad902fc0ee6580e09acc63b08fd692d539b40"
+                         },
+                         {
+                             "path":  "examples/competitions/internet-plus/svg_output/slide_10.svg",
+                             "sha256":  "e81d88d6d55ad8987a753696d44428d5629465148c36ba20cf05a8d7d74658c7"
+                         },
+                         {
+                             "path":  "examples/competitions/internet-plus/svg_output/slide_11.svg",
+                             "sha256":  "dd4880160301a1152d3302564b9a699dcc3663b628724f3e921b9801d1bb281b"
+                         },
+                         {
+                             "path":  "examples/competitions/internet-plus/svg_output/slide_12.svg",
+                             "sha256":  "43cdc199f9ed5366fea771719a8baecc60e77f6a1a35c2ee90150d872b6e6a99"
+                         },
+                         {
+                             "path":  "examples/competitions/internet-plus/svg_output/slide_13.svg",
+                             "sha256":  "cd7b50f740d756da97cb2924fd5f24f0a4a654cc64cbf9317886524ee6aa05e4"
+                         },
+                         {
+                             "path":  "examples/competitions/internet-plus/svg_output/slide_14.svg",
+                             "sha256":  "8690edcbc5cb531a6257cbb34cc61ff721c408c102bc95dd148a8eee953d53cc"
+                         },
+                         {
+                             "path":  "examples/competitions/internet-plus/svg_output/slide_15.svg",
+                             "sha256":  "f9a4a398a63b197b5089c4b4ab1cde5560217ba8b63373488fd3b6e4681e13e3"
+                         },
+                         {
+                             "path":  "examples/competitions/internet-plus/svg_output/slide_16.svg",
+                             "sha256":  "466f485cf90be8276a9005718143658ee3ecb9431e4eb3fd7b9bf98a7d9d16a3"
+                         },
+                         {
+                             "path":  "examples/competitions/internet-plus/svg_output/slide_17.svg",
+                             "sha256":  "3c0b8cc668383205dda5cfac7afad4ec0df745ce67667212a08d180d16f2966d"
+                         },
+                         {
+                             "path":  "examples/competitions/math-modeling/deck.pptx",
+                             "sha256":  "f6f2d227f660f3e868e53ff54e73faf2fda7a298843e2defb4b9d6da3e4a0553"
+                         },
+                         {
+                             "path":  "examples/competitions/math-modeling/source.md",
+                             "sha256":  "03e28d6f0966af3863bb261ee47404c6395cfa2675e93194951eada149f3c119"
+                         },
+                         {
+                             "path":  "examples/competitions/math-modeling/notes/total.md",
+                             "sha256":  "622d0ddf8464fb1fe92817b4ef24be1a98952a83a41f42ed9e7a5a9dd9165569"
+                         },
+                         {
+                             "path":  "examples/competitions/math-modeling/qa/QA.md",
+                             "sha256":  "2b69c09cfbd898a2a545d849af4d8e811177cdb792efde4949009ceb56f0fcc8"
+                         },
+                         {
+                             "path":  "examples/competitions/math-modeling/svg_output/slide_01.svg",
+                             "sha256":  "6f9fede6ba947d839529c8e117d1c13973300cbdfae895bd86507080eb9853a6"
+                         },
+                         {
+                             "path":  "examples/competitions/math-modeling/svg_output/slide_02.svg",
+                             "sha256":  "3842eb48cf37e4ded7d840062603b3728bc1e54588f88465814a6ba68ebe0d28"
+                         },
+                         {
+                             "path":  "examples/competitions/math-modeling/svg_output/slide_03.svg",
+                             "sha256":  "3060c31cdf90a9078813a3a3a6c82dba633f8fa6b85504e6d8341288ca9120d3"
+                         },
+                         {
+                             "path":  "examples/competitions/math-modeling/svg_output/slide_04.svg",
+                             "sha256":  "f656bc41867de54ef2433cfb00547eeb8b4ec1e209c6935e0a52683da5d78408"
+                         },
+                         {
+                             "path":  "examples/competitions/math-modeling/svg_output/slide_05.svg",
+                             "sha256":  "cecb5f03b2820d09e3a6675abd1ded5dd53e530c80213ae38ed5b9582f311a37"
+                         },
+                         {
+                             "path":  "examples/competitions/math-modeling/svg_output/slide_06.svg",
+                             "sha256":  "a1a5bcf5b5021160c6b8501493cf80f9f9857960c2ea591efd23206ac09067a1"
+                         },
+                         {
+                             "path":  "examples/competitions/math-modeling/svg_output/slide_07.svg",
+                             "sha256":  "665b5f4a4bb57cea4f1f11e96b2075c15ec63d215eecef32316073be24877797"
+                         },
+                         {
+                             "path":  "examples/competitions/math-modeling/svg_output/slide_08.svg",
+                             "sha256":  "10b8a8a0210556b90b82e0a92c0041c462e4085f339e74c0641e3d1a1e346be2"
+                         },
+                         {
+                             "path":  "examples/competitions/math-modeling/svg_output/slide_09.svg",
+                             "sha256":  "dbff7744924368120afaf7f9ff5ee189da7465594b6699bca3a0f9c4ccb0f4ac"
+                         },
+                         {
+                             "path":  "examples/competitions/math-modeling/svg_output/slide_10.svg",
+                             "sha256":  "9f2df17e61a040bea4327866e47b815f94f166908be34fc1b58235631966d01a"
+                         },
+                         {
+                             "path":  "examples/competitions/math-modeling/svg_output/slide_11.svg",
+                             "sha256":  "d0b6329f831e3fdcf0668229e9b764cb5277538be022a837a2551c88998763e1"
+                         },
+                         {
+                             "path":  "examples/competitions/math-modeling/svg_output/slide_12.svg",
+                             "sha256":  "3fd165d0bebeb9cc447b1844ed5c29d28fa1494b385686aa5e2b3af3eb93581c"
+                         },
+                         {
+                             "path":  "examples/competitions/math-modeling/svg_output/slide_13.svg",
+                             "sha256":  "9affe9fda9140875a1931d8628be52b1478cb52016f36c5cddabfba69d75c2de"
+                         },
+                         {
+                             "path":  "examples/competitions/math-modeling/svg_output/slide_14.svg",
+                             "sha256":  "34c67ca97ef0e3d63c92b12549e0a88dcb82cc4e27c47990d57f2f5d98075ed4"
+                         },
+                         {
+                             "path":  "examples/competitions/thesis-defense/deck.pptx",
+                             "sha256":  "a5e4ff21daf7fcd8bdd776d3168cabe3daa50cc2a35c12f9d6e10384f45a4b7b"
+                         },
+                         {
+                             "path":  "examples/competitions/thesis-defense/source.md",
+                             "sha256":  "9abc206b11452b901d90e253d97be6f5a88e5b3ac17c051baad661b6f38da951"
+                         },
+                         {
+                             "path":  "examples/competitions/thesis-defense/notes/total.md",
+                             "sha256":  "11fe3cd98f47b0b45c1ccd02c5ca1024f8921279401176d97a7625692e6538e7"
+                         },
+                         {
+                             "path":  "examples/competitions/thesis-defense/qa/QA.md",
+                             "sha256":  "98ab493193f6b352703ba5e30e7416de5bdd150cb1c07dbf8c284c626d700714"
+                         },
+                         {
+                             "path":  "examples/competitions/thesis-defense/svg_output/slide_01.svg",
+                             "sha256":  "ae8d14a8e6710c3208cd558d6f544a27614f9081c5f3c405906264641399c88b"
+                         },
+                         {
+                             "path":  "examples/competitions/thesis-defense/svg_output/slide_02.svg",
+                             "sha256":  "ecd9ee7de29da583cd01ff09d71ae54fc3db864d7e088c1e137d75e4936bf84d"
+                         },
+                         {
+                             "path":  "examples/competitions/thesis-defense/svg_output/slide_03.svg",
+                             "sha256":  "bd458adab31e933fa68fad178b1adab13de3e041003b9775ef4fdd66a1a8429a"
+                         },
+                         {
+                             "path":  "examples/competitions/thesis-defense/svg_output/slide_04.svg",
+                             "sha256":  "e50ab57e4384a984d21960cc6ccf5896a8464e9ddfc6e6ee7479c8d98b91f2e7"
+                         },
+                         {
+                             "path":  "examples/competitions/thesis-defense/svg_output/slide_05.svg",
+                             "sha256":  "0be1215d815296b34322a56320067909a0133cfb2722862b31e8b1fa523cbfdf"
+                         },
+                         {
+                             "path":  "examples/competitions/thesis-defense/svg_output/slide_06.svg",
+                             "sha256":  "cb2980ff1a88c2c9251a07cccdfb478b5b1b20b326e0bfef307cbd5e9352a87a"
+                         },
+                         {
+                             "path":  "examples/competitions/thesis-defense/svg_output/slide_07.svg",
+                             "sha256":  "7909a6c2f24ce496d75f29c87a9718e04c0d1404206576218fedf9136914c828"
+                         },
+                         {
+                             "path":  "examples/competitions/thesis-defense/svg_output/slide_08.svg",
+                             "sha256":  "f5356545502d007a60742012c2bf48adda7c695a50bf3adae631455190c77d90"
+                         },
+                         {
+                             "path":  "examples/competitions/thesis-defense/svg_output/slide_09.svg",
+                             "sha256":  "a6478acd3fc4f39897a1594b741ffe57b7d9c99f5ae96e01cc83b04e8080139f"
+                         },
+                         {
+                             "path":  "examples/competitions/thesis-defense/svg_output/slide_10.svg",
+                             "sha256":  "a08b900158a994b5faf44aff12ae39bcf84b826bef91fb7f2bb788960b81a092"
+                         },
+                         {
+                             "path":  "examples/competitions/thesis-defense/svg_output/slide_11.svg",
+                             "sha256":  "1a38f570ca9a13cee79bd163ed6e349339982a3d51ce2ad539e2ac2ab812aa32"
+                         },
+                         {
+                             "path":  "examples/competitions/thesis-defense/svg_output/slide_12.svg",
+                             "sha256":  "62dedaf7de6af9bac3f75c0c0bbc21431c783a976aef54c1458fdb2dff301361"
+                         },
+                         {
+                             "path":  "examples/competitions/thesis-defense/svg_output/slide_13.svg",
+                             "sha256":  "0f06a1a75417b784c78569870ab6279e00d6be2c669d73109a287f53ef929cf5"
+                         },
+                         {
+                             "path":  "examples/competitions/thesis-defense/svg_output/slide_14.svg",
+                             "sha256":  "8147633344426c30f71ffc545a1e5769aa3f735ab51330229c68f1cd8077b244"
+                         },
+                         {
+                             "path":  "examples/competitions/thesis-defense/svg_output/slide_15.svg",
+                             "sha256":  "75c008b54858d8a69dda24bb45420a0678d9e2116bb2528b8cb1b893ae7da162"
+                         },
+                         {
+                             "path":  "examples/competitions/thesis-defense/svg_output/slide_16.svg",
+                             "sha256":  "a885c89cfe9026d1a64afd23aaaca6c015fea08accb15a39dd9e7cf09efba6ee"
+                         },
+                         {
+                             "path":  "examples/sample-dark-tech/deck.pptx",
+                             "sha256":  "f5f7e65e2abde7eefe285b1c5759c26e7683e59d539efe666c8e49edec784af1"
+                         },
+                         {
+                             "path":  "examples/sample-dark-tech/design_spec.md",
+                             "sha256":  "2520ed74c39c99bfbd3ddd5c885e7ec03961f160a69c71bc709b4d7e3cc43aa9"
+                         },
+                         {
+                             "path":  "examples/sample-dark-tech/QA.md",
+                             "sha256":  "c54b78ab4544150af0947918805bfddb0659b26e1892ce0fd364a3a5659d6821"
+                         },
+                         {
+                             "path":  "examples/sample-dark-tech/SVG-QA.md",
+                             "sha256":  "6cb2ceada28dd69200a1e96668852462d64661b147ae62625e7a3f5bb6560dc0"
+                         },
+                         {
+                             "path":  "examples/sample-dark-tech/svg_output/slide_01.svg",
+                             "sha256":  "591df17a99abfda9d30688726c89557af7d3c3fcdf5c43ee30529e7734176437"
+                         },
+                         {
+                             "path":  "examples/sample-dark-tech/svg_output/slide_02.svg",
+                             "sha256":  "ca3350d193f46618187d0e3682e3d6fd54a5e1851bef45dbcd089d9c7c202c96"
+                         },
+                         {
+                             "path":  "examples/sample-dark-tech/svg_output/slide_03.svg",
+                             "sha256":  "c45cb3ab1d43f85aa66cadeace074a7ae33cea2681d72418cd70ec0c0edc12f0"
+                         },
+                         {
+                             "path":  "examples/sample-dark-tech/svg_output/slide_04.svg",
+                             "sha256":  "2aa0682da3e06a838754506a9112e701f61bf3e8eecd2b200903cce1d80e5897"
+                         },
+                         {
+                             "path":  "examples/sample-dark-tech/svg_output/slide_05.svg",
+                             "sha256":  "c8cdf99e238955a48ed984fb64424b190d2eb330eb48861f272061d782298857"
+                         },
+                         {
+                             "path":  "examples/sample-dark-tech/svg_output/slide_06.svg",
+                             "sha256":  "d77391a8c63b14c3cc862d667d6c4b836d78ae1c48f1228c357354513c28aaa8"
+                         },
+                         {
+                             "path":  "examples/sample-dark-tech/svg_output/slide_07.svg",
+                             "sha256":  "2231b11edf2b4557b0c27883799ef44974162e0c2560e8d0fdcbdec9b7ba156e"
+                         },
+                         {
+                             "path":  "examples/sample-dark-tech/svg_output/slide_08.svg",
+                             "sha256":  "6938fd290fa999f3e34b1148e5a8d2dcef45185e9dfd7611e3c14968c5d75baf"
+                         },
+                         {
+                             "path":  "examples/sample-light-corporate/deck.pptx",
+                             "sha256":  "1cf33d1dd86f821980faf9dd5fb47b17bbc6fe337500c393bdf04b57a58a6408"
+                         },
+                         {
+                             "path":  "examples/sample-light-corporate/design_spec.md",
+                             "sha256":  "e68a0c053e1e9c3dc041f4bfb5c0738563a5f93cd610468f48e9a5e1bac330dc"
+                         },
+                         {
+                             "path":  "examples/sample-light-corporate/QA.md",
+                             "sha256":  "d6f506289667cfb21a3719001820a41e7a84f27cb5ca1a784665f5839d90e9db"
+                         },
+                         {
+                             "path":  "examples/sample-light-corporate/SVG-QA.md",
+                             "sha256":  "6cb2ceada28dd69200a1e96668852462d64661b147ae62625e7a3f5bb6560dc0"
+                         },
+                         {
+                             "path":  "examples/sample-light-corporate/svg_output/slide_01.svg",
+                             "sha256":  "07314759e2a8e49db43615086043170d85c617cb2fdf63e2ac6de0b3ff790d6a"
+                         },
+                         {
+                             "path":  "examples/sample-light-corporate/svg_output/slide_02.svg",
+                             "sha256":  "ec9c12d0a99ed77ba75c9e9eada196f78d3d224202ab018ac486d9e496d6c0e7"
+                         },
+                         {
+                             "path":  "examples/sample-light-corporate/svg_output/slide_03.svg",
+                             "sha256":  "0cc1619b41d13dea9c38868bb6590e343c09ad2249f2ee641e03fcd79ba90f6b"
+                         },
+                         {
+                             "path":  "examples/sample-light-corporate/svg_output/slide_04.svg",
+                             "sha256":  "f089ba041480f9d056b26e39dc428c4754004070e5018b2873fbc2f60f779caa"
+                         },
+                         {
+                             "path":  "examples/sample-light-corporate/svg_output/slide_05.svg",
+                             "sha256":  "b27ae806270e8e82fd499baca831fc897f9ec68b060b8bd3a8d4ef297d06416d"
+                         },
+                         {
+                             "path":  "examples/sample-light-corporate/svg_output/slide_06.svg",
+                             "sha256":  "593d26b4a8e619d9b5bc6e72254acd00472dadaad52ec92c4692a568afd27f94"
+                         },
+                         {
+                             "path":  "examples/sample-light-corporate/svg_output/slide_07.svg",
+                             "sha256":  "07e9ee612fbaea0c31133b8ad344e6e7bf13bc2951241bb29e8eef9420b47fac"
+                         },
+                         {
+                             "path":  "examples/sample-light-corporate/svg_output/slide_08.svg",
+                             "sha256":  "b5c9eb3c1e73078a969aa7dd771986942373c4c46416e5e552c524842b7adf50"
+                         },
+                         {
+                             "path":  "examples/school-template/FILL-REPORT.md",
+                             "sha256":  "85dc6b3bc3b1da1831918d2c831a8db9dfd9bf0e977762a711ac0f44bc2372a4"
+                         },
+                         {
+                             "path":  "examples/school-template/filled-example.pptx",
+                             "sha256":  "a7097791af09ebf59bfc5b42277bfaa1286a50ad8cd5c8d7b5ad9b035691262c"
+                         },
+                         {
+                             "path":  "examples/school-template/template.pptx",
+                             "sha256":  "4e46c56691ddef21160b33855b7fc98532006bdcf1a7d553f3a86e7b2012cce4"
+                         },
+                         {
+                             "path":  "examples/svg/01-cover-dark-tech.svg",
+                             "sha256":  "011fbcbd441c14d15a6a7121e0163fc8159fb01f882c299d657a8e2c41181756"
+                         },
+                         {
+                             "path":  "examples/svg/02-bullet-list-light-corporate.svg",
+                             "sha256":  "3674dedb4d23367c8919d49e2eec99ab70f682484b1a28aab2c9e2027d3be6ef"
+                         },
+                         {
+                             "path":  "examples/svg/03-metric-highlight-data-forward.svg",
+                             "sha256":  "86c20f515cd96b1975a4b83ba2abf9b1acbd967b129792130bc9b1b8a830f5ca"
+                         },
+                         {
+                             "path":  "examples/svg/04-two-column-warm-editorial.svg",
+                             "sha256":  "995b8ec5d337cdc75f5b29122c38053ab6edaf7f46bbb9a853c3e3a203b2efdb"
+                         },
+                         {
+                             "path":  "examples/svg/05-section-divider-vibrant-startup.svg",
+                             "sha256":  "73d0c45567bc72fc4968c50fed079dfa02903814d7a47c743f820272397df469"
+                         },
+                         {
+                             "path":  "examples/svg/06-closing-dark-tech.svg",
+                             "sha256":  "030ddc823f8a4c813764dfe926f0a7041c2a8210d518f27297a93a87d628dc60"
+                         },
+                         {
+                             "path":  "examples/thesis-sample/01-cover.png",
+                             "sha256":  "7ada4becc08fb512845cf835d5fce6f1c74f72d3cd0069d521576a759953d781"
+                         },
+                         {
+                             "path":  "examples/thesis-sample/02-outline.png",
+                             "sha256":  "926317b93556df556cd1d0ecb230fe92fc62a9ea201a8065dbe71aac0a2db3b2"
+                         },
+                         {
+                             "path":  "examples/thesis-sample/10-metrics.png",
+                             "sha256":  "19e8ba15b033ad8dc444e766d86ccc7586fb130a8692cb7f18487deef586ca59"
+                         },
+                         {
+                             "path":  "examples/thesis-sample/13-conclusion.png",
+                             "sha256":  "5528e11b7c24748df9d252b6bba2b00e53a823db1bc6e8509ab198b5923e7d50"
+                         },
+                         {
+                             "path":  "examples/_content/aca-thesis.md",
+                             "sha256":  "982549379b852f1b09387bdc357c08eb2f9e12d37569899d32e42037c746a98f"
+                         },
+                         {
+                             "path":  "examples/_content/biz-mck-strategy.md",
+                             "sha256":  "2b4133e09ab61d56706ca5dcb4bcad8e705d651ce513b5a844e9d829db3131c9"
+                         },
+                         {
+                             "path":  "examples/_content/edu-stem.md",
+                             "sha256":  "4d175f04fccda0396cbfd283d4d0437efde76f50b11a2b252617c8ae24136e34"
+                         },
+                         {
+                             "path":  "examples/_content/gov-work-report.md",
+                             "sha256":  "6a30fdbbc552e77c6be633caa60ae70036fd52c99eb8f7d653a527b4373f5646"
+                         },
+                         {
+                             "path":  "examples/_content/mkt-campaign.md",
+                             "sha256":  "3b62f331eae598d1c56a022b45758b64f99835a837413e7d03f8a48991a9d1c1"
+                         },
+                         {
+                             "path":  "examples/_content/pitch-seed.md",
+                             "sha256":  "08e689bf2f2ac3de52bfdfd2f15d196af47a6deb325c54cf0dbddbf219621dc9"
+                         },
+                         {
+                             "path":  "examples/_content/prod-keynote.md",
+                             "sha256":  "ff4a7db1dcc3d72a4228d901e40c02ab6f2a096e55f7c1868f4867be54c7e3be"
+                         },
+                         {
+                             "path":  "examples/_content/rep-monthly.md",
+                             "sha256":  "d092a9c420b7c417fff10190cedb351939e6176fff9b9ea21f572207b61875d8"
+                         },
+                         {
+                             "path":  "examples/_content/tech-conf-talk.md",
+                             "sha256":  "b948548547b023a4811c63f791643db5cb910eedf05645be34bdcdefc9d27699"
+                         },
+                         {
+                             "path":  "examples/_content/trn-onboarding.md",
+                             "sha256":  "1ab4463ab02085d43cd38d2c192f5342753a31f83ecd8795b2db2e9917d8737c"
+                         },
+                         {
+                             "path":  "scripts/build_examples.py",
+                             "sha256":  "39b79705750ec19f604c1a3c20edf8ff5c6e24b9f929424a8e135d0101ce5e92"
+                         },
+                         {
+                             "path":  "scripts/build_v2_all.py",
+                             "sha256":  "35c97873f112c0d115631f79cd1752abcf4cd260cfa2fd813bee7b8b1816aedf"
+                         },
+                         {
+                             "path":  "scripts/build_v2_examples.py",
+                             "sha256":  "705265a98e5aebdc1074babec311927362ffb45bb06ca6e3df7988599cc0133d"
+                         },
+                         {
+                             "path":  "scripts/make_school_template.py",
+                             "sha256":  "286a84071fcf6d0d9aacde07a7ed04b994d56dafb2a1c9121659896602b35fb2"
+                         },
+                         {
+                             "path":  "skills/slide/SKILL.md",
+                             "sha256":  "cd2b7a6d0b633ec8c3e637cfcfbe042bd96883de113b23330de3b55a5fed1fec"
+                         },
+                         {
+                             "path":  "tests/conftest.py",
+                             "sha256":  "852d6df04aac3f95746024f3a0df76f19e56913e417c601900937f630a8b3188"
+                         },
+                         {
+                             "path":  "tests/test_ai_executor.py",
+                             "sha256":  "aa1b1c1024abbd562ccb976ef1cae317d5fbfd64092034acef8e2435ae04e71b"
+                         },
+                         {
+                             "path":  "tests/test_ai_http_integration.py",
+                             "sha256":  "55b68d5c285286825b270a47c59e0ea4c3a5c4457b2c54dd3953f99c0dffeb68"
+                         },
+                         {
+                             "path":  "tests/test_ai_planner.py",
+                             "sha256":  "8ce19bcb63d3ec63ad9fd243ecf188c376cf286d0e9d180838cd06d13dc285dc"
+                         },
+                         {
+                             "path":  "tests/test_ai_trace.py",
+                             "sha256":  "4cf041f232bbb4998aa1231589fdd05086467e5b9628b47a0efcebda4d007378"
+                         },
+                         {
+                             "path":  "tests/test_animations.py",
+                             "sha256":  "f4a3ea5c093575c753ee2247b30ec9e5f48589ab1d843df830fd3bb7d1836638"
+                         },
+                         {
+                             "path":  "tests/test_animations_v2.py",
+                             "sha256":  "4b4b7556be2114c0c9d789530b31142de0fa64f90bae57b378103d9316c20176"
+                         },
+                         {
+                             "path":  "tests/test_benchmark.py",
+                             "sha256":  "a47ba2a8180e3ec2c8cfda36724029d0f0354307fc55dcdec1298acf3f10e1bc"
+                         },
+                         {
+                             "path":  "tests/test_bilingual.py",
+                             "sha256":  "4d210ab92ad57afc056be625893c5dc4ef68747de3eaa3c718e82535af20606b"
+                         },
+                         {
+                             "path":  "tests/test_charts.py",
+                             "sha256":  "d3a5303cad42277603fd1430507ad87d1a8dd2577524ede6ac20671e8a80fd6b"
+                         },
+                         {
+                             "path":  "tests/test_chrome_geometry.py",
+                             "sha256":  "e90f96258d1e15abdbb9a5c4445a6cd84652ed6d7f3b5f4e27997e0062a74dfd"
+                         },
+                         {
+                             "path":  "tests/test_clip_path.py",
+                             "sha256":  "bddf53b88aa3b959cb3a55e98cdb8b85ca2d6d5ccc26b5ef5298d349f5201b57"
+                         },
+                         {
+                             "path":  "tests/test_cli_adjust_v3.py",
+                             "sha256":  "6c6e670f8e851b40c7b7c4ebe6bd2db1ac007990d724234672980db9b4ef6823"
+                         },
+                         {
+                             "path":  "tests/test_cli_modes.py",
+                             "sha256":  "fbc5b536e48794aa95bc417c2a4ddf2596c66f4abe9f7eec54ae91c6df3caa9b"
+                         },
+                         {
+                             "path":  "tests/test_cli_new.py",
+                             "sha256":  "27011428ad0c688b9ef6de8e2c3cd9ffd820a05522d14a7f6b85712e8f43325b"
+                         },
+                         {
+                             "path":  "tests/test_code_blocks.py",
+                             "sha256":  "b6ffc2b7ac3854b7d035f3fedea1b595de63fe5a896e8d158534efecb6954e58"
+                         },
+                         {
+                             "path":  "tests/test_competition.py",
+                             "sha256":  "ebfb4b678592f854c1bf5a6635347e2cbe3de0f2d6ba4c76d38ab6538ef72707"
+                         },
+                         {
+                             "path":  "tests/test_competition_workflow.py",
+                             "sha256":  "54cd4ab8a2867251e34bf448ea45faa5217c7b01a1cb45151eb288fcca9bffa5"
+                         },
+                         {
+                             "path":  "tests/test_concurrency.py",
+                             "sha256":  "18930198a5086ca932091f03cddb465bbaf7744bcc5129265c9a539c958f0470"
+                         },
+                         {
+                             "path":  "tests/test_confirm_dialogue.py",
+                             "sha256":  "7e1713b475e68f5fcdad2e6f2126efe7d354fb681f0aca28515751af662e3378"
+                         },
+                         {
+                             "path":  "tests/test_content_fidelity.py",
+                             "sha256":  "8dd1e1547e19d9fba7263d27d89458519e80dbb18a78c64a13622b1807c9ca92"
+                         },
+                         {
+                             "path":  "tests/test_content_planner.py",
+                             "sha256":  "c37d3a6bb12179cb28ae32429736ecf9382e8239e1af4e1eb0ef1d83f043aa90"
+                         },
+                         {
+                             "path":  "tests/test_content_planner_v2.py",
+                             "sha256":  "2489e92c852ae54c95b8ab6e28596f915521cdf6b48c4429f5d992deef768b87"
+                         },
+                         {
+                             "path":  "tests/test_design_guide.py",
+                             "sha256":  "9113e6c28b883ffc8e008e5a93bff9a5b5500ab51a018edf18607e9d8671870a"
+                         },
+                         {
+                             "path":  "tests/test_domain_competition.py",
+                             "sha256":  "04abb2d4709c28d246685acb4abbc4c52dac05503c5389f8e85479e90cc86616"
+                         },
+                         {
+                             "path":  "tests/test_domain_course.py",
+                             "sha256":  "6ee78f22e9389ebb4b43f17919f21506d3ca398865b031c7f7a764694d35e724"
+                         },
+                         {
+                             "path":  "tests/test_domain_teaching.py",
+                             "sha256":  "7d5ae44786636bc8105e1c203c7b57be6c2d4ebbbe919b0b60e3f1315a974ba5"
+                         },
+                         {
+                             "path":  "tests/test_draft_notes.py",
+                             "sha256":  "75807ce1c74a599b461a0001a333ec70834fc9d5067a42b454f14af6b2d260de"
+                         },
+                         {
+                             "path":  "tests/test_enhancements_wiring.py",
+                             "sha256":  "429f00890b6a71976055c93ba4e5dcc3e70fdf7e92aaa3148936af2581666cac"
+                         },
+                         {
+                             "path":  "tests/test_filter_effects.py",
+                             "sha256":  "33a2f039f130478f8703be52f7c45c930427b5fcd6ac1a426f39890ad5296618"
+                         },
+                         {
+                             "path":  "tests/test_geometry.py",
+                             "sha256":  "969720902a2dd3633a72cfcb91629e17f0929eaa53ffa9a79b95e1b9a82824df"
+                         },
+                         {
+                             "path":  "tests/test_gradient_fills.py",
+                             "sha256":  "453130f6d557ef41c3d81a661df0a7ddfeae36909a6f573cc08084270b8b6070"
+                         },
+                         {
+                             "path":  "tests/test_html_preview.py",
+                             "sha256":  "f03cd355f9635b7b67cd8cdff5d63881148ce6d63b125f6422ef62ba605f4cac"
+                         },
+                         {
+                             "path":  "tests/test_i18n.py",
+                             "sha256":  "49455bb181a42dfd162ad945082698d0bba2d9c3c57fa9089f7ff42047153e68"
+                         },
+                         {
+                             "path":  "tests/test_icons.py",
+                             "sha256":  "4f7e7e93f85c7143d01c80d3c62d25f9ff80b6e9a5b1272f7a3c747b74d35c41"
+                         },
+                         {
+                             "path":  "tests/test_intake.py",
+                             "sha256":  "37fd9369c99746af74b763eeaa3dd61f67b6cc64aa4f71c9e51d543ab04cff4e"
+                         },
+                         {
+                             "path":  "tests/test_live_llm_smoke.py",
+                             "sha256":  "62a2bd5c2f17503008a3e0377807e06b269dd3c4b6f64b96ce9c20112393e6e1"
+                         },
+                         {
+                             "path":  "tests/test_loc_decision.py",
+                             "sha256":  "7ab54405dec7c7ec2067c2c7e881fbd21ec1f9890f86ea4b028c513ac10fc6d4"
+                         },
+                         {
+                             "path":  "tests/test_measurement_contracts.py",
+                             "sha256":  "e26887597e1e908fd48c67391ad6b5e810f3c89f9f17912e78a6b1c616ab1c88"
+                         },
+                         {
+                             "path":  "tests/test_mimo_tts.py",
+                             "sha256":  "bb605baaff90a61c8c3873a36e5356ed0e186fae4e2e0d455db567e9b2e74981"
+                         },
+                         {
+                             "path":  "tests/test_narrate.py",
+                             "sha256":  "1e29706d1d07cea35e277189a8819aabbbdc1283ad8538cd5eabe7b811053864"
+                         },
+                         {
+                             "path":  "tests/test_pattern_fill.py",
+                             "sha256":  "bf1c037cd2d8a0f74a125eba362f3c412963bfbb554b27e705887e0c1993d3eb"
+                         },
+                         {
+                             "path":  "tests/test_pdf_export.py",
+                             "sha256":  "aaa81163f9c42e5e11fcc04f8e19d146953359114403c1e349fbf2a53dbe7de0"
+                         },
+                         {
+                             "path":  "tests/test_pdf_handout.py",
+                             "sha256":  "6afc12c5b10d141bdac7e91c816e6ecac2fe17c4667141b9312b2c2cef812c11"
+                         },
+                         {
+                             "path":  "tests/test_pipeline.py",
+                             "sha256":  "1aad310ed5745026d5c6619039d5913bf12db07026635bd85c1c7e2856463588"
+                         },
+                         {
+                             "path":  "tests/test_provider_response.py",
+                             "sha256":  "111d459d343870c3b1169e71190d8b50092eaf00bc3747e8d639b027826c9e88"
+                         },
+                         {
+                             "path":  "tests/test_publish_gate.py",
+                             "sha256":  "fc12191a67d7050716ebb28f1e97261d153a0638186f05cfcb3e3c06287f98ae"
+                         },
+                         {
+                             "path":  "tests/test_rehearse.py",
+                             "sha256":  "11ab3250808a2981521f090196c672574031ee740df1685cb948a2952e1c0f7c"
+                         },
+                         {
+                             "path":  "tests/test_render.py",
+                             "sha256":  "3c3cd4a26e5538218c1ef3951a54140bf2cea37a6729198acd48ff992a88d172"
+                         },
+                         {
+                             "path":  "tests/test_rich_notes.py",
+                             "sha256":  "8fd1f5b8da47f6f029797e0ab42d445d63affcd9590c00f4569ad86def49aef7"
+                         },
+                         {
+                             "path":  "tests/test_skill_regression.py",
+                             "sha256":  "e45339f8b78b0962d0f14d75ffa312965e0a48f99f5d6bfe9ea0f7802e2b028e"
+                         },
+                         {
+                             "path":  "tests/test_snapshot.py",
+                             "sha256":  "6fe2a3d4a80b13924d87c77f875e776bfe73ae0b224093940ca45293abd2b3d3"
+                         },
+                         {
+                             "path":  "tests/test_svg_qa_geometry_arbitration.py",
+                             "sha256":  "0572cccb84538ad1dd63e1c39eb7b022d5024dd81d8bfb3c839b138490ed49a4"
+                         },
+                         {
+                             "path":  "tests/test_svg_qa_quality.py",
+                             "sha256":  "f42399d44adaecd684f9888cbd2a9f216428593cbc5c49c1b57ec009a4a3fdae"
+                         },
+                         {
+                             "path":  "tests/test_svg_rendering.py",
+                             "sha256":  "6840c15f9d00bc3619863c833cb43335773acd9266376acf3a47a1c02368b2b2"
+                         },
+                         {
+                             "path":  "tests/test_templates.py",
+                             "sha256":  "53d554e9048c3b44de59945ff8c0d4c46573c5493cc5c64727e14a2973c1d76b"
+                         },
+                         {
+                             "path":  "tests/test_template_fill.py",
+                             "sha256":  "f76b9b6bc7ee5bc3d791fac850fb83c2e043d8eece3fff5948020e155e8698ee"
+                         },
+                         {
+                             "path":  "tests/test_template_ops.py",
+                             "sha256":  "2ef8cba77e24e66d6cf09068bf458a382594058daeae0fffdf973a5760cb704d"
+                         },
+                         {
+                             "path":  "tests/test_text_wrap_quality.py",
+                             "sha256":  "13c91195aebaf5a4b205cf4d79f9f369b66dfccfe4ac88d9e44c840fce09f450"
+                         },
+                         {
+                             "path":  "tests/test_themes.py",
+                             "sha256":  "ecb33fbfa31fde6aa421d9943b2ff0941eed81d8478540bedfd9a2dab38407f6"
+                         },
+                         {
+                             "path":  "tests/test_theme_plugins.py",
+                             "sha256":  "d1a12526a7e9002551bdf174992d26463a09c691620c156193b6a17401fbf4cc"
+                         },
+                         {
+                             "path":  "tests/test_theme_profiles.py",
+                             "sha256":  "0e3449f9b69991cef2e3aa949d1ca4e8cf16b61241869d2f1f930a746d2049d7"
+                         },
+                         {
+                             "path":  "tests/test_visual_critic.py",
+                             "sha256":  "4ddee7fd5b780862d25992f5cbba0726e71a20e8e881121fd7e8acf7c9cbc015"
+                         },
+                         {
+                             "path":  "tests/__init__.py",
+                             "sha256":  "97aad1a30e6f5fc21a2d8ed6266f5b5d663b89118a935a33ebf9c1a3c9cdf586"
+                         },
+                         {
+                             "path":  "tests/fixtures/v2_slides.py",
+                             "sha256":  "f1f9ac947d67c019957644ec6db86c7a7b679dddbcb3ccc01c70e97e501b279b"
+                         },
+                         {
+                             "path":  "tests/fixtures/__init__.py",
+                             "sha256":  "97aad1a30e6f5fc21a2d8ed6266f5b5d663b89118a935a33ebf9c1a3c9cdf586"
+                         },
+                         {
+                             "path":  "tests/__pycache__/test_animations.cpython-312-pytest-8.4.2.pyc",
+                             "sha256":  "68884c3746dd4b670c1727b2248f354908256faabf4623b8758776367481698c"
+                         },
+                         {
+                             "path":  "tests/__pycache__/test_animations.cpython-312.pyc",
+                             "sha256":  "5ff9143e0a2f7fa3d2e639259e43bfd1fba5f751eed563a355e523d2288e1888"
+                         },
+                         {
+                             "path":  "tests/__pycache__/test_animations_v2.cpython-312-pytest-8.4.2.pyc",
+                             "sha256":  "356083d5c35780b7cf3c994dd85006e1ae7bf70baf7111ef2c0bc51cdc403adf"
+                         },
+                         {
+                             "path":  "tests/__pycache__/test_charts.cpython-312-pytest-8.4.2.pyc",
+                             "sha256":  "6e652cd06549c986399716d37ccfc3d49ccbb447791802dfdd81e5ccc52da5a4"
+                         },
+                         {
+                             "path":  "tests/__pycache__/test_clip_path.cpython-312-pytest-8.4.2.pyc",
+                             "sha256":  "a2070f7a695cac72d2aba1d581f4fbd6b10fcb0c693e7d93cf9862559ef009fe"
+                         },
+                         {
+                             "path":  "tests/__pycache__/test_cli_new.cpython-312-pytest-8.4.2.pyc",
+                             "sha256":  "54def124272d00bdeec89c16bbf8ade6be30df0ca534d659188942d75156dd66"
+                         },
+                         {
+                             "path":  "tests/__pycache__/test_code_blocks.cpython-312-pytest-8.4.2.pyc",
+                             "sha256":  "6c4eace7d3336b30e4273d2c687d5e559fc33ee2b084d67bf38193dd655f987b"
+                         },
+                         {
+                             "path":  "tests/__pycache__/test_competition.cpython-312-pytest-8.4.2.pyc",
+                             "sha256":  "fd5209f2878d2a95ee2594fd981aa0612688438cd9f5482c90a12fc76fa42388"
+                         },
+                         {
+                             "path":  "tests/__pycache__/test_competition_workflow.cpython-312-pytest-8.4.2.pyc",
+                             "sha256":  "a9a6ee488497d72d94de3b52b203a7b90d7dd85326e7649d65fcf46b400d266c"
+                         },
+                         {
+                             "path":  "tests/__pycache__/test_design_guide.cpython-312-pytest-8.4.2.pyc",
+                             "sha256":  "48b816b87d23b0a52b3df3c2e4bd7667becfd48d0fc407d5e30302ea5e91335d"
+                         },
+                         {
+                             "path":  "tests/__pycache__/test_draft_notes.cpython-312-pytest-8.4.2.pyc",
+                             "sha256":  "eab62e0e914f82b0b911c6dc74509ed766f766e07f25f753ac7ab7206d523d56"
+                         },
+                         {
+                             "path":  "tests/__pycache__/test_enhancements_wiring.cpython-312-pytest-8.4.2.pyc",
+                             "sha256":  "abed753551875c6d6950aa3da1f5a177d1fe88ff69494eb8345ded305e462ab7"
+                         },
+                         {
+                             "path":  "tests/__pycache__/test_filter_effects.cpython-312-pytest-8.4.2.pyc",
+                             "sha256":  "286df1eb83fbb1e93b152e6f54c4790998ed320584db426b3f7844e5a4425669"
+                         },
+                         {
+                             "path":  "tests/__pycache__/test_geometry.cpython-312-pytest-8.4.2.pyc",
+                             "sha256":  "7c1a974e8a2d79010466c608fa6d38905b0e49b8542282182e299974f0586d26"
+                         },
+                         {
+                             "path":  "tests/__pycache__/test_geometry.cpython-312.pyc",
+                             "sha256":  "a37999df74388cd6c3e7ad996f818827d578bcfca072709ed8f763c7ebf076d1"
+                         },
+                         {
+                             "path":  "tests/__pycache__/test_gradient_fills.cpython-312-pytest-8.4.2.pyc",
+                             "sha256":  "a14bbbccc93ae06301355dc005439b1ff8eb32471b8316ea4a2b1a6ee586919c"
+                         },
+                         {
+                             "path":  "tests/__pycache__/test_html_preview.cpython-312-pytest-8.4.2.pyc",
+                             "sha256":  "c301d0995e55002167ad1ff7c303130d804168b1c86971bfd97a1cd604236700"
+                         },
+                         {
+                             "path":  "tests/__pycache__/test_i18n.cpython-312-pytest-8.4.2.pyc",
+                             "sha256":  "484642334baed8fe17f755b4f54a6b7825e07cca01bd40af983e53278915a38f"
+                         },
+                         {
+                             "path":  "tests/__pycache__/test_icons.cpython-312-pytest-8.4.2.pyc",
+                             "sha256":  "f395ff8c5aa36482e1d9fdd4a18bd4d4333e2cf8702e475e276d14e73cf14b62"
+                         },
+                         {
+                             "path":  "tests/__pycache__/test_intake.cpython-312-pytest-8.4.2.pyc",
+                             "sha256":  "dad45e3b4b72bca6200165a71f8c1580edf0ebae4ec556ee512d0a8dadced9a0"
+                         },
+                         {
+                             "path":  "tests/__pycache__/test_intake.cpython-312.pyc",
+                             "sha256":  "458ce7689861e07892c87ffd32f8d219c0241e49c92f0d20ac16dc28cbb47443"
+                         },
+                         {
+                             "path":  "tests/__pycache__/test_mimo_tts.cpython-312-pytest-8.4.2.pyc",
+                             "sha256":  "88303eed436c1a81f9c05136b5ba74cd06727e19219a034da42e4ad57ad15700"
+                         },
+                         {
+                             "path":  "tests/__pycache__/test_narrate.cpython-312-pytest-8.4.2.pyc",
+                             "sha256":  "d0830b27774dcbc8d9ff79f5c666bc7db0e176c6d5ec3b65b4ef1e0d2d752f76"
+                         },
+                         {
+                             "path":  "tests/__pycache__/test_narrate.cpython-312.pyc",
+                             "sha256":  "aa1538c4d91839bcafb41b2706a965e9fdbf191361db7c202115cb98fdc79aa4"
+                         },
+                         {
+                             "path":  "tests/__pycache__/test_pattern_fill.cpython-312-pytest-8.4.2.pyc",
+                             "sha256":  "c312b99e810673e6f9a7c2754e4f77e9c1f3b8f005bd27fde2846695e57175c4"
+                         },
+                         {
+                             "path":  "tests/__pycache__/test_pdf_export.cpython-312-pytest-8.4.2.pyc",
+                             "sha256":  "78ea7ce0e89e29d27fa04699818d941f532935a8cf9017969e58482034222820"
+                         },
+                         {
+                             "path":  "tests/__pycache__/test_pipeline.cpython-312-pytest-8.4.2.pyc",
+                             "sha256":  "e4f10a55f07a7c41f119a291548a59ed49d6451d623704684f78d0eb21561787"
+                         },
+                         {
+                             "path":  "tests/__pycache__/test_pipeline.cpython-312.pyc",
+                             "sha256":  "dde1bfd7bc1303df1ea4978933a09ce03ce18a82cf4c44b23b73fdedadadbe8c"
+                         },
+                         {
+                             "path":  "tests/__pycache__/test_rehearse.cpython-312-pytest-8.4.2.pyc",
+                             "sha256":  "cd69785bc64b31cc35f230446ce4743ecda5239c6ccc2ae3c63561ffdfc2d283"
+                         },
+                         {
+                             "path":  "tests/__pycache__/test_render.cpython-312-pytest-8.4.2.pyc",
+                             "sha256":  "06a06733c508738b557ae5d5c977960ea84381e54b1d954a174aeea63f28dd29"
+                         },
+                         {
+                             "path":  "tests/__pycache__/test_render.cpython-312.pyc",
+                             "sha256":  "23208e855415dca96c768eed20e21c4ce7e3a8a864e4b650b5f2644f6c744af6"
+                         },
+                         {
+                             "path":  "tests/__pycache__/test_rich_notes.cpython-312-pytest-8.4.2.pyc",
+                             "sha256":  "d8242f40b5ed22848c774f336b96647b523bb6d5303b3eaf49e2913eb9e9c06f"
+                         },
+                         {
+                             "path":  "tests/__pycache__/test_rich_notes.cpython-312.pyc",
+                             "sha256":  "5f63b999a0d9d84164ae9c892414a988113da3acc4b4422709977330015cf371"
+                         },
+                         {
+                             "path":  "tests/__pycache__/test_snapshot.cpython-312-pytest-8.4.2.pyc",
+                             "sha256":  "53f37794c3187c453019ea097fa7f67dabe0f4c1846eafbb668e170650a7409c"
+                         },
+                         {
+                             "path":  "tests/__pycache__/test_snapshot.cpython-312.pyc",
+                             "sha256":  "cb1a952066009ab0d8d5f7093c3f127f2339d0016ce677cc5657c10144964085"
+                         },
+                         {
+                             "path":  "tests/__pycache__/test_svg_rendering.cpython-312-pytest-8.4.2.pyc",
+                             "sha256":  "b7311d640fe95acbffc95f27beac782adbfe60a9d1d493c6b548acba498bf9a9"
+                         },
+                         {
+                             "path":  "tests/__pycache__/test_templates.cpython-312-pytest-8.4.2.pyc",
+                             "sha256":  "0f4d4b3704436696f934e84b55a58f5ec04abf06d18a8eb04788a31a507eb013"
+                         },
+                         {
+                             "path":  "tests/__pycache__/test_template_ops.cpython-312-pytest-8.4.2.pyc",
+                             "sha256":  "ef6d2f7d91a8736e3f6a2818734b6774c5611420f438f1a43985b157ed23f11a"
+                         },
+                         {
+                             "path":  "tests/__pycache__/test_template_ops.cpython-312.pyc",
+                             "sha256":  "0c44b971b7ecc188530d69f0eac7c764bc23544f609e130def899e239ff7425e"
+                         },
+                         {
+                             "path":  "tests/__pycache__/test_themes.cpython-312-pytest-8.4.2.pyc",
+                             "sha256":  "b194bf6d49a9477257907093a6af8a455a81db3a5d31c1816a35d87eb41881ee"
+                         },
+                         {
+                             "path":  "tests/__pycache__/test_theme_plugins.cpython-312-pytest-8.4.2.pyc",
+                             "sha256":  "573c93e9ef80cbf91892b0279ed858b4aa56bdbee37147d7eb08d3372f21f8a1"
+                         },
+                         {
+                             "path":  "tools/slide/scripts/slide-skill.ps1",
+                             "sha256":  "94ac0e8ea923054f344625fe743f779270617bcafda18bf268aa47445e64c0a8"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/ai_doctor.py",
+                             "sha256":  "872e14b549514e0b47d72dad97a5ef0d62b60a4889edb25cb709ff854e5e3969"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/ai_executor.py",
+                             "sha256":  "1ea57455bd9108af523757387a840922b00cdc49c3aa88317a10166d3ea40dea"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/ai_planner.py",
+                             "sha256":  "4b068a5d90674af8b6b71873b84c15bbf6d0622e1a3aa1f4b7ae15a986cbcafa"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/ai_trace.py",
+                             "sha256":  "5418f71946a27b9c376182d8a442bdfea6fdc3d5420701886ddb69ca881afcd8"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/animations.py",
+                             "sha256":  "e2244594f1db61652cca46d7ba919c6308db79bded0f14fa5a90388233de310c"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/animations_v2.py",
+                             "sha256":  "b215ffc7524388e6f84a0393aeb4cf69f975b50126afc1efbba9e93694f3844f"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/benchmark.py",
+                             "sha256":  "31523cee7a721dfb5c2a3bea44cdab8d47bd968775b43309d394eb3736ec295f"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/charts.py",
+                             "sha256":  "c233e90d03c054374c0a566476f2a6d8f9380eb940cea2fd3e7b85bc07b9815d"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/chrome_geometry.py",
+                             "sha256":  "d701a3d2192f21a0f799c3dde1c6a4285433554c7690e05f28e2bd69a6b35ac9"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/cli.py",
+                             "sha256":  "de43ed03bd0af559e653149ca90f637bd719fef7f219858d1ad7310703550335"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/clip_path.py",
+                             "sha256":  "010475f80e740e7aa48b22972fc4ff37e5941e5a32c13e66bb38df7fc5b248cd"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/code_blocks.py",
+                             "sha256":  "e0b4923f0590d2d3ccb743746dcb6cf15266b4f0166c1afacefc4c49239d3873"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/competition.py",
+                             "sha256":  "06b888161f44129babba5347e32f2e3c5c45461cb02a212cf7d6de3d1532d4d3"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/confirmations.py",
+                             "sha256":  "ffbbbfc6344d80ee032cd82179b1ac78605e45fd87687e4432548d8ad75133ef"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/confirm_dialogue.py",
+                             "sha256":  "b6193a81d543dcb5ed03820be22ea8f74f6d077578ce652bb6ae6c62a0ddc8fa"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/content_planner.py",
+                             "sha256":  "854e25e299376779b98bf1889b12d3088c54c07e8f708087b1f277973c7f4874"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/converters.py",
+                             "sha256":  "31bb0e6fd1844062db863bb52ea57947fa116232e9e1bf5e711d1d0fa9530311"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/design_guide.py",
+                             "sha256":  "d5c976d5c52d6356af90a52a69178e17e000e18c1a65b5d85f873e7cc7900798"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/domain_competition.py",
+                             "sha256":  "62f91b77c1db9e3de4cc6678318017d1db5370ba27bb72bc2034cab930ea060a"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/domain_course.py",
+                             "sha256":  "5d545f435ce9ec51a049ffa903e8dabc4f798668bda1c8ff15d36383b347e320"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/domain_teaching.py",
+                             "sha256":  "f35ff165fcc0df023ec81fd9abe018847e49335a244f4a57962c9359ded7d6ef"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/draft_notes.py",
+                             "sha256":  "99483d1bacb1a5e61f20cb9a111a7ecf9fac2f3506cf3c9d7e0dad4fa9435928"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/enhancements.py",
+                             "sha256":  "caa82ab29b018bb6c2a90772ae0b2caf87737c04ebc28cc3ee2a4fe84683e7af"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/exporter.py",
+                             "sha256":  "7faa496ff32d72d6815f563c630dac83f90379c1067ea76efc10b51c4c925f72"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/filter_effects.py",
+                             "sha256":  "2a8b0fbea247f93544d805fd71c2189f3dfac0b3e6aa04a51051d8a012125ca0"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/formats.py",
+                             "sha256":  "e5b5ed7d4c7dc7078f78848157585f0dd84015ff8ab244e4a38c3d05ab0bee57"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/geometry.py",
+                             "sha256":  "dc11be008d27d70d4f87f48c7b2f1a73a45105609194f08e099a65d1badc4a29"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/gradient_fills.py",
+                             "sha256":  "fac8aa2add792ec357bda22043e318e7fc72bca40998ef2fa7208850e41de39d"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/html_preview.py",
+                             "sha256":  "78b48c0500ea232422c928e306ea1f69654f45972da74935bedbf51ef99e9d12"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/i18n.py",
+                             "sha256":  "64685960f3c4d7e5697fdd70c5aa5f5cb9089d75e6282d0a419f3edb6558e6da"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/icons.py",
+                             "sha256":  "52cd8bca61c0f27c43a66f50d6f4f156885d6d9960ad31998aee7705153f27dd"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/image_generate.py",
+                             "sha256":  "7b55d1a59ef5a5a7612feb4fd480400ea733bf82cbf0cedead7850534183d6a4"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/image_meta.py",
+                             "sha256":  "b869dfed2570d87f21603e6d2776c64066da8e9988f24754ff42101566ded3f9"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/image_search.py",
+                             "sha256":  "f30f8b436abd93e2e3c1322f55b143313f4734e9e0a434f7a6ed4aff3ff6d52c"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/intake.py",
+                             "sha256":  "64795e3d51c195e411c6fb8443291e438c0ad8ed03319f41611d4d8eb4f80346"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/layout_renderer.py",
+                             "sha256":  "ced3fc731d77ea1ba944cc4467cc6375e1cdbc46f32ab7ee3f60f8bd0fe1da1e"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/layout_router.py",
+                             "sha256":  "dc9176fd5c7b00860833021dabc3d2082b4d83ef1b7205b672388968f9efe60d"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/layout_templates.py",
+                             "sha256":  "f7f7c30e9f0456eed5a021a90c877ac296c2e3ac612dd6ac8162c10419b0b382"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/measurement_contracts.py",
+                             "sha256":  "fd269f91b8e8cdf3a30581573813f01ccc684f17d21f075d015031eed19730a3"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/mimo_tts.py",
+                             "sha256":  "996ed6f9049e94afa0e9e6413ce08099930aec0b0bd24998298dc36900303d23"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/narrate.py",
+                             "sha256":  "6d75b3b72bd3d63477f3cb8889765296682be76bae50e231c9e79127b1779cd0"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/pattern_fill.py",
+                             "sha256":  "71fb11e79e104252e77b4c55f552e0cebae39ed00b4e822b2bc3bce06562f5c1"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/pdf_export.py",
+                             "sha256":  "49fdb56fdb60569b9d457e8ec5e282b232a83ad8bc862ed97297611f14d9daf2"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/pdf_handout.py",
+                             "sha256":  "68e93835ac0b8e7c50324506ce2be85c5c6efa4e0958d21f43c3709d42fdf0ec"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/preview_pptx.py",
+                             "sha256":  "588044abe68f93946d62ee4a0f50046fa72d045e206ced5723ca9ee2879894da"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/project.py",
+                             "sha256":  "c24720702bcb4122a609a8a1d4a3005e3c86854589d29cafdc8a6441250502c1"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/provider_response.py",
+                             "sha256":  "7d26a54b8fd2e1b61fe0382ed9133c04b1ed7531dff0342d887e3bcee9671ff4"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/publish_gate.py",
+                             "sha256":  "8417eb150656ae639dd7bfcbce70cc72d1493e3c7a90e972714967e334c3ea32"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/qa.py",
+                             "sha256":  "79acae4108d2d20281b83d42ca9b41b95ec54c41737c446712e7265f1552b1fd"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/rehearse.py",
+                             "sha256":  "7435a92a5279812e3ccc36c71942168aff4db6d46799a74a2b77019aab184353"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/render.py",
+                             "sha256":  "187fc01eed2cdccbd61792b7979a51aa860c263b92d8dec4050c321c927ac80e"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/semantic_scenes.py",
+                             "sha256":  "d492734ecb895c5a386a2e7b46c6bf02edb6b6395af4f720552e9f837bfa84a7"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/snapshot_diff.py",
+                             "sha256":  "b7145f8cde2aa1fa9f81c24a445cd9d55d3afec96143d0f20ac37520f1903477"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/spec_builder.py",
+                             "sha256":  "a20e83b93c57b96e197f2e4c0ee7e196c38a84188449098ea617bde6aa3812ba"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/spec_lock_reader.py",
+                             "sha256":  "648a92436111315a89be64b52235b0b79038e668e27dd5ca5eec3d7a557ec6f1"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/svg_pipeline.py",
+                             "sha256":  "6d05d843b3caff092637553a5d4b94882ba69849e5855ca53120915b73cb8d16"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/svg_qa.py",
+                             "sha256":  "398c0791d17e7c92b18adad57779aa831d358bfd9b8f45ec3654082678682102"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/svg_shared.py",
+                             "sha256":  "14273ab4bc54bebbca67c8e7c782321ec6b18db956e2370c5ed3785421526084"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/templates.py",
+                             "sha256":  "90cf8123b28dd219a41de51e64085c73e20557e4758cb4c13eee7f78b4d3442c"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/template_fill.py",
+                             "sha256":  "9229bf5e2a4369dd8895646e358017546793026d0fe47e3b1e9762ec9745c57f"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/template_ops.py",
+                             "sha256":  "f10a372c30a818a5f9b34cf5649cbde95609e7edb1e313182ac3ffde78ef7d3e"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/text_wrap.py",
+                             "sha256":  "fd44b84c841d954eecba4fe322a6cf50f3158a48280940378d9d8bdbc0ddef78"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/themes.py",
+                             "sha256":  "4c05d983dc8a95485e9d7743a6dae90336f27d590bef83f2681f908ad99755f6"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/theme_profiles.py",
+                             "sha256":  "a95fd4cc07f69c305e121de9a885c27c1e55c77c67effde9437a406f94f8fb36"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/update_spec.py",
+                             "sha256":  "9bb625ae2221449bb2b25dfd20f699d110d44f22ba29b59571075c16ee2e9454"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/util.py",
+                             "sha256":  "a0b2efadee24e1ebcfec05ef04fea5715513b067ecf4bb970e6068292d129940"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/visual_critic.py",
+                             "sha256":  "7b88864310ed0520ba9d2aab68fd34a617a3423cf902847a8c41dcf41227cd54"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/__init__.py",
+                             "sha256":  "f0838dd77af389871ac586556045f5e0bc1a068ea6b18e220e1080b53fa3172e"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/__main__.py",
+                             "sha256":  "829563c7904e046b78bbbf1b3e5f052e001d9533b85fa90e1b8539b61aecc55d"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/assets/icons/README.md",
+                             "sha256":  "4f043ef9a240b2990b9a8ccfc760508c2570d6a4a4c8c76929a693650c6aa4fc"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/references/executor-academic.md",
+                             "sha256":  "b959cda84df52f71323e194ab760f01998bdfc915b3dfc412abe56b793ae688f"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/references/executor-base.md",
+                             "sha256":  "808c32b1bfdad42a984cdf7aeaa1ab23e7545ceb457109b2181af798d2c745ec"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/references/executor-general.md",
+                             "sha256":  "6d85f2541d0a30bd5d7136fe88103f1798cda0718ac704aaf16771ae313002f3"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/references/image-base.md",
+                             "sha256":  "43c16e138ed90d73a286f6396e850f931546a3bc61f43a446035bec5fe526f1f"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/references/image-layout-patterns.md",
+                             "sha256":  "7848b692a03f04d109eecc9d071899cf91e984547a9d900a21fa2857de39056b"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/references/image-layout-spec.md",
+                             "sha256":  "19cd445119ecc03c66650ae4be272e1a666eedbe4f604417588077de07410333"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/references/shared-standards.md",
+                             "sha256":  "7f0dff8ca53625787fd136b65681362053b5169900f4d12a194a6cb09d6e778a"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/references/visual-review.md",
+                             "sha256":  "18744b061fec9099c49bd738e370bb2cf4ff5c7aee2b37bfd49985e465ba53bd"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/references/image-palettes/arctic-frost.md",
+                             "sha256":  "6d0e214cfd92747555ee6d52cfd4e971b1c5b99ace4a05586586c7d392f5ea9c"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/references/image-palettes/cool-corporate.md",
+                             "sha256":  "eb88f4b5fb35e56f29987d49d1efac574c1c6b98f710e3c1d92f84d918cb365c"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/references/image-palettes/coral-vibrant.md",
+                             "sha256":  "473fc41bbd73574b44f759c83808521151174f4d468ba9c310834bbd2f99b81a"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/references/image-palettes/dark-cinematic.md",
+                             "sha256":  "b18d066b2affdc95230e1ca24a477f1f20a9f569d98524d2f11625f3b8afb094"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/references/image-palettes/forest-green.md",
+                             "sha256":  "87631674090f1975d815515b0354d1f0dccafc2bc3fcd3b3c7e321f42a7dff29"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/references/image-palettes/monochrome-elegant.md",
+                             "sha256":  "afd679e9685ec6d80e1a2790a19efc7bc3310edcc0a4d02aba0523306f5dd8ca"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/references/image-palettes/neon-electric.md",
+                             "sha256":  "80009f6dae38c629c8a2a5a1f7683c62b9978b6c02a721a64b900ba396c711fc"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/references/image-palettes/ocean-deep.md",
+                             "sha256":  "7a149ee44fa06cae21eb8fb7a37e0ea2b3cf71cb013622c21345de5fe3f54149"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/references/image-palettes/pastel-soft.md",
+                             "sha256":  "993c0508d65969940b3c00af318cbc6b233479cce36dbc8ff2fb1dde99701c13"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/references/image-palettes/royal-purple.md",
+                             "sha256":  "e16304ea7c7642e797654e2a853e60c6a2cf83edd8b7b90fae27b01abe439371"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/references/image-palettes/sunset-gradient.md",
+                             "sha256":  "f0ed99b0a65b11997edeeb3e96fd72dff76f41e5aa6fc0a16aff1e13be35153d"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/references/image-palettes/tech-midnight.md",
+                             "sha256":  "1897f1d853286fe252f5da36b42c390b21797a30cb71b08fb360d455d74d11b9"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/references/image-palettes/vintage-sepia.md",
+                             "sha256":  "924e0555fc51d89abe0f13eb780b70d4a807a647a7cf71b3f8e79c2a453f4515"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/references/image-palettes/warm-earthy.md",
+                             "sha256":  "763dfddbeaafe6c800bd675cdf7107b57fd57f385d3ab54366daac3185b55ac6"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/references/image-renderings/3d-render.md",
+                             "sha256":  "38b981c022a576b84c88070ef30c454e459746a618c5129255ea2f0571f070bf"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/references/image-renderings/duotone.md",
+                             "sha256":  "5fddb6abd976759f43d9fde8b12080ac7ca413e2871db2b519eebc0d655774e6"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/references/image-renderings/editorial.md",
+                             "sha256":  "8cb84e6485874ce66d9ad4760a4f3cd97241b2ce29a91594c470a5a10fedae60"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/references/image-renderings/flat.md",
+                             "sha256":  "6280af892b80c0597b3f659dcea6358ce8e53a6b6f15045be2a5e9c2272c962c"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/references/image-renderings/glassmorphism.md",
+                             "sha256":  "aa9878742ed4fe71713de4dc0286fc6ed4c0b1ff5405cf84fa8fc3743360d768"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/references/image-renderings/gradient-abstract.md",
+                             "sha256":  "e87b0307a44a466b61dac5e3b3e515469cd1eea6c7e839fd3ca244951b290140"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/references/image-renderings/isometric.md",
+                             "sha256":  "daa15460db57d23b6a35991d13e6fb08c2d005d9f2c0bee0bd8feedc54790a92"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/references/image-renderings/line-art.md",
+                             "sha256":  "fdc334e50cb5716a7c20cef5e0a7008d162b88c22a25d5918bd703364bf11b46"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/references/image-renderings/neon-glow.md",
+                             "sha256":  "c83c60df0a4bcfe4a14b7d09d31c3890f0c756d88a4c2e7a91227c2363ba60ab"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/references/image-renderings/paper-cutout.md",
+                             "sha256":  "c255a38fd515531411d51c248946bf9f0ac34505f05f8caccc8854358da515cb"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/references/image-renderings/photographic.md",
+                             "sha256":  "c360e9bcd22258f237a465cc9824feaaf7ade634828d88b71e0126988cda4d55"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/references/image-renderings/watercolor.md",
+                             "sha256":  "73e1c0d400f15f8505ce029736065403f4ad5a636bcb06b3c54f49c6a05452c7"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/templates/charts/area_chart.svg",
+                             "sha256":  "7d86e0da4729a02e40ff3b9081942eabc5de21b2f0dd05f18650dc8ca9ffdb3d"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/templates/charts/bar_grouped.svg",
+                             "sha256":  "b9eb5467ff0e1b9a717a2f431fa04d7de14a2031f1b401b87ba6bba48ee35062"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/templates/charts/bar_horizontal.svg",
+                             "sha256":  "a089af44381cfd951c50039fd40a665d5a3934ef875cf425f5387074a010f305"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/templates/charts/bar_vertical.svg",
+                             "sha256":  "684af6dd13e004fecd546609dc0592170dde0a25cb59e9650b47cf56cfc19925"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/templates/charts/basic_table.svg",
+                             "sha256":  "63b7486fab27d41bd12d6f6f3c53083d382a3ad0157f5a85120fc5fa64789ff6"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/templates/charts/charts_index.json",
+                             "sha256":  "eef8cad70c0f1feb395582a725ba94e9d68a7bd93ebf8f3cdb1ce077c53f3055"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/templates/charts/CHART_STYLE_GUIDE.md",
+                             "sha256":  "b0b34bce954d253add2d198718784013fadab19359ca0d241973a401cc09043f"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/templates/charts/chevron_process.svg",
+                             "sha256":  "10d0ccdae222ad069e29feacfab77de25c5148ddc00669667abff48fa602b2f6"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/templates/charts/comparison_table.svg",
+                             "sha256":  "447aa9caafd3093153a8fc51b8158d113604ad153557a5abb71aed16d9dd8b4c"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/templates/charts/donut_chart.svg",
+                             "sha256":  "bfa0707471ad31f48a8103bddd7df35a0237c417466fbc3000a9c13c0331e7da"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/templates/charts/kpi_cards.svg",
+                             "sha256":  "f1575d3e9d01686cd329df373823e2beb8cd772ea8d71bcf219285e80639d31a"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/templates/charts/kpi_dashboard.svg",
+                             "sha256":  "d03119bec37082f6274cb8be6d4a49730db19cfbdd02f04f4954d2b08948a2c8"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/templates/charts/line_chart.svg",
+                             "sha256":  "266efcb21edf81e341366b886063fdad109b38083aead13448b1cc62e39f3d79"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/templates/charts/matrix_2x2.svg",
+                             "sha256":  "1c114010cd3a8f9db7358ab1c6689e1441d166a700fae26d6d7d61704ea95e8b"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/templates/charts/pie_chart.svg",
+                             "sha256":  "d18b9c2eb6ff13d77b58ddf6550c67a29f7fd61025bf3691f8d8809902327e83"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/templates/charts/process_flow.svg",
+                             "sha256":  "c0efd4e860318100dad9ea51c31913d229a3a997a3abb1772c60bc3fd3a80cdc"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/templates/charts/quadrant_text_bullets.svg",
+                             "sha256":  "e96668007ca951cb6c197ce7df09e89ed2c2452dc87082bf45dc26c220ac21a4"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/templates/charts/timeline_horizontal.svg",
+                             "sha256":  "bda87268f0ff7bc4359eec999c6aced1367ee0c2fb5e9538ebd1c9ff2fc8ddcb"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/templates/charts/timeline_vertical.svg",
+                             "sha256":  "835c381389da436bfa5273b43681793eb34542f2776df7e055cf8eee84337d94"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/templates/layouts/layouts_index.json",
+                             "sha256":  "92cf959530b45d12972ca59e0605974b51bc97c9d04e68c5ad1690ac42a91765"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/templates/layouts/academic/chapter.svg",
+                             "sha256":  "21f4309c4b462420dd89a52817377fa650db6b61ee347fb3b57dc32888728abc"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/templates/layouts/academic/content_bullets.svg",
+                             "sha256":  "d11523c09b571f702dd7a15ada3a8242db5b9f4ebb9698f470d1738ef4390c57"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/templates/layouts/academic/content_data.svg",
+                             "sha256":  "69de4bae204fe83645c602f9ba06dd403f4168bad76b03a346a0ce2d6f5d7032"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/templates/layouts/academic/content_figure.svg",
+                             "sha256":  "b69afbb26c7a0cfb277d62bae3d9faa8ea928bb8d5f2b086995e27378c942fc7"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/templates/layouts/academic/content_two_column.svg",
+                             "sha256":  "3c8b7163d724589865e1c8764fa9e6c11e087f52080dca982b217d3c32162e93"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/templates/layouts/academic/cover.svg",
+                             "sha256":  "eb87d685f93562b0d118b670bb02d65dd2e975ab5a232f40d63b2582f488a48a"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/templates/layouts/academic/ending.svg",
+                             "sha256":  "f8032f8d6048f4835f7fe7121b95c102a06acdb0def4c098d0da81c93852e043"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/templates/layouts/academic/toc.svg",
+                             "sha256":  "d023e6137c70f91b381d3f3e9ab24acf26cae57d5113dbf3605cc6442ddbc9b6"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/templates/layouts/creative/chapter.svg",
+                             "sha256":  "d3defc35d16a5e953eb343e048ebef81ca1b5d4d78b52bbaa053cf98bd8513ce"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/templates/layouts/creative/content_big_quote.svg",
+                             "sha256":  "494948c33c3179fa1d3a03919c25f8afdf90c126ec1f3d49feede897defc14f9"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/templates/layouts/creative/content_cards.svg",
+                             "sha256":  "eaecb1d8c9fef57defeb6f3cd578c890894cb2f846b0c8268d9e4d7d3a05961c"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/templates/layouts/creative/content_editorial.svg",
+                             "sha256":  "477df34938cfe0dc609c07c3b9ad36b890ea9acb8b276af7f102d32392bc77ba"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/templates/layouts/creative/content_gallery.svg",
+                             "sha256":  "61a67b49f4408fd0656bca21c0da5817ba0e9abc92a31857d1a124bd84e85346"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/templates/layouts/creative/cover.svg",
+                             "sha256":  "ad926e866ee4309dcabb084b4514ccba282790b205a522661a4c6761f030b750"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/templates/layouts/creative/ending.svg",
+                             "sha256":  "2a4354b65e18b2be09f6b3263bb4551d12bb7710112c478c2a92aff8435233b0"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/templates/layouts/creative/toc.svg",
+                             "sha256":  "d453306cd321f2dd0252d7c38dd67b94ae30af50d53860ff63eb5df0f09e09f8"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/templates/layouts/general/chapter.svg",
+                             "sha256":  "2df3745460a9414c7c7a5b7c4581270dcb1c82177f0aab21205c83c5d4a3323a"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/templates/layouts/general/content_bullets.svg",
+                             "sha256":  "c86a59135c1e6092d78d8ceded868ce926860554ae631c6c9a2366a4e7174e43"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/templates/layouts/general/content_image_left.svg",
+                             "sha256":  "376a56bca537a189e5232ec31539ed679d1b733f287bfbfcab1067f8e329e3fd"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/templates/layouts/general/content_metrics.svg",
+                             "sha256":  "7094894078f6c0881bcc2a03352cfafeb89781dbfb4285dcddcc607e517dfbd1"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/templates/layouts/general/content_two_column.svg",
+                             "sha256":  "3377adda3aa29b7cb4fc799a232316d2bf1210ead6302ec9c34e217f062cbca7"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/templates/layouts/general/cover.svg",
+                             "sha256":  "ae8ad0f7ba623f9e04484681448acc6c27bbce057611050ba4cd47dbaacc7ae1"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/templates/layouts/general/ending.svg",
+                             "sha256":  "bd6e27437e851e48c8cc7aeafd7d79f6a7511990fac6cb018e7a6d2ee8356ade"
+                         },
+                         {
+                             "path":  "tools/slide/src/slide_skill/templates/layouts/general/toc.svg",
+                             "sha256":  "118f613944e8f14d98777367f7f7a8e98a12648ccd0cad674f01ef4b3adf2b15"
+                         },
+                         {
+                             "path":  "tools/slide/tests/test_phase38.py",
+                             "sha256":  "2e5db265f8cac1dc580b30d8a2b5d29560a1180312860b0331239f0eb14135be"
+                         },
+                         {
+                             "path":  "tools/slide/tests/test_phase39.py",
+                             "sha256":  "bdc2294203ee1f25ec66aae4faf3280ebb85f55b33e119db30266e37c6250f96"
+                         },
+                         {
+                             "path":  "tools/slide/tests/test_phase40_43.py",
+                             "sha256":  "96badc30de52519e34c2cc22794b938f3da79700f19b871eb694a5cd2e505ff1"
+                         },
+                         {
+                             "path":  "tools/slide-demo/app.py",
+                             "sha256":  "f92eb309efdd115738241a96b14d1c3f550e17c4e0723d24db67c4b85f1a0e16"
+                         },
+                         {
+                             "path":  "tools/slide-demo/README.md",
+                             "sha256":  "ffc304f6278025f197b557b0d82ea42c2ded487ebd587f2519862ec34e51a33c"
+                         },
+                         {
+                             "path":  "workflows/agent-authoring.md",
+                             "sha256":  "a6ade5f8e463712a6dabdd71e61f47c2adf12d0b1d245b61898da827fc80606a"
+                         },
+                         {
+                             "path":  "workflows/competition.md",
+                             "sha256":  "33b2438933850250a48e24f5258927a0b684f61bc192a91738eabacbe3b1e356"
+                         },
+                         {
+                             "path":  "workflows/course.md",
+                             "sha256":  "4fdd407dff556c4af0aaa92a2a90a932fc1e027dea14d5c4be6876de08a74c62"
+                         },
+                         {
+                             "path":  "workflows/defense-fill.md",
+                             "sha256":  "1e75e76dd5f88008b9295651b3034907434bbec85d1b7ddf87e501fbff4a7c43"
+                         },
+                         {
+                             "path":  "workflows/fast.md",
+                             "sha256":  "466d5a9312e90be42257e6dc7e96445ded1af5d011eff466f894f20e303ab2df"
+                         }
+                     ],
+    "source_code_executed":  false,
+    "plugin_or_mcp_registered":  false,
+    "dependencies_auto_installed":  false,
+    "automatic_updates":  false,
+    "wrapper":  "Locally authored SKILL.md references an unchanged source tree outside automatic skill discovery"
+}

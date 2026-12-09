@@ -1,0 +1,11 @@
+{
+  "mode": "brand-safe-rich",
+  "date": "Draft: 15 September 2026",
+  "classification": "Internal | Synthetic demonstration",
+  "slides": [
+    {"id": "cover", "role": "cover", "title": "Layanan yang dapat diandalkan", "subtitle": "Contoh internal BRI DS v5", "notes": "Synthetic demonstration only. This template is an internal design-system adaptation and has not been approved as a corporate BRI template."},
+    {"id": "process", "role": "content", "title": "Kesiapan dimulai sebelum operasi.", "source_note": "Sumber: contoh proses sintetis", "notes": "This process is synthetic and demonstrates native editable step objects, not an official operating procedure.", "density": "normal", "intent": "process", "visual_intent": "Three steps connected in reading order", "body": {"steps": [{"title": "Rancang", "detail": "Sepakati kebutuhan dan risiko."}, {"title": "Uji", "detail": "Buktikan kesiapan layanan."}, {"title": "Jalankan", "detail": "Pantau dan terus perbaiki."}]}},
+    {"id": "table", "role": "content", "title": "Setiap tahap memiliki bukti kesiapan.", "source_note": "Sumber: data sintetis, bukan laporan BRI", "notes": "These sample readiness rows are illustrative. Values and text remain editable in a native PowerPoint table.", "density": "dense", "intent": "table", "visual_intent": "An exact two-column lookup table", "body": {"columns": ["Tahap", "Bukti"], "rows": [["Rancang", "Kebutuhan terdokumentasi"], ["Uji", "Hasil pengujian tersedia"], ["Operasi", "Owner dan runbook jelas"]]}},
+    {"id": "closing", "role": "closing", "title": "Mulai dari layanan.", "subtitle": "Bukti teknis mendukung keputusan yang lebih baik.", "notes": "Closing synthesis. This is a synthetic sample used to verify title, subtitle, date, classification, notes, and logo preservation."}
+  ]
+}

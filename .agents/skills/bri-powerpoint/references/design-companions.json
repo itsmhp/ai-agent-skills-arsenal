@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "purpose": "Design guidance for new/redesigned presentations; native BRI PPTX remains the output contract",
+  "companions": [
+    {
+      "name": "guizang-ppt-skill",
+      "source": "https://github.com/op7418/guizang-ppt-skill",
+      "commit": "c91369c449d34755d320a8b81d0734000d99d1ab",
+      "skill_path": "../../guizang-ppt-skill/SKILL.md",
+      "upstream_path": "../../guizang-ppt-skill/UPSTREAM_SKILL.md",
+      "license": "AGPL-3.0; LICENSE retained in separate installation",
+      "role": "Editorial/Swiss composition, image framing, rhythm, and visual review",
+      "run_scripts_by_default": false
+    },
+    {
+      "name": "slide-maestro",
+      "source": "https://github.com/BFLabsAI/Slide-maestro_agents-skill",
+      "commit": "87884aa92fa1fffef2389f356d449a122b38fc7f",
+      "skill_path": "../../slide-maestro/SKILL.md",
+      "upstream_path": "../../slide-maestro/UPSTREAM_SKILL.md",
+      "license": "README declares MIT; standalone license absent at pinned revision",
+      "role": "Narrative structure, three visual directions, pacing, and critique",
+      "run_scripts_by_default": false
+    }
+  ],
+  "constraints": {
+    "bri_tokens_win": true,
+    "native_editable_pptx_default": true,
+    "automatic_network_updates": false,
+    "internal_uploads_allowed": false,
+    "preview_cleanup_automatic": false,
+    "nested_skill_fuse_installed": false,
+    "user_aesthetic_approval_required": true
+  }
+}

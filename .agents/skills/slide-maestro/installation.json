@@ -1,0 +1,50 @@
+﻿{
+    "source":  "https://github.com/BFLabsAI/Slide-maestro_agents-skill",
+    "commit":  "87884aa92fa1fffef2389f356d449a122b38fc7f",
+    "installed_at":  "2026-09-15T14:19:01.7828074+07:00",
+    "excluded":  [
+                     ".git",
+                     ".github",
+                     "skill-fuse"
+                 ],
+    "upstream_skill_sha256":  "B7F2C5952FFD425C438B849E28EBACBD34F7F25C00CF4076F4E1FE1BD9EE7BC3",
+    "license":  "README declares MIT; no standalone LICENSE file in pinned repository",
+    "files":  [
+                  {
+                      "path":  "README.md",
+                      "sha256":  "0E8F1C44A0CA5C962DEDE33EF51CBA2DD4F9E2FB2259318FA116D22D59563F0B"
+                  },
+                  {
+                      "path":  "SKILL.md",
+                      "sha256":  "B7F2C5952FFD425C438B849E28EBACBD34F7F25C00CF4076F4E1FE1BD9EE7BC3"
+                  },
+                  {
+                      "path":  "UPSTREAM_SKILL.md",
+                      "sha256":  "B7F2C5952FFD425C438B849E28EBACBD34F7F25C00CF4076F4E1FE1BD9EE7BC3"
+                  },
+                  {
+                      "path":  "references/copywriting-formulas.md",
+                      "sha256":  "F536E1777584DA4080F7F085D14C1190F496FFDEDC9500DC4BF001E7FE822B1F"
+                  },
+                  {
+                      "path":  "references/html-template.md",
+                      "sha256":  "112CCBD4DF2A656C20D6B32D6A315F1770B0F6690BDEAEEB9920C1C7F1A3514D"
+                  },
+                  {
+                      "path":  "references/layout-patterns.md",
+                      "sha256":  "F225656ED57CC7C25B7FDE9A9C393D56EB5847F2DE5376CA2306347380BC58E4"
+                  },
+                  {
+                      "path":  "references/SKILL-FUSION-METHODOLOGY.md",
+                      "sha256":  "F9BDBD875D85A294C2970414FE9DF96BD99E765AA77A295EFC6063E614394D93"
+                  },
+                  {
+                      "path":  "references/slide-strategies.md",
+                      "sha256":  "601572E3BE78D93F250A38499FA6786E38A79E7B63E2ED1EDA79D9E685AC46FB"
+                  },
+                  {
+                      "path":  "references/style-presets.md",
+                      "sha256":  "FA24D0B841826EB0AAE01F437EDBF96C2165AC3CBC22CC6397E007F599FA4FD0"
+                  }
+              ]
+}

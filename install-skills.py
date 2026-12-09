@@ -96,7 +96,50 @@ def discover_repo_skills(repo_root: Path) -> list[Path]:
     return skills
 
 
+def discover_repo_agents(repo_root: Path) -> tuple[list[Path], list[Path]]:
+    universal_agents_dir = repo_root / ".agents" / "agents"
+    kiro_agents_dir = repo_root / ".kiro" / "agents"
+    universal_agents = (
+        sorted(f for f in universal_agents_dir.iterdir() if f.is_file())
+        if universal_agents_dir.is_dir()
+        else []
+    )
+    kiro_agents = (
+        sorted(f for f in kiro_agents_dir.iterdir() if f.is_file())
+        if kiro_agents_dir.is_dir()
+        else []
+    )
+    return universal_agents, kiro_agents
+
+
+def sync_agent_files(
+    label: str,
+    files: list[Path],
+    target_dir: Path,
+    skip_existing: bool = False,
+    dry_run: bool = False,
+) -> None:
+    if not files:
+        return
+    if not dry_run:
+        target_dir.mkdir(parents=True, exist_ok=True)
+    installed = 0
+    skipped = 0
+    for src in files:
+        dst = target_dir / src.name
+        if dst.exists() and skip_existing:
+            skipped += 1
+            continue
+        if not dry_run:
+            shutil.copy2(src, dst)
+        installed += 1
+    prefix = "[DRY-RUN] " if dry_run else "[OK] "
+    extra = f" ({skipped} existing preserved)" if skipped else ""
+    print(f"  {prefix}{label}: {installed} agent(s) synced{extra}")
+
+
 def install_global(
+    repo_root: Path,
     skills: list[Path],
     skip_existing: bool = False,
     force_crew: bool = False,
@@ -155,6 +198,22 @@ def install_global(
         extra = f" ({skipped} existing preserved)" if skipped else ""
         print(f"  {prefix}{label}: {installed} synced{extra}")
 
+    universal_agents, kiro_agents = discover_repo_agents(repo_root)
+    sync_agent_files(
+        "Universal Agents (~/.agents/agents)",
+        universal_agents,
+        home / ".agents" / "agents",
+        skip_existing=skip_existing,
+        dry_run=dry_run,
+    )
+    sync_agent_files(
+        "Kiro Agents (~/.kiro/agents)",
+        kiro_agents,
+        home / ".kiro" / "agents",
+        skip_existing=skip_existing,
+        dry_run=dry_run,
+    )
+
 
 def install_project(
     repo_root: Path,
@@ -199,6 +258,23 @@ def install_project(
                 shutil.copy2(agents_md, dst_doc)
             prefix = "[DRY-RUN] " if dry_run else "[OK] "
             print(f"  {prefix}Copied guide -> {doc_rel}")
+
+    if project_dir != repo_root.resolve():
+        universal_agents, kiro_agents = discover_repo_agents(repo_root)
+        sync_agent_files(
+            ".agents/agents",
+            universal_agents,
+            project_dir / ".agents" / "agents",
+            skip_existing=skip_existing,
+            dry_run=dry_run,
+        )
+        sync_agent_files(
+            ".kiro/agents",
+            kiro_agents,
+            project_dir / ".kiro" / "agents",
+            skip_existing=skip_existing,
+            dry_run=dry_run,
+        )
 
 
 def main() -> None:
@@ -270,6 +346,7 @@ def main() -> None:
         )
     else:
         install_global(
+            repo_root=repo_root,
             skills=skills,
             skip_existing=args.skip_existing,
             force_crew=args.force_crew,

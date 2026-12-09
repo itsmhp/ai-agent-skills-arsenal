@@ -53,4 +53,16 @@ if [ -d "$HOME/.kiro/crew/skills" ]; then
   echo "  [OK] Synced new skills -> $HOME/.kiro/crew/skills"
 fi
 
+if [ -d "$SCRIPT_DIR/.agents/agents" ]; then
+  mkdir -p "$HOME/.agents/agents"
+  cp -f "$SCRIPT_DIR/.agents/agents/"* "$HOME/.agents/agents/" 2>/dev/null || true
+  echo "  [OK] Synced agents -> $HOME/.agents/agents"
+fi
+
+if [ -d "$SCRIPT_DIR/.kiro/agents" ]; then
+  mkdir -p "$HOME/.kiro/agents"
+  cp -f "$SCRIPT_DIR/.kiro/agents/"* "$HOME/.kiro/agents/" 2>/dev/null || true
+  echo "  [OK] Synced agents -> $HOME/.kiro/agents"
+fi
+
 echo "Done!"

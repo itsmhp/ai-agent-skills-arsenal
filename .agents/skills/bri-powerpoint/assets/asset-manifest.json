@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "source": {
+    "name": "BRI_Design_System_v5.html",
+    "sha256": "c075874b425133ac3f845c0fc3e8d88f159c80c5ec609dd04224e693f227de1e"
+  },
+  "assets": [
+    {
+      "path": "logo/bri-mark.svg",
+      "sha256": "6abb70ce3be8008874e179df6cc9147e31f78190d7f7bc981a037235fa43824f",
+      "source": "BRI_Design_System_v5.html .bar-logo svg",
+      "usage": "BRI trademark retained from user-provided internal design reference; not a general redistribution license",
+      "variant": "original white monogram; use only on contrasting dark/blue backing"
+    },
+    {
+      "path": "logo/bri-mark.png",
+      "sha256": "36886f39192a3f3419b58748a87392f2176bff2264713502fc043c6d874e1193",
+      "source": "BRI_Design_System_v5.html .bar-logo svg",
+      "usage": "BRI trademark retained from user-provided internal design reference; not a general redistribution license",
+      "variant": "original white monogram; use only on contrasting dark/blue backing"
+    },
+    {
+      "path": "icons/check-light.svg",
+      "sha256": "a72d7cbd54d5215d7e8f451877055df532baafde80a08bc36d4128d03fb03c7f",
+      "source": "https://github.com/feathericons/feather",
+      "symbol": "FiCheckCircle",
+      "license": "MIT",
+      "license_file": "icons/LICENSE.txt",
+      "usage": "Feather original paths via react-icons; brand-colored variant, not proprietary BRI artwork"
+    },
+    {
+      "path": "icons/check-dark.svg",
+      "sha256": "62419bb1e00ed5ed7eeae6cf41bd50806556c05a24fb169b76b3c86ea0327813",
+      "source": "https://github.com/feathericons/feather",
+      "symbol": "FiCheckCircle",
+      "license": "MIT",
+      "license_file": "icons/LICENSE.txt",
+      "usage": "Feather original paths via react-icons; brand-colored variant, not proprietary BRI artwork"
+    },
+    {
+      "path": "icons/shield-light.svg",
+      "sha256": "c9b63a3ec36f5033b1d8dd05f295e044ca866c42ba150e1b62ad22fc817a52d0",
+      "source": "https://github.com/feathericons/feather",
+      "symbol": "FiShield",
+      "license": "MIT",
+      "license_file": "icons/LICENSE.txt",
+      "usage": "Feather original paths via react-icons; brand-colored variant, not proprietary BRI artwork"
+    },
+    {
+      "path": "icons/shield-dark.svg",
+      "sha256": "f57e5fff3821dc7365800b9439a5520505682d4e4db001d9f840ce2e2aee99f8",
+      "source": "https://github.com/feathericons/feather",
+      "symbol": "FiShield",
+      "license": "MIT",
+      "license_file": "icons/LICENSE.txt",
+      "usage": "Feather original paths via react-icons; brand-colored variant, not proprietary BRI artwork"
+    },
+    {
+      "path": "icons/clock-light.svg",
+      "sha256": "4c996f52f9e9999b059d263844193a4e5f8f09f7065954929b3da18063d3f7d5",
+      "source": "https://github.com/feathericons/feather",
+      "symbol": "FiClock",
+      "license": "MIT",
+      "license_file": "icons/LICENSE.txt",
+      "usage": "Feather original paths via react-icons; brand-colored variant, not proprietary BRI artwork"
+    },
+    {
+      "path": "icons/clock-dark.svg",
+      "sha256": "5d04887db2c1dddf66c3963181e51bb577d445ef1b1f0700b41838994322e705",
+      "source": "https://github.com/feathericons/feather",
+      "symbol": "FiClock",
+      "license": "MIT",
+      "license_file": "icons/LICENSE.txt",
+      "usage": "Feather original paths via react-icons; brand-colored variant, not proprietary BRI artwork"
+    },
+    {
+      "path": "BRI_Internal_DS_v5.potx",
+      "sha256": "ce50c51ed777bbbde2fbebcecfabbf68db0b718d869d592a068d06295222aacd",
+      "source": "Authored locally by scripts/deck-tools.ps1 CreateTemplate",
+      "usage": "Internal DS v5 adaptation; not a corporate-approved BRI template"
+    }
+  ]
+}

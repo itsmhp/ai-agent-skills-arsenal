@@ -1,0 +1,561 @@
+﻿{
+    "name":  "powerpoint-fancy-design",
+    "source":  "https://github.com/Phlegonlabs/Powerpoint-fancy-design.git",
+    "commit":  "d6167dbc5d1ee9a0f3b2b90b399156322e9178ae",
+    "source_root":  "C:\\Users\\muham\\.agents\\presentation-sources\\powerpoint-fancy-design",
+    "entrypoint":  "SKILL.md",
+    "license":  "No standalone LICENSE found at pinned revision",
+    "local_role":  "Reference only; native editable output cannot use its image-slide exporter",
+    "installed_at":  "2026-09-15T15:44:07.7257510+07:00",
+    "source_files":  [
+                         {
+                             "path":  ".gitattributes",
+                             "sha256":  "d8fb0de4792538f93822b2c0d235604921299d5e54a3d6ec7a6cb34536e8bf1e"
+                         },
+                         {
+                             "path":  ".gitignore",
+                             "sha256":  "5675a2c1fb2e3412b712d10bb5e69f088d6d3bdb096c54d11b5a2c2e3754cf55"
+                         },
+                         {
+                             "path":  "CLAUDE.md",
+                             "sha256":  "28ae0676b717213774e9d99e9953a34c257d19a0892d79ee1dfaadcc47820c5e"
+                         },
+                         {
+                             "path":  "package-lock.json",
+                             "sha256":  "db3c21539a1e4271dedcb2d5c102010ff5a2df034b0a29f72a29e72fb20e5ffa"
+                         },
+                         {
+                             "path":  "package.json",
+                             "sha256":  "be6a77c1727c182ad81bd54e91f5b7196f4330c9c2a3e3ded1dfa6760192087c"
+                         },
+                         {
+                             "path":  "README.md",
+                             "sha256":  "9799c4bc160d37080b50d0fdaa94d8fc3bc2b5500fef066a1d3ace414eb58592"
+                         },
+                         {
+                             "path":  "README.zh-TW.md",
+                             "sha256":  "71f1f25e613f19728ea3fc31655a1c81ecd0f234d1eb57ba1084915ea06a9e39"
+                         },
+                         {
+                             "path":  "README.zh.md",
+                             "sha256":  "4a75296baa4e55f863fee5787820799f70b53834fa99fc9250c3b862731bffb4"
+                         },
+                         {
+                             "path":  "RELEASE_NOTES_v0.1.0.md",
+                             "sha256":  "96e07d90e5ec288559cb7ca8f4deeee7552dd929d28f551ed359f180f5730e41"
+                         },
+                         {
+                             "path":  "RELEASE_NOTES_v0.2.0.md",
+                             "sha256":  "8585bcfb60427ac3b1c9dddd811b705e023c636649e1c333ae500acfedee4012"
+                         },
+                         {
+                             "path":  "RELEASE_NOTES_v0.2.1.md",
+                             "sha256":  "bfd381c7e54c0a8e6341e74c93dda977ca34085cfc152a9d1335c982cde52950"
+                         },
+                         {
+                             "path":  "RELEASE_NOTES_v0.3.0.md",
+                             "sha256":  "8998c3c3ed1b4891616cfb5dc4ea66993fffeafd85b28e13ddba7b8aca382bca"
+                         },
+                         {
+                             "path":  "SKILL.md",
+                             "sha256":  "fdf0b211aa1df870efde55ece0cc09eca3b0542dd7eb8a44e34c947a9ac5aca3"
+                         },
+                         {
+                             "path":  "assets/style-preview-a.png",
+                             "sha256":  "13f4f5fc2b9236941a3fcb17bf21924e8a3f6a0b99a11655b78d32667834d4bf"
+                         },
+                         {
+                             "path":  "assets/style-preview-b.png",
+                             "sha256":  "87e100027bfb693fb2e5a54582bd253122c29bcf371d2526b66c9e38910e28a8"
+                         },
+                         {
+                             "path":  "assets/style-preview-c.png",
+                             "sha256":  "6ce97fc46025e830953caa058c70051128d7f65d63250726d1d624d1fdc9b4c4"
+                         },
+                         {
+                             "path":  "assets/style-preview-d.png",
+                             "sha256":  "872bd90e37bfcbe9e503b3ebb95e880ee692b7df092f94fe3b5c472467785a2e"
+                         },
+                         {
+                             "path":  "assets/style-preview-e.png",
+                             "sha256":  "0a3513e34d8d2e13014dba8eec9130c7103a9d38cc3ce25095dba3a1d1fa60d3"
+                         },
+                         {
+                             "path":  "assets/style-preview-f.png",
+                             "sha256":  "d208c4a2b4d6f4d2e3db87ff255b2cb072ef6b6bf326509b520e4fd545606895"
+                         },
+                         {
+                             "path":  "assets/style-preview-g.png",
+                             "sha256":  "f7c517b9736b5548761d49c788f5da6f5fd8f074fe7e6d19977d8d6e0904a39a"
+                         },
+                         {
+                             "path":  "assets/style-preview-h.png",
+                             "sha256":  "9f1ba27f55d87ac47ca712dca0e2a0de581fad8ccc0c3afa279cffc6ab12e629"
+                         },
+                         {
+                             "path":  "assets/style-preview-i.png",
+                             "sha256":  "688155f7a437bb33db75b07ecffb233242c194552ac9fa79adca89132a2395c7"
+                         },
+                         {
+                             "path":  "assets/style-preview-j.png",
+                             "sha256":  "53363682809ce2e8a4de1f070a6057bd9269790f75d7f795bf059cda6da6c8d3"
+                         },
+                         {
+                             "path":  "assets/style-preview-zh-a.png",
+                             "sha256":  "09c607462ed8e5379a4cf4e9b3410947539718ff3e0dafbefd410d9749e5fda8"
+                         },
+                         {
+                             "path":  "assets/style-preview-zh-b.png",
+                             "sha256":  "0735ae29185f52760931c77450f500f6c4a294e30b6ee940f08ca97e99e2bbc5"
+                         },
+                         {
+                             "path":  "assets/style-preview-zh-c.png",
+                             "sha256":  "1546d603bab086f7cd94fdb141553a2472a036fd6ba431fd9eec56bb00d4cc82"
+                         },
+                         {
+                             "path":  "assets/style-preview-zh-d.png",
+                             "sha256":  "d45bb6e02075aba00fb9fd550dc92d6e3e58e04fa2f04f0f68ce9cb8cdae24d3"
+                         },
+                         {
+                             "path":  "assets/style-preview-zh-e.png",
+                             "sha256":  "85eb4de79824774af4df93498c777347eda71778c382b0d011dc94d3359619b4"
+                         },
+                         {
+                             "path":  "assets/style-preview-zh-f.png",
+                             "sha256":  "348fb0a5d6c01218ebe86c68cf1c5c125bd6d709da41aefc2fe813e1b7e926a2"
+                         },
+                         {
+                             "path":  "assets/style-preview-zh-g.png",
+                             "sha256":  "402cfb1bd3410e9c794d6f9f638f64bdb7fe6ec3816159c312e0c7f52795c14a"
+                         },
+                         {
+                             "path":  "assets/style-preview-zh-h.png",
+                             "sha256":  "558586be4b651983794933506222df3c4045724d27c6a6f59b201972e6e61430"
+                         },
+                         {
+                             "path":  "assets/style-preview-zh-i.png",
+                             "sha256":  "a249ccab9fff8ff11fb76cd6807635e105e0758208b358c2dde65bb8a2b1ee8d"
+                         },
+                         {
+                             "path":  "assets/style-preview-zh-j.png",
+                             "sha256":  "4f226e1a3af55479fe298683060389b18f8ecc4716bdaad0b582c22bff2c642d"
+                         },
+                         {
+                             "path":  "assets/style-preview-zh-tw-a.png",
+                             "sha256":  "6b925ac0dc03108e69745f3c47fe9da49c3d9a742140788abb4f74a098f66e9c"
+                         },
+                         {
+                             "path":  "assets/style-preview-zh-tw-b.png",
+                             "sha256":  "817151f91811d02f42359da807aba8906fc4663284790cda1ddc2ed4051aff37"
+                         },
+                         {
+                             "path":  "assets/style-preview-zh-tw-c.png",
+                             "sha256":  "0f7fdad21ee6c952b0d9e9c27a22a9e64d18b5cd06f4debfd6177161bc21e2bb"
+                         },
+                         {
+                             "path":  "assets/style-preview-zh-tw-d.png",
+                             "sha256":  "7641d790b2abb587b31b90966ca12a93a765852600eab623edd575ed17b9f07c"
+                         },
+                         {
+                             "path":  "assets/style-preview-zh-tw-e.png",
+                             "sha256":  "0c46a2e6857b3f589d72391f2b8e9973032e03ef7061658767331acc0775c311"
+                         },
+                         {
+                             "path":  "assets/style-preview-zh-tw-f.png",
+                             "sha256":  "d4d34f799e95af99391227dbfdedd7030f9db0432480fef0b86b0d354f123e30"
+                         },
+                         {
+                             "path":  "assets/style-preview-zh-tw-g.png",
+                             "sha256":  "0a0fc72a33eb96a3e658b67625220446cf9f70bd468bb9341d58e0572d363d2f"
+                         },
+                         {
+                             "path":  "assets/style-preview-zh-tw-h.png",
+                             "sha256":  "db35bd76cf729022d711e7610a83cc9420617390437ff91aed7a60c51f3f0f4e"
+                         },
+                         {
+                             "path":  "assets/style-preview-zh-tw-i.png",
+                             "sha256":  "a45008c2ea786d4739f19baf1e258ba9af984941a36cfb67016fe2488e5acf2a"
+                         },
+                         {
+                             "path":  "assets/style-preview-zh-tw-j.png",
+                             "sha256":  "615b72338cd9f540bcea5128ba432585628bea1a7d029b4e75c5c92af3860b0c"
+                         },
+                         {
+                             "path":  "cases/templates/five-slide-generic.md",
+                             "sha256":  "1584ff9004bd2a3789fc23bd8cc6b09ca8916ef968abebe3ec19be377739331e"
+                         },
+                         {
+                             "path":  "cases/templates/five-slide-generic.zh.md",
+                             "sha256":  "699ab6bae29747ca501168f04e29df78b5ed398463f670afecac40fec52e5961"
+                         },
+                         {
+                             "path":  "cases/templates/README.md",
+                             "sha256":  "3a3e3f1bdf34ba0f9a691e86e31a452c4aee24205d68974c8789e3a59a17654d"
+                         },
+                         {
+                             "path":  "cases/templates/ten-slide-generic.zh.md",
+                             "sha256":  "81e09262a5f213b5599eb102f6f0c0e0b264ae30bbaf1a0d7dcb0d5b31cc3537"
+                         },
+                         {
+                             "path":  "references/background-modes.md",
+                             "sha256":  "c8a930f5391ea6ec2bf5e85f2971eb7d228fc9260ada27a2c75643a9f9f24838"
+                         },
+                         {
+                             "path":  "references/bilingual-typography.md",
+                             "sha256":  "30aaea98524d8383f35b0c2eefeecf196f30638dc04f508925a4b1579606129b"
+                         },
+                         {
+                             "path":  "references/deck-markdown-template.md",
+                             "sha256":  "b49551b27c7ffa8fa45ab6e2cae2c9c4ead56da80ba098792e71865d7aee03a4"
+                         },
+                         {
+                             "path":  "references/geometry-preserve.md",
+                             "sha256":  "7a3734e8585c720016e3b091985ab3d51aebdb2350138b439d4b98bcad8d14c7"
+                         },
+                         {
+                             "path":  "references/html-review-checklist.md",
+                             "sha256":  "00f9ab5f044253deced327033da26eef0ff212f7dde93d84aab9d7adba085bbc"
+                         },
+                         {
+                             "path":  "references/layout-prototypes.md",
+                             "sha256":  "b5fa53fa49bcdb6bff0d14f0b4f089194707d0367db6d75a2bbe9619fd211d93"
+                         },
+                         {
+                             "path":  "references/presentation-layout-rules.md",
+                             "sha256":  "2f3b187a2da2ef4e98a6d9cb282c6caa9e51dc4642fd9062f338a9235d51c156"
+                         },
+                         {
+                             "path":  "references/presentation-quality-rubric.md",
+                             "sha256":  "3207b69aa155ade4c482f6ef831c4b81d94d8a14e57edd4ed21179ba4f5178f0"
+                         },
+                         {
+                             "path":  "references/safe-zone.md",
+                             "sha256":  "30e05376cf333bc8ad7ef56d1e5bd8aea2c60d2dacb69b7be2d9f51b689c49d6"
+                         },
+                         {
+                             "path":  "references/style-selector.md",
+                             "sha256":  "d255af6f64edd2e37cc1d0ff26fb9071d0e19b27298ace164275b36d5d1f40c9"
+                         },
+                         {
+                             "path":  "scripts/audit_twitter_style_cases.mjs",
+                             "sha256":  "354b43d70a04774cdca0ed59a1fd3cfa590fff6344df8b4b27a99e2d3c046ec8"
+                         },
+                         {
+                             "path":  "scripts/build_geometry_stress_test.mjs",
+                             "sha256":  "1d6f1de8e7006ba2660799d9f51be7d4edeebcdc40569cde0c9af5079a8e2f7c"
+                         },
+                         {
+                             "path":  "scripts/build_public_stage_cases.mjs",
+                             "sha256":  "49c888bf57c1930ba7149f8efe5c4fc92d7752837d2e19ba35d984b7e3489e54"
+                         },
+                         {
+                             "path":  "scripts/build_review_sheets.mjs",
+                             "sha256":  "e0f69896fa2e2ec7ff0156c8a9cd52fd301f9a233c14d34f4975d2f023fc9e20"
+                         },
+                         {
+                             "path":  "scripts/build_template_style_cases.mjs",
+                             "sha256":  "31cd21e8fac8175db2cf22629d739a81b96b33a1db5af172bcbc22dd8fd925f0"
+                         },
+                         {
+                             "path":  "scripts/build_twitter_style_cases.mjs",
+                             "sha256":  "381677e2d4ebbf555618a08c485275afb02236d7c0ae0ac69cfb42ca946c0f91"
+                         },
+                         {
+                             "path":  "scripts/check_shared_engine_usage.mjs",
+                             "sha256":  "362ac16274aac30b5bca9887adf3edc823b04b5e5a9893a8e1caf46a854db796"
+                         },
+                         {
+                             "path":  "scripts/check_source_line_limits.mjs",
+                             "sha256":  "a99761aad7ad43cc161f28a2b5185db605a2b927821359f66fdbfa9d5f2a9c1c"
+                         },
+                         {
+                             "path":  "scripts/export_ppt.mjs",
+                             "sha256":  "d636f82afa5aed7f89cea5df1aa39456f30c25dd761921cc6bc9f54ece6f2fff"
+                         },
+                         {
+                             "path":  "scripts/generate_style_previews.mjs",
+                             "sha256":  "7d38da9dca9acb6992319e2bfcda359bf77ed73bcff19913bee6c401a30126f4"
+                         },
+                         {
+                             "path":  "scripts/render_slides.mjs",
+                             "sha256":  "ab6d74519974ea5b47c0c4ea5229c6d4502937391a1510dc65b798c2cdc8f9ab"
+                         },
+                         {
+                             "path":  "scripts/geometry_stress_test/build.mjs",
+                             "sha256":  "651bbe58cd55d2863208b533fffbed816cbea7d3d7d34b6d686ca9baeb9dba28"
+                         },
+                         {
+                             "path":  "scripts/geometry_stress_test/page_specs.mjs",
+                             "sha256":  "2a446f0841eaf9ac00be965242e0306b56ea0764854fecde4923f09b5d19aa3a"
+                         },
+                         {
+                             "path":  "scripts/geometry_stress_test/renderers.mjs",
+                             "sha256":  "683f19698225e7bf380d12484bbef958c31921a8a750045bdfa3c2a477125643"
+                         },
+                         {
+                             "path":  "scripts/geometry_stress_test/shell.mjs",
+                             "sha256":  "eeedc1d00b1ded3e99dd1d6bfc779abbc826c44a5ada148edd177d8dfc671872"
+                         },
+                         {
+                             "path":  "scripts/public_stage_cases/build.mjs",
+                             "sha256":  "17b572332e68e10c8ef236c5fa0ecfdac97c5643222ce54bbcc8e974a421e6f5"
+                         },
+                         {
+                             "path":  "scripts/public_stage_cases/page_specs.mjs",
+                             "sha256":  "5cf1d8d20efb4e948a471dd8bb542f9f4fde4095b28a2f9a1c24c263ac300b86"
+                         },
+                         {
+                             "path":  "scripts/slide_engine/audit.mjs",
+                             "sha256":  "34659e919904fa7ac4ebf7276bc4eb5a0d15fe52ffe530254b1c390ddc9049d8"
+                         },
+                         {
+                             "path":  "scripts/slide_engine/deck_files.mjs",
+                             "sha256":  "7278909de635b660fdbabd68ccd3effa5843e15c54bc4acea1d96a7917069d7d"
+                         },
+                         {
+                             "path":  "scripts/slide_engine/layout_selection.mjs",
+                             "sha256":  "76415e097e0ab9ea1516a2dd2264609160a169f8a30905e33e339dba082c6f09"
+                         },
+                         {
+                             "path":  "scripts/slide_engine/polish.mjs",
+                             "sha256":  "eb2a1faeeeaeef8dc9da0c86a279536416272789d02292f990a3734010880fda"
+                         },
+                         {
+                             "path":  "scripts/slide_engine/presentation_quality.mjs",
+                             "sha256":  "4e8d0a0577612ed4215520e04c86abe2ca414b548d281ee940bdec11d8534082"
+                         },
+                         {
+                             "path":  "scripts/slide_engine/public_stage_renderers.mjs",
+                             "sha256":  "19c67827fb4364b4eef67b3cdbd9d10c528768432415f283602b047c589a8ff0"
+                         },
+                         {
+                             "path":  "scripts/slide_engine/public_stage_shell.mjs",
+                             "sha256":  "b2ae1ca91a02e633caf84df66afac73a514cd8ffb78076f088699bb15afb1c61"
+                         },
+                         {
+                             "path":  "scripts/slide_engine/renderers.mjs",
+                             "sha256":  "2ac35a7904009731dca958f83e6ea425697dd2d15fc09e91f11d4d1712f256c2"
+                         },
+                         {
+                             "path":  "scripts/slide_engine/safe_zone.mjs",
+                             "sha256":  "454c4146d76fb62a0231b56638a5f20953b28cac452faf815413809e3a4f762c"
+                         },
+                         {
+                             "path":  "scripts/slide_engine/shell.mjs",
+                             "sha256":  "beff5143220321254c935ab32f6ed3707521f2bdb6de027865a3149800121095"
+                         },
+                         {
+                             "path":  "scripts/slide_engine/styles.mjs",
+                             "sha256":  "ed731f0c9160a6ad9e52e8fd362a7bab1bfa5a766b326d71d50e40619e9d5c0a"
+                         },
+                         {
+                             "path":  "scripts/slide_engine/task_artifacts.mjs",
+                             "sha256":  "f0aa7d02ba82ea379dadc15e56c89097109f02a0b948f6819cd7d82c925bd66d"
+                         },
+                         {
+                             "path":  "scripts/slide_engine/validation.mjs",
+                             "sha256":  "ec34077582829e9a363f2ec6902675cdcc28e81c17b59da80fb6098e7b0a6d87"
+                         },
+                         {
+                             "path":  "scripts/style_previews/build.mjs",
+                             "sha256":  "274f850a4db24c66245c1f65d3608b9bfd19e57bfa14410b17478fd28feb7c2c"
+                         },
+                         {
+                             "path":  "scripts/style_previews/data.mjs",
+                             "sha256":  "0de27291c4b7f979f796c32481dd8b293bd515904222078fc56d91523540c592"
+                         },
+                         {
+                             "path":  "scripts/style_previews/localized_copy.json",
+                             "sha256":  "c98d36afae3203448bae06eb90c675b5f793c86d9e954cf30e76291844ed5f6a"
+                         },
+                         {
+                             "path":  "scripts/style_previews/render.mjs",
+                             "sha256":  "1a187a0018da163ea1a4b87ee7938d66d24e1e345df5cf93e430276b0cdc4aee"
+                         },
+                         {
+                             "path":  "scripts/style_previews/styles.json",
+                             "sha256":  "fc58770722b0f796805e0311fe944a49b90f63cd5aaa891cffe81e5a0414805c"
+                         },
+                         {
+                             "path":  "scripts/template_style_cases/build.mjs",
+                             "sha256":  "fb54c2aac1995517a782496f1c33745ce7f165b08c43031c68e1a721d7dbdc79"
+                         },
+                         {
+                             "path":  "scripts/template_style_cases/layout_selection.mjs",
+                             "sha256":  "8dd3b1e594904ddc2afe410751281a9d7ba072c5a817bbc9959aecb7af1c1824"
+                         },
+                         {
+                             "path":  "scripts/template_style_cases/page_specs.mjs",
+                             "sha256":  "3e4c377b5d2a89319fed3c8a3f29130ab6fde99e10b58ce6e448f7f7cb5e5b23"
+                         },
+                         {
+                             "path":  "scripts/template_style_cases/shell.mjs",
+                             "sha256":  "c6288ec18e69dd1f33f31aa1fe8e4c76855e663abd5feb61831f29955b1acdc1"
+                         },
+                         {
+                             "path":  "scripts/twitter_style_cases/build.mjs",
+                             "sha256":  "d0e47c43fb070365e9786ef6ba11d05593fb99077e38e123df8630d8ecc3d62c"
+                         },
+                         {
+                             "path":  "scripts/twitter_style_cases/layout_selection.mjs",
+                             "sha256":  "8dd3b1e594904ddc2afe410751281a9d7ba072c5a817bbc9959aecb7af1c1824"
+                         },
+                         {
+                             "path":  "scripts/twitter_style_cases/page_specs.mjs",
+                             "sha256":  "323e1785e383567611ed242cb33e6913935c6dca0ce951d538e1e8721269cd13"
+                         },
+                         {
+                             "path":  "scripts/twitter_style_cases/renderers.mjs",
+                             "sha256":  "5e299fd3a5208c31d9c61a5350ce2935d65bc95a1bf063709ff8743e230bf786"
+                         },
+                         {
+                             "path":  "scripts/twitter_style_cases/shell.mjs",
+                             "sha256":  "c6288ec18e69dd1f33f31aa1fe8e4c76855e663abd5feb61831f29955b1acdc1"
+                         },
+                         {
+                             "path":  "scripts/twitter_style_cases/styles.mjs",
+                             "sha256":  "f81d32ace41ddf6d3a00595842bc29707733b0bb799bf31487b63b893fc49e9c"
+                         },
+                         {
+                             "path":  "scripts/twitter_style_cases/validation.mjs",
+                             "sha256":  "afc7788546f39d5b37283bbadbd9dddc74a1452295513e1aad0ea7a153d43199"
+                         },
+                         {
+                             "path":  "skills/ppt-design/SKILL.md",
+                             "sha256":  "fdf0b211aa1df870efde55ece0cc09eca3b0542dd7eb8a44e34c947a9ac5aca3"
+                         },
+                         {
+                             "path":  "skills/ppt-design/references/background-modes.md",
+                             "sha256":  "c8a930f5391ea6ec2bf5e85f2971eb7d228fc9260ada27a2c75643a9f9f24838"
+                         },
+                         {
+                             "path":  "skills/ppt-design/references/bilingual-typography.md",
+                             "sha256":  "30aaea98524d8383f35b0c2eefeecf196f30638dc04f508925a4b1579606129b"
+                         },
+                         {
+                             "path":  "skills/ppt-design/references/deck-markdown-template.md",
+                             "sha256":  "b49551b27c7ffa8fa45ab6e2cae2c9c4ead56da80ba098792e71865d7aee03a4"
+                         },
+                         {
+                             "path":  "skills/ppt-design/references/geometry-preserve.md",
+                             "sha256":  "7a3734e8585c720016e3b091985ab3d51aebdb2350138b439d4b98bcad8d14c7"
+                         },
+                         {
+                             "path":  "skills/ppt-design/references/html-review-checklist.md",
+                             "sha256":  "00f9ab5f044253deced327033da26eef0ff212f7dde93d84aab9d7adba085bbc"
+                         },
+                         {
+                             "path":  "skills/ppt-design/references/layout-prototypes.md",
+                             "sha256":  "b5fa53fa49bcdb6bff0d14f0b4f089194707d0367db6d75a2bbe9619fd211d93"
+                         },
+                         {
+                             "path":  "skills/ppt-design/references/presentation-layout-rules.md",
+                             "sha256":  "2f3b187a2da2ef4e98a6d9cb282c6caa9e51dc4642fd9062f338a9235d51c156"
+                         },
+                         {
+                             "path":  "skills/ppt-design/references/presentation-quality-rubric.md",
+                             "sha256":  "3207b69aa155ade4c482f6ef831c4b81d94d8a14e57edd4ed21179ba4f5178f0"
+                         },
+                         {
+                             "path":  "skills/ppt-design/references/safe-zone.md",
+                             "sha256":  "30e05376cf333bc8ad7ef56d1e5bd8aea2c60d2dacb69b7be2d9f51b689c49d6"
+                         },
+                         {
+                             "path":  "skills/ppt-design/references/style-selector.md",
+                             "sha256":  "d255af6f64edd2e37cc1d0ff26fb9071d0e19b27298ace164275b36d5d1f40c9"
+                         },
+                         {
+                             "path":  "skills/ppt-design/scripts/export_ppt.mjs",
+                             "sha256":  "d636f82afa5aed7f89cea5df1aa39456f30c25dd761921cc6bc9f54ece6f2fff"
+                         },
+                         {
+                             "path":  "skills/ppt-design/scripts/render_slides.mjs",
+                             "sha256":  "ab6d74519974ea5b47c0c4ea5229c6d4502937391a1510dc65b798c2cdc8f9ab"
+                         },
+                         {
+                             "path":  "skills/ppt-design/styles/style_a.md",
+                             "sha256":  "49423be552993bdd497983efa84cfd28d9d3cf21bd8a211d0d570262bc5be2d2"
+                         },
+                         {
+                             "path":  "skills/ppt-design/styles/style_b.md",
+                             "sha256":  "f62bbc84237d1f0513b2bd16b107c82be1905852e3262ec501ca15fa8c3ec344"
+                         },
+                         {
+                             "path":  "skills/ppt-design/styles/style_c.md",
+                             "sha256":  "f8d07b3a159c71b69dbc9bb08b5adb501564afcc4e49505e30aca20c04d8f3c0"
+                         },
+                         {
+                             "path":  "skills/ppt-design/styles/style_d.md",
+                             "sha256":  "34a87d4af6b6aab88894d816f52d7594133f8c527b1c54176c24488f57634410"
+                         },
+                         {
+                             "path":  "skills/ppt-design/styles/style_e.md",
+                             "sha256":  "5871bfdd8d31cc3dca0a42e16e8ddd2ecb6a1bc8545e2d9d1c850e60da7475b4"
+                         },
+                         {
+                             "path":  "skills/ppt-design/styles/style_f.md",
+                             "sha256":  "45fda03632e038a0f2fce7ba866fa1d01f36db59740d0c46df0d55f37e1f8c22"
+                         },
+                         {
+                             "path":  "skills/ppt-design/styles/style_g.md",
+                             "sha256":  "7576973d05f53c1762bc750a726104d857d1f0961bf6cee52566a23006b3d192"
+                         },
+                         {
+                             "path":  "skills/ppt-design/styles/style_h.md",
+                             "sha256":  "81d3c00ba983d44df6d408b59a0d29208414e55fd489e1d5df871b367a4c07ac"
+                         },
+                         {
+                             "path":  "skills/ppt-design/styles/style_i.md",
+                             "sha256":  "5cb51d837d51b434be44bd70dedde2a68a94d68b99d6030ecb1bf872605e0f43"
+                         },
+                         {
+                             "path":  "skills/ppt-design/styles/style_j.md",
+                             "sha256":  "a2b84dcea0e16f9d844f6a2113a2bac6392006c6dafe24cd6d8a673ea8954a00"
+                         },
+                         {
+                             "path":  "styles/style_a.md",
+                             "sha256":  "49423be552993bdd497983efa84cfd28d9d3cf21bd8a211d0d570262bc5be2d2"
+                         },
+                         {
+                             "path":  "styles/style_b.md",
+                             "sha256":  "f62bbc84237d1f0513b2bd16b107c82be1905852e3262ec501ca15fa8c3ec344"
+                         },
+                         {
+                             "path":  "styles/style_c.md",
+                             "sha256":  "f8d07b3a159c71b69dbc9bb08b5adb501564afcc4e49505e30aca20c04d8f3c0"
+                         },
+                         {
+                             "path":  "styles/style_d.md",
+                             "sha256":  "34a87d4af6b6aab88894d816f52d7594133f8c527b1c54176c24488f57634410"
+                         },
+                         {
+                             "path":  "styles/style_e.md",
+                             "sha256":  "5871bfdd8d31cc3dca0a42e16e8ddd2ecb6a1bc8545e2d9d1c850e60da7475b4"
+                         },
+                         {
+                             "path":  "styles/style_f.md",
+                             "sha256":  "45fda03632e038a0f2fce7ba866fa1d01f36db59740d0c46df0d55f37e1f8c22"
+                         },
+                         {
+                             "path":  "styles/style_g.md",
+                             "sha256":  "7576973d05f53c1762bc750a726104d857d1f0961bf6cee52566a23006b3d192"
+                         },
+                         {
+                             "path":  "styles/style_h.md",
+                             "sha256":  "81d3c00ba983d44df6d408b59a0d29208414e55fd489e1d5df871b367a4c07ac"
+                         },
+                         {
+                             "path":  "styles/style_i.md",
+                             "sha256":  "5cb51d837d51b434be44bd70dedde2a68a94d68b99d6030ecb1bf872605e0f43"
+                         },
+                         {
+                             "path":  "styles/style_j.md",
+                             "sha256":  "a2b84dcea0e16f9d844f6a2113a2bac6392006c6dafe24cd6d8a673ea8954a00"
+                         }
+                     ],
+    "source_code_executed":  false,
+    "plugin_or_mcp_registered":  false,
+    "dependencies_auto_installed":  false,
+    "automatic_updates":  false,
+    "wrapper":  "Locally authored SKILL.md references an unchanged source tree outside automatic skill discovery"
+}

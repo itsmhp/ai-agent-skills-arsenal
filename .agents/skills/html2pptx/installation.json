@@ -1,0 +1,201 @@
+﻿{
+    "name":  "html2pptx",
+    "source":  "https://github.com/GX-Alex/html2pptx.git",
+    "commit":  "1887e4b0997e9a2fc1f314336daa6172f46e4a37",
+    "source_root":  "C:\\Users\\muham\\.agents\\presentation-sources\\html2pptx",
+    "entrypoint":  "skills/html2pptx/SKILL.md",
+    "license":  "MIT",
+    "local_role":  "Object-level conversion candidate; native chart-data support not assumed",
+    "installed_at":  "2026-09-15T15:44:03.4344677+07:00",
+    "source_files":  [
+                         {
+                             "path":  ".gitignore",
+                             "sha256":  "6ddfd52e3447e2111b121898ef4844c02117044372195771573c51f5d0de6128"
+                         },
+                         {
+                             "path":  "AGENTS.md",
+                             "sha256":  "538ba221a780870277d674571d3835844dac2f0f4c86a25c1fbd6dde023d4d62"
+                         },
+                         {
+                             "path":  "CHANGELOG.md",
+                             "sha256":  "d0dc2ca18c0fac011f51e85b397de1d3e9a882b7f4003622640bb0b8579e5595"
+                         },
+                         {
+                             "path":  "CLAUDE.md",
+                             "sha256":  "63aae3da3b5a849acdfbe5f5e52cc5997547c6fbee1576a6b3fcd77ed0081d82"
+                         },
+                         {
+                             "path":  "LICENSE",
+                             "sha256":  "6d77010336c0f86bea0f67b6e3f44f91f97f4e49c4199f919446f8f2c39a9c43"
+                         },
+                         {
+                             "path":  "OPENCODE.md",
+                             "sha256":  "4a6449c1128995c7f84c99fa166413b8be949ac89b581a37e83bddcc70ad385b"
+                         },
+                         {
+                             "path":  "README.en.md",
+                             "sha256":  "094c7f57502a98a61d11180461739c9f8d9ec1945e37e6b8d4763bad843b34ea"
+                         },
+                         {
+                             "path":  "README.ja.md",
+                             "sha256":  "e948d1215e6891fc6c402813faf8f2b05a33a1cf00f48b0dd8cfa507665322b7"
+                         },
+                         {
+                             "path":  "README.md",
+                             "sha256":  "4a08aa05d51fa5268dbf9aba416061f4bd20834d0361ab6d4821ad498f562bd3"
+                         },
+                         {
+                             "path":  "README.zh-CN.md",
+                             "sha256":  "f52ed9ee68cb8e2c1cdbc3611da38e09e93b4414fbab5f8bf557dd4479095354"
+                         },
+                         {
+                             "path":  "requirements.txt",
+                             "sha256":  "41995785e5e6f4bd7e8b1e13074da9309e7896cc8833d2bd09b91e3ba52ee0ff"
+                         },
+                         {
+                             "path":  ".claude/commands/html2pptx.md",
+                             "sha256":  "d2bd2e82a9332cb9a7c0c9680b005053fe6f6d3173440a605062989f9b5c8f34"
+                         },
+                         {
+                             "path":  ".claude/skills/html2pptx/SKILL.md",
+                             "sha256":  "9dddf4b696cd5df7e178682a0f71a668e3ed068e8b6a4e78079bc637989ef6e2"
+                         },
+                         {
+                             "path":  ".github/PULL_REQUEST_TEMPLATE.md",
+                             "sha256":  "77b4b154251280c33e8637ad39a5d30f10e80014bf6bd5284da3ed0ba5f96dd0"
+                         },
+                         {
+                             "path":  ".github/ISSUE_TEMPLATE/bug_report.md",
+                             "sha256":  "ea1c98635d10d8d1d470fcebf54056c43a9757c9cd89622b876b48cae455a434"
+                         },
+                         {
+                             "path":  ".github/ISSUE_TEMPLATE/feature_request.md",
+                             "sha256":  "4895df8ca1a04d6ab5b9337a5f029485193dd4d83ade67b8bfd49cee9368453d"
+                         },
+                         {
+                             "path":  ".github/ISSUE_TEMPLATE/good_first_issue.md",
+                             "sha256":  "7e89718c27495380daa913685869499a545371b40c1cb973dd3abc24125984a2"
+                         },
+                         {
+                             "path":  "assets/demo-overview.svg",
+                             "sha256":  "737feaacdf0dbf4250756446c19f84e9f164f78bf1b47b28eb43ae40aaf980a1"
+                         },
+                         {
+                             "path":  "assets/social-preview.svg",
+                             "sha256":  "b3fa6e389cae06b0912df5c334bee77e7b4597240cba947be6ecddd8303e1e41"
+                         },
+                         {
+                             "path":  "docs/PROMOTION.md",
+                             "sha256":  "daa444a9600eeaa64f2b459a980b2355c0b1e6653fc1c6103e191c52f136f622"
+                         },
+                         {
+                             "path":  "docs/ROADMAP.md",
+                             "sha256":  "7a688d99d2dd60f8339d36eacd68b343e1f58f9fab672bba660001401b8c435f"
+                         },
+                         {
+                             "path":  "examples/basic-deck.html",
+                             "sha256":  "3f02b72da1ca0c913d2af73c307b1d6af77dcb124a3d03f7e05850cc1ca73022"
+                         },
+                         {
+                             "path":  "skills/html2pptx/SKILL.md",
+                             "sha256":  "37c7e49ca8d75d067bbb0babd2c3c4f81886f6500817f1e75fddce59e4527902"
+                         },
+                         {
+                             "path":  "skills/html2pptx/agents/openai.yaml",
+                             "sha256":  "8ae63f9e51478eba9459cf29ef27cd6af28253ab3e9b4dbac72b2f5ecf2e093e"
+                         },
+                         {
+                             "path":  "skills/html2pptx/references/integration.md",
+                             "sha256":  "a0557c749f78c1a6252ab2a2752c983c213728446ed6eb9e2e52389b2bec5690"
+                         },
+                         {
+                             "path":  "skills/html2pptx/references/troubleshooting.md",
+                             "sha256":  "056ece509443de32b505552391eeade2f180990c058982003b25d3a9b0494003"
+                         },
+                         {
+                             "path":  "skills/html2pptx/scripts/fontawesome_subset.py",
+                             "sha256":  "44f8ccfc40eaf4f0acb44889c1e60bfe6eb81d4ccb6f81550a80d5a78c9f2746"
+                         },
+                         {
+                             "path":  "skills/html2pptx/scripts/html2pptx.py",
+                             "sha256":  "c0e72b80647485d8db73420244be7d74c172fa0cfdc0a0d100a5b1dd35c83a8e"
+                         },
+                         {
+                             "path":  "skills/html2pptx/scripts/html_dom_to_editable_svg.js",
+                             "sha256":  "c8280044aaf8686ecb4abea3549d9909e7f4483a99e944d93007717c6a48c74c"
+                         },
+                         {
+                             "path":  "skills/html2pptx/scripts/svg_to_pptx/drawingml_context.py",
+                             "sha256":  "7190c44b61ca86af7a6c943dc3b3d8aa24998f65a51708441ae6a975a9cc7f9e"
+                         },
+                         {
+                             "path":  "skills/html2pptx/scripts/svg_to_pptx/drawingml_converter.py",
+                             "sha256":  "a646000b58dbf199e161c835f262e0e1644864ac18ee90aa2dcfd68281c28476"
+                         },
+                         {
+                             "path":  "skills/html2pptx/scripts/svg_to_pptx/drawingml_elements.py",
+                             "sha256":  "f5b3479fce30a6d4cc827478a50570f95c16d85cb6acdd896eee60f9bfbc8a4f"
+                         },
+                         {
+                             "path":  "skills/html2pptx/scripts/svg_to_pptx/drawingml_paths.py",
+                             "sha256":  "4ccbc3267b21599e618f74d7fb3f8575abd7e1e419385d85e20f231905280fec"
+                         },
+                         {
+                             "path":  "skills/html2pptx/scripts/svg_to_pptx/drawingml_styles.py",
+                             "sha256":  "bfcabf6d50e96105d9cc0cf77f82812476f61b079f5684005c35ddd68c92229f"
+                         },
+                         {
+                             "path":  "skills/html2pptx/scripts/svg_to_pptx/drawingml_utils.py",
+                             "sha256":  "e6653790ac0c6a016abb93a3dade826c42c60cf8dc214ef71ef6b950689adc83"
+                         },
+                         {
+                             "path":  "skills/html2pptx/scripts/svg_to_pptx/pptx_builder.py",
+                             "sha256":  "3e87e2d60d5e29743b9440b8080c84be6c4c3148a35beaf8f8a247231c845fae"
+                         },
+                         {
+                             "path":  "skills/html2pptx/scripts/svg_to_pptx/pptx_cli.py",
+                             "sha256":  "9055dde191f6637cd850b3a763bab69fa91b1d812057cb1f9caf7df6a40831b9"
+                         },
+                         {
+                             "path":  "skills/html2pptx/scripts/svg_to_pptx/pptx_dimensions.py",
+                             "sha256":  "add30b49142d007167a1e69a427cf887861f7dcaee4062e950bb31d0cf8859c1"
+                         },
+                         {
+                             "path":  "skills/html2pptx/scripts/svg_to_pptx/pptx_discovery.py",
+                             "sha256":  "93db6a4b488ba325b0348fa506a34591b96ca567e4c732f4185f6925521a037a"
+                         },
+                         {
+                             "path":  "skills/html2pptx/scripts/svg_to_pptx/pptx_media.py",
+                             "sha256":  "021801427f837ed375fd978dc92555861dcf4c6c51aea7d3dd23ee289286c0b1"
+                         },
+                         {
+                             "path":  "skills/html2pptx/scripts/svg_to_pptx/pptx_narration.py",
+                             "sha256":  "9c2283db5c857931df5a1395d33973bf953a7311dd6e54af1674e1f733e05856"
+                         },
+                         {
+                             "path":  "skills/html2pptx/scripts/svg_to_pptx/pptx_notes.py",
+                             "sha256":  "b43b4c9a096d8161b639ad584ca73d1afc68a96443e0b2f31f99e9ca6b3c7228"
+                         },
+                         {
+                             "path":  "skills/html2pptx/scripts/svg_to_pptx/pptx_slide_xml.py",
+                             "sha256":  "09af1d939184d69b6fe5e9f4459235a616b2b0332bd230fc256b904eef63036e"
+                         },
+                         {
+                             "path":  "skills/html2pptx/scripts/svg_to_pptx/tspan_flattener.py",
+                             "sha256":  "138a0c33a3d8b91d189963c0f3c11f4673e85852e5518b3b5a30dff627f33da6"
+                         },
+                         {
+                             "path":  "skills/html2pptx/scripts/svg_to_pptx/use_expander.py",
+                             "sha256":  "8cf36a979c4b53413f37b8fe84ba3256959fc6aaf2d3bd40f587461b8f5b4e1c"
+                         },
+                         {
+                             "path":  "skills/html2pptx/scripts/svg_to_pptx/__init__.py",
+                             "sha256":  "06353780c9a8290be0d0c46686cb138568e9f57f3af2afe95b6a9a2e5a694447"
+                         }
+                     ],
+    "source_code_executed":  false,
+    "plugin_or_mcp_registered":  false,
+    "dependencies_auto_installed":  false,
+    "automatic_updates":  false,
+    "wrapper":  "Locally authored SKILL.md references an unchanged source tree outside automatic skill discovery"
+}

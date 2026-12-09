@@ -1,0 +1,477 @@
+﻿{
+    "name":  "knowledge-cat-ppt-skill",
+    "source":  "https://github.com/gnipbao/knowledge-cat-ppt-skill.git",
+    "commit":  "889c3dc00b356607fa9af935eb807056c3394886",
+    "source_root":  "C:\\Users\\muham\\.agents\\presentation-sources\\knowledge-cat-ppt-skill",
+    "entrypoint":  "SKILL.md",
+    "license":  "MIT",
+    "local_role":  "Narrative and editability QA",
+    "installed_at":  "2026-09-15T15:43:52.0407116+07:00",
+    "source_files":  [
+                         {
+                             "path":  ".gitattributes",
+                             "sha256":  "27f80276c20d16745403b6b42782aea15f7043813da6fb69f6429eb17a443de6"
+                         },
+                         {
+                             "path":  ".gitignore",
+                             "sha256":  "21dc252446e8efeff462ea54bdda2a8f9b6d06d1e5d8c7a23fd60d864403ac50"
+                         },
+                         {
+                             "path":  "CHANGELOG.md",
+                             "sha256":  "242adfe15e5f03dad5a533d290ec72eba6e3e04da6325bd52e14e5aac0695dc2"
+                         },
+                         {
+                             "path":  "CONTRIBUTING.md",
+                             "sha256":  "2a6c1072f84c85dbce0a06c813ce3e000d3eb21423ee1dfd2540645fd055ec86"
+                         },
+                         {
+                             "path":  "LICENSE",
+                             "sha256":  "0f8f82f01dca09b1e5513eeb8575bf9a6d84d7eaef66ecf2414479770f715022"
+                         },
+                         {
+                             "path":  "README.md",
+                             "sha256":  "1e9f3b9efeb26efb5cd244a01c15d40c1a6263faed1e33382016e0ed8cbc9286"
+                         },
+                         {
+                             "path":  "README_BILINGUAL.md",
+                             "sha256":  "8d20536ba42790a76b03e7a2102d1e351a458d78ca27858fed7f32b9dae25b41"
+                         },
+                         {
+                             "path":  "README_CN.md",
+                             "sha256":  "a39d591c80814bbf4f7dd4746bd8363d0d4eaf3fbb6fd1cd3b5a9a79333ba1f1"
+                         },
+                         {
+                             "path":  "SECURITY.md",
+                             "sha256":  "5b958a82ac7a9dab1e9718977589204e732965164273b4af200a1f802b02e99f"
+                         },
+                         {
+                             "path":  "SKILL.md",
+                             "sha256":  "ec578c864f694eb7aef5293d10be3224efe2bb254e9bc2f8ea2ca3058c6decfe"
+                         },
+                         {
+                             "path":  "VERSION",
+                             "sha256":  "dc24feb5bd35084d8ae32a4eafbec12352707d4662401fcbcc9bbd696cde77a9"
+                         },
+                         {
+                             "path":  ".github/pull_request_template.md",
+                             "sha256":  "80d1981ac87662cb7cc3fe93e0ac68035855227df0d64e705854c660c4065653"
+                         },
+                         {
+                             "path":  ".github/ISSUE_TEMPLATE/bug_report.yml",
+                             "sha256":  "b6f011549e62049ba8d35a91a104f465ccf590755d339c7588cca54faa064067"
+                         },
+                         {
+                             "path":  ".github/ISSUE_TEMPLATE/deck_quality_report.yml",
+                             "sha256":  "3f8ee123e90e2b19d1b85d693fbc5bfec2ab777cdc64d091544a257d3062cf48"
+                         },
+                         {
+                             "path":  ".github/ISSUE_TEMPLATE/feature_request.yml",
+                             "sha256":  "96f59695f79513b299ac31f8bf46250745f06df56e884963874d494504467cb5"
+                         },
+                         {
+                             "path":  ".github/workflows/validate.yml",
+                             "sha256":  "6cfed98d960139ea9a287bb302472ec33801822b4d0d3cfefa8d2e7a9b1d1aaf"
+                         },
+                         {
+                             "path":  "agents/openai.yaml",
+                             "sha256":  "ec2089f76b195be1c8dae7a0d80672f1c8dcc1a750d05d858be6b2ecd5429a70"
+                         },
+                         {
+                             "path":  "assets/deck-plan.schema.json",
+                             "sha256":  "684da4fbbc3ca2fdd8636f79fedc3fc4866ce61487939e58819a766e7669031b"
+                         },
+                         {
+                             "path":  "assets/html-signature-packs/portfolio-minimal/layout-registry.json",
+                             "sha256":  "5b1ea0ef8675d46e29d80fc60bdac1871d0db0bae4dcc76012f4feab24e35d0c"
+                         },
+                         {
+                             "path":  "assets/html-signature-packs/portfolio-minimal/README.md",
+                             "sha256":  "cd150cd977015ae282855fb22d27630fd006e3e29a167a4832eee915c8e86c5d"
+                         },
+                         {
+                             "path":  "assets/html-signature-packs/portfolio-minimal/template.html",
+                             "sha256":  "da69848c6f1b71f996889594918f01711a8bee4ee47db729c689322e6a6c8727"
+                         },
+                         {
+                             "path":  "assets/html-template/index.html",
+                             "sha256":  "82d4a2ac34337f4b288933a1c69cd662dd0123bbdd5c39e97cf595d6d1740b99"
+                         },
+                         {
+                             "path":  "docs/PUBLISHING.md",
+                             "sha256":  "cb672059b44df8538d7b9476567cd86b56ba43586bb2c25d30104b6402699bd0"
+                         },
+                         {
+                             "path":  "docs/ROADMAP.md",
+                             "sha256":  "effb7f0d6673eeaaca99d339012d76d1a3b54d5efa1ca19a4fa033c554955cd5"
+                         },
+                         {
+                             "path":  "docs/TEMPLATE_LIBRARY_PROMPTS.md",
+                             "sha256":  "a3420b04716a8098fdf515d176a6e5976864b3a1dafea8c3993a449117319db4"
+                         },
+                         {
+                             "path":  "docs/images/mode-html-deck.png",
+                             "sha256":  "a80e4c7ce7b3c785e777f962a54ec744802e9e8a6d7ff656526977dbb6946173"
+                         },
+                         {
+                             "path":  "docs/images/mode-html-deck.svg",
+                             "sha256":  "f2db544162cb2928bd680f0d72da834fc9001aabfe2b9a1248c6f3edded7a2b4"
+                         },
+                         {
+                             "path":  "docs/images/mode-image-first.png",
+                             "sha256":  "49f03ca0fcbe29e3bcc710a66720e80303501e17b6a560de6b79a2461dc8ddfb"
+                         },
+                         {
+                             "path":  "docs/images/mode-image-first.svg",
+                             "sha256":  "e78284de9d24b74f3459a54ab3a5c334b04b4c778555c039d91d671e4499acc1"
+                         },
+                         {
+                             "path":  "docs/images/mode-native-pptx.png",
+                             "sha256":  "28e2dfe03bbe2127899d4cd7ea913684c49f8c8cd90bfc7c0f3b9dcfbe20f1fa"
+                         },
+                         {
+                             "path":  "docs/images/mode-native-pptx.svg",
+                             "sha256":  "6fdbd137ec2d4311ac7bab583ecf32dae02f09309e88327a2d5f16d4d206d26a"
+                         },
+                         {
+                             "path":  "examples/retest-prompts.md",
+                             "sha256":  "e6c66ad3e49312681d6163d852c085a84de60ac3f6983c66693809eb73409e48"
+                         },
+                         {
+                             "path":  "examples/sample-deck-plan.json",
+                             "sha256":  "d6914dfed570594d5616fb86a98e68400b4c6a92678b0944b1c34edb85e268df"
+                         },
+                         {
+                             "path":  "examples/case-studies/html-benchmark/deck-plan.json",
+                             "sha256":  "20a276aa811c550419cb4b5299ce1cca36d9f280bbabc99f57a718a5960f8f41"
+                         },
+                         {
+                             "path":  "examples/case-studies/html-benchmark/index.html",
+                             "sha256":  "fef0cfecbc9ea7dd734daae39ebe55d5ebe006781f1ec15814aa584d4b300c47"
+                         },
+                         {
+                             "path":  "examples/case-studies/html-benchmark/qa-report.md",
+                             "sha256":  "1cca82fc66195d3bf28db1903b90ee5fd0cb221e0be82633a0e908488aae267c"
+                         },
+                         {
+                             "path":  "examples/case-studies/html-benchmark/images/04-product-surface.svg",
+                             "sha256":  "4767b53b9c197a65d2d31839ac57133d4fea3d3f1017fc61168e0059a1f3f085"
+                         },
+                         {
+                             "path":  "examples/case-studies/html-benchmark/screenshots/contact-sheet.svg",
+                             "sha256":  "2f86430c4dae51e8a2a2b3fe0d1d74ef483dc1cfe2965fef0eb7b75df50c8e24"
+                         },
+                         {
+                             "path":  "examples/case-studies/html-benchmark/screenshots/slide-01.svg",
+                             "sha256":  "7e0b77ffe8d0954478a935b4996ea47606bb12b1a129b9b300aea1432addb591"
+                         },
+                         {
+                             "path":  "examples/case-studies/native-editable/deck-brief.md",
+                             "sha256":  "5cb6b0893b100df32dc548b2d1913269a9590b3b0c050c4a25d0aa9bfabe9945"
+                         },
+                         {
+                             "path":  "examples/case-studies/native-editable/deck-plan.json",
+                             "sha256":  "a542228e2d210fb431e18d08be73b3e3278a7d1e9eba080658b28d95b4027c64"
+                         },
+                         {
+                             "path":  "examples/case-studies/native-editable/edit-probe.json",
+                             "sha256":  "d4bc1bcce6f8c5efb94b48db0da626bf62ad09eccc2f8323f50a04eeea8b0e9c"
+                         },
+                         {
+                             "path":  "examples/case-studies/native-editable/editability-report.json",
+                             "sha256":  "842383422b561a238a9ae8d7e342b6391b45a38153a0cccce5d30f0c79fe0115"
+                         },
+                         {
+                             "path":  "examples/case-studies/native-editable/inspection.ndjson",
+                             "sha256":  "3095578a612fdce3c3d8e4a793e9f1eab175c1873e620a07b179b55b996887e1"
+                         },
+                         {
+                             "path":  "examples/case-studies/native-editable/knowledge-cat-native-editable.pptx",
+                             "sha256":  "416d92dfb262d36e057c99cf8a9c75e620a0f6c7c6947a0665753862d58b3a4f"
+                         },
+                         {
+                             "path":  "examples/case-studies/native-editable/qa-report.md",
+                             "sha256":  "0bd5f321ab2f90dc00bab74cf5878527bdc836a0f7fc38193dbb346ff59f18cc"
+                         },
+                         {
+                             "path":  "examples/case-studies/native-editable/screenshots/contact-sheet.png",
+                             "sha256":  "955ef59c639fcc92c2f1fae9a52628190f06ff9b1a3e6b7c459aebc1c90a2d8e"
+                         },
+                         {
+                             "path":  "examples/case-studies/native-editable/screenshots/slide-01.layout.json",
+                             "sha256":  "a3cfee4a3d0da7b67ff9498a6c19dbc0dd968343e0534af72ececbf043c861e0"
+                         },
+                         {
+                             "path":  "examples/case-studies/native-editable/screenshots/slide-01.png",
+                             "sha256":  "586a57fb8bc9f46afa4431ca4ed1bf5a699034db79ec62e2f9335e1c1d19a107"
+                         },
+                         {
+                             "path":  "examples/case-studies/native-editable/screenshots/slide-02.layout.json",
+                             "sha256":  "fdd54db713ec6a95ea7e1476865564f9a96902e1ef4fa10fa9f9990ac2771f04"
+                         },
+                         {
+                             "path":  "examples/case-studies/native-editable/screenshots/slide-02.png",
+                             "sha256":  "fe6d89c8382ddd9ce3b499f13f8e836f17e71b87a6f1172dd9bb4217dfcf68cc"
+                         },
+                         {
+                             "path":  "examples/case-studies/native-editable/screenshots/slide-03.layout.json",
+                             "sha256":  "8ec676499b5f6408e6a7475b67aeb9fcf190a8048906c03f202b314b8d6de81e"
+                         },
+                         {
+                             "path":  "examples/case-studies/native-editable/screenshots/slide-03.png",
+                             "sha256":  "8cf81c678b852b4354b7abd7d71a85398df7fb2a1086e474fa5ba097128b8037"
+                         },
+                         {
+                             "path":  "examples/case-studies/native-editable/screenshots/slide-04.layout.json",
+                             "sha256":  "9091096d90b8d8a77ca8b329bdfe951e0de1ef6f5967418aa7c05e968f847e81"
+                         },
+                         {
+                             "path":  "examples/case-studies/native-editable/screenshots/slide-04.png",
+                             "sha256":  "a9462df6e8d5b84ccf6fb01d59b26714c82e3e7a520adfb9c796da78708ba60a"
+                         },
+                         {
+                             "path":  "examples/case-studies/native-editable/screenshots/slide-05.layout.json",
+                             "sha256":  "04babf2217bccc648618cfcf561ac958bee1f2bbc6497094bf9eb1fb40415724"
+                         },
+                         {
+                             "path":  "examples/case-studies/native-editable/screenshots/slide-05.png",
+                             "sha256":  "e1ea422750910e22550076b82fc84690e834fb73b1021ff8a9a3afa792f1f1c6"
+                         },
+                         {
+                             "path":  "examples/case-studies/native-editable/screenshots/slide-06.layout.json",
+                             "sha256":  "3b7addb03ae964783101c5e6dc8eb8dbbd9014130fc585285fd279538f84e18c"
+                         },
+                         {
+                             "path":  "examples/case-studies/native-editable/screenshots/slide-06.png",
+                             "sha256":  "9bec751977cccb8183708936d5de8142910df52eeacbaafbb6387042be83afa5"
+                         },
+                         {
+                             "path":  "examples/case-studies/portfolio-minimal/deck-plan.json",
+                             "sha256":  "e9d45d96992ba8c77531a2a2bee22823f6e8a45c50a04da6a3026ddf035fbf33"
+                         },
+                         {
+                             "path":  "examples/case-studies/portfolio-minimal/index.html",
+                             "sha256":  "651e669adc5b540a6e120f40a001adf96f1b0cf1bf0498140fc956f1d73264a0"
+                         },
+                         {
+                             "path":  "examples/case-studies/portfolio-minimal/qa-report.md",
+                             "sha256":  "7879deb997d0f2e258d69f545ad89de2558e4d5c60c94b388e941515d4fc6bc6"
+                         },
+                         {
+                             "path":  "examples/case-studies/portfolio-minimal/images/04-pack-surface.svg",
+                             "sha256":  "cea5c19e7a30f3e80e8d78e307483dde9263460c8fb510658b4dcc49a2ddedc6"
+                         },
+                         {
+                             "path":  "examples/case-studies/portfolio-minimal/screenshots/contact-sheet.html",
+                             "sha256":  "dfdec73b24c2a98c360750283de262b1409fc1e90d7bc0736675e03fa948c1cc"
+                         },
+                         {
+                             "path":  "examples/case-studies/portfolio-minimal/screenshots/contact-sheet.png",
+                             "sha256":  "b2528a811f44a909d57a490760ecc20a509bb2584cd243e78736623d94d399fb"
+                         },
+                         {
+                             "path":  "examples/case-studies/portfolio-minimal/screenshots/contact-sheet.svg",
+                             "sha256":  "5cc45bc229b7ce6164bffd4aaca0c5eab4a28ba79b174c3820c43845d106294e"
+                         },
+                         {
+                             "path":  "examples/case-studies/portfolio-minimal/screenshots/slide-01.png",
+                             "sha256":  "bb209b2a51fb63ff151a4db35b012e8ddf448ad8637f08a350fcde1ae4659345"
+                         },
+                         {
+                             "path":  "examples/case-studies/portfolio-minimal/screenshots/slide-01.svg",
+                             "sha256":  "c2561520c1147647d9108ed791f94e99be1c6c475ddc763a44d7e2ac1f162791"
+                         },
+                         {
+                             "path":  "examples/case-studies/portfolio-minimal/screenshots/slide-02.png",
+                             "sha256":  "6f48fdfc632ba48749b3374ce37c0d23b149635e5ab57b01577ad22c023892ee"
+                         },
+                         {
+                             "path":  "examples/case-studies/portfolio-minimal/screenshots/slide-03.png",
+                             "sha256":  "49d48e8767ceb4a87591b1b940847888ad966f96492d89835242ef4d0a43cccb"
+                         },
+                         {
+                             "path":  "examples/case-studies/portfolio-minimal/screenshots/slide-04.png",
+                             "sha256":  "7a93224ed3d7643759af91ddd8731949743ff955a3ebcb4fd469e0073c5bbc7f"
+                         },
+                         {
+                             "path":  "examples/case-studies/portfolio-minimal/screenshots/slide-05.png",
+                             "sha256":  "3e10ca9f372b91ecbc107948e88a2d3a6f02a47ff9c11f9ed72dd12ad11c389f"
+                         },
+                         {
+                             "path":  "examples/case-studies/portfolio-minimal/screenshots/slide-06.png",
+                             "sha256":  "1d1453e0e2583587f225c3d1d97d7a42c461078b6f276f733b7feae8ab86f269"
+                         },
+                         {
+                             "path":  "examples/case-studies/portfolio-minimal/screenshots/slide-07.png",
+                             "sha256":  "234493e7840e9ab6f7c0b88ad1a8e42d0db84981153eddf7265a23144ccca5e5"
+                         },
+                         {
+                             "path":  "examples/case-studies/portfolio-minimal/screenshots/slide-08.png",
+                             "sha256":  "8c226f8cf9531116b1944ce6d669585e33dba5e8f4dc5e4a2e273358170e2f09"
+                         },
+                         {
+                             "path":  "examples/case-studies/portfolio-minimal/screenshots/slide-09.png",
+                             "sha256":  "69dfab7eff93210537f26a7470b984c64134843a730199395f3635c8bbb6313c"
+                         },
+                         {
+                             "path":  "examples/case-studies/portfolio-minimal/screenshots/slide-10.png",
+                             "sha256":  "755794ce3c5f137a429bd354d870b28590beb88121294fb9b2568651b42cbcb4"
+                         },
+                         {
+                             "path":  "examples/case-studies/portfolio-minimal/screenshots/slide-11.png",
+                             "sha256":  "1637ff2f16f38440b745b502f26e1689a3046e0fdaa3b4c312a7020aa16ce59b"
+                         },
+                         {
+                             "path":  "examples/case-studies/portfolio-minimal/screenshots/slide-12.png",
+                             "sha256":  "895ff6ba0994455777117479606caf03173ed100f0a21e44ada438ab52a15164"
+                         },
+                         {
+                             "path":  "examples/failure-fixtures/html/missing-image-slot/index.html",
+                             "sha256":  "59cde8155c5f0927d16413dc67af026a20821f6aa3c4fbfb50baa25b9fcefe8b"
+                         },
+                         {
+                             "path":  "examples/failure-fixtures/html/missing-layout/index.html",
+                             "sha256":  "68ed1a778a3ff94632647a5e4f9380a831dcd30bc3304b10b25e12ea9e1ee62c"
+                         },
+                         {
+                             "path":  "examples/failure-fixtures/html/slide-count-mismatch/deck-plan.json",
+                             "sha256":  "7ba53f2d918e7c955bfb45e0f929300154cc8fe5c66f5b17a0f57177c7cf5fce"
+                         },
+                         {
+                             "path":  "examples/failure-fixtures/html/slide-count-mismatch/index.html",
+                             "sha256":  "8138884b57a4b4f85d3c54fa4097fedadaf83e96f9226f385e167e4f2de79609"
+                         },
+                         {
+                             "path":  "examples/failure-fixtures/html/unresolved-marker/index.html",
+                             "sha256":  "98c49662232a0ceeaf36dad95f975ba5adc81a9136b007a9ea99bbb5549cda79"
+                         },
+                         {
+                             "path":  "examples/sample-html-deck/deck-plan.json",
+                             "sha256":  "5a0ee816d0a0777861cd726e8d70cb599f66ec4284ba52cf82ed1bbec9d095f2"
+                         },
+                         {
+                             "path":  "examples/sample-html-deck/index.html",
+                             "sha256":  "895c8980a10527d550257eb85d7267f1e4b0033e63839b2c63faab31fa3fe271"
+                         },
+                         {
+                             "path":  "references/benchmark-quality-gates.md",
+                             "sha256":  "ee6cbd593058a8387aaf9c073d1b26e3e9d60101d4b3ec93c1d1d461b793e708"
+                         },
+                         {
+                             "path":  "references/benchmark-synthesis.md",
+                             "sha256":  "e5d441cb8f195ad7ded8dd80a339d4b5f8f6012f384c24d3c571aff4ed5d1e7b"
+                         },
+                         {
+                             "path":  "references/design-systems.md",
+                             "sha256":  "6d7ecc7bc68ef35f7fcf0f2ed5c7bac592b10b61afa082bc6583909094caecec"
+                         },
+                         {
+                             "path":  "references/engine-routing.md",
+                             "sha256":  "b3b8455180bcb00bac923ec2b3df61641f9bf0d7bb4553a50996a3c706931f9a"
+                         },
+                         {
+                             "path":  "references/html-deck-recipes.md",
+                             "sha256":  "580e4d1b8ca80fc292deb63ad4864a5c02fa3e7bafd8c7aef5a5d4a2cbb2bdb0"
+                         },
+                         {
+                             "path":  "references/html-production-lock.md",
+                             "sha256":  "9b39be7d68bb26ffe4ebc4cc30344a7b20edaa87838ceac1087563c97b361d32"
+                         },
+                         {
+                             "path":  "references/html-visual-systems.md",
+                             "sha256":  "6703918aecddaa2bcf780a02e13cc0edb2ccd6c44528af3f66e2bcd348f6e953"
+                         },
+                         {
+                             "path":  "references/image-first-recipes.md",
+                             "sha256":  "c787de652dd6aaf04e055dbfac34b262bdb5ef90f1889b29e4fa443b407d0abd"
+                         },
+                         {
+                             "path":  "references/native-pptx-recipes.md",
+                             "sha256":  "042f7dc3a0d82eb7ee7143aa82b17b30c12cca72c907f5bee342bf7cd93caf39"
+                         },
+                         {
+                             "path":  "references/open-source-product.md",
+                             "sha256":  "f6ff20c97b6b01cd8747845023c7b4c78fd3abf7aa3166cfd06fb84b965dbfe7"
+                         },
+                         {
+                             "path":  "references/qa-rubric.md",
+                             "sha256":  "c756326bc85a02d67d49d85bc6a8aa1c87a33badfc342caa818fadb975145a2d"
+                         },
+                         {
+                             "path":  "references/story-architecture.md",
+                             "sha256":  "2aafe371909682d6c20683c4d7661a1630efd615227cb2b55395da9ff0facf94"
+                         },
+                         {
+                             "path":  "references/style-prompt-intake.md",
+                             "sha256":  "27ab7c9b2fbb31a7d5cad9937d0f3c3bd846570a0072794b9f48c6e3259fd28a"
+                         },
+                         {
+                             "path":  "references/style-template-library.md",
+                             "sha256":  "b9f186b07f487d027d0cfec3590ee3540ed9eef9402068140cc003b529b6aac8"
+                         },
+                         {
+                             "path":  "references/template-replication.md",
+                             "sha256":  "7ac95247b7829989a1908b74b5eb33e46f97f7d4210a99560209fc1e78da2ac2"
+                         },
+                         {
+                             "path":  "scripts/build_native_pptx.mjs",
+                             "sha256":  "deb790c071a050f4f2ff046be35054b38fc4c8216319d4486d9bd10bc224dbba"
+                         },
+                         {
+                             "path":  "scripts/check_failure_fixtures.py",
+                             "sha256":  "07e5f02917139580a19e7f74d25ffc16a141ea446efc6c4c953c9a7f83bf9d20"
+                         },
+                         {
+                             "path":  "scripts/check_html_qa_artifacts.py",
+                             "sha256":  "ef1ae82905663466cf0491a143bcbbd0a36422fc215bdfae6143ffa2bd1e1f04"
+                         },
+                         {
+                             "path":  "scripts/check_native_pptx_case.py",
+                             "sha256":  "09158c078e4367f9624ab99325efaea61561d00f1f7d88057063d77450baa61a"
+                         },
+                         {
+                             "path":  "scripts/check_pptx_editability.py",
+                             "sha256":  "721d5771db6cdbaa11832d7bffb895ab8052343db638d69b3b8527ad6d6b6848"
+                         },
+                         {
+                             "path":  "scripts/check_repo.py",
+                             "sha256":  "f0225b572d4755b299b3c808598d0d9fe75a629d7518138ffdef3e845533a348"
+                         },
+                         {
+                             "path":  "scripts/check_signature_pack.py",
+                             "sha256":  "edde9b73dddd428f3a570376393e1bf53b1c49f65dfe7f5739d2fc49fa4f4147"
+                         },
+                         {
+                             "path":  "scripts/extract_pptx_text.py",
+                             "sha256":  "fca918d091cefdf85a393b5e0e1ab2e65fd251c2d6e817dc109c76688b7c8233"
+                         },
+                         {
+                             "path":  "scripts/init_deck_project.py",
+                             "sha256":  "87a50b98829883dfc293f2e6b1a21eac1cbca3787d7b65a7516625d34e5e4985"
+                         },
+                         {
+                             "path":  "scripts/install_skill.py",
+                             "sha256":  "d657043b4e0171f7948ac7eb1eaeae933d6136965315fd6e4932bd00caf42b94"
+                         },
+                         {
+                             "path":  "scripts/probe_pptx_editability.py",
+                             "sha256":  "baf097a7864f05b781c8ead5f63ac81cdbc1cc5120c5c516853e4096e4152586"
+                         },
+                         {
+                             "path":  "scripts/run_checks.py",
+                             "sha256":  "4bd677e0dcab1918e09f77b6ebff9acb4fd8cc0c198fac4de6df5d7c41c8cbdd"
+                         },
+                         {
+                             "path":  "scripts/validate_deck_plan.py",
+                             "sha256":  "6bcbed8b313294ae22f19ed5a8e8e7a056f574c40546dbeb3baf5979139935b1"
+                         },
+                         {
+                             "path":  "scripts/validate_html_deck.py",
+                             "sha256":  "6ec10f48b6d73c30d2986ccf86da09bb9684f25481e570e506b9f850b7aec7e8"
+                         }
+                     ],
+    "source_code_executed":  false,
+    "plugin_or_mcp_registered":  false,
+    "dependencies_auto_installed":  false,
+    "automatic_updates":  false,
+    "wrapper":  "Locally authored SKILL.md references an unchanged source tree outside automatic skill discovery"
+}

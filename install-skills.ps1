@@ -51,6 +51,31 @@ function Sync-SkillsToTarget {
   Write-Host "  [OK] ${Label}: $synced skill(s) synced$note" -ForegroundColor Green
 }
 
+function Sync-AgentsToTarget {
+  param(
+    [string]$Label,
+    [string]$SourceDir,
+    [string]$TargetRoot
+  )
+  if (-not (Test-Path $SourceDir)) { return }
+  $AgentFiles = Get-ChildItem -Path $SourceDir -File
+  if ($AgentFiles.Count -eq 0) { return }
+  New-Item -ItemType Directory -Force -Path $TargetRoot | Out-Null
+  $synced = 0
+  $skipped = 0
+  foreach ($f in $AgentFiles) {
+    $dest = Join-Path $TargetRoot $f.Name
+    if ((Test-Path $dest) -and $SkipExisting) {
+      $skipped++
+      continue
+    }
+    Copy-Item -Path $f.FullName -Destination $dest -Force
+    $synced++
+  }
+  $note = if ($skipped -gt 0) { " ($skipped existing preserved)" } else { "" }
+  Write-Host "  [OK] ${Label}: $synced agent(s) synced$note" -ForegroundColor Green
+}
+
 if ($ProjectPath -ne "") {
   $ResolvedProj = (Resolve-Path $ProjectPath).Path
   Write-Host "Installing $($SkillFolders.Count) skill(s) into project: $ResolvedProj`n" -ForegroundColor Cyan
@@ -66,6 +91,9 @@ if ($ProjectPath -ne "") {
     New-Item -ItemType Directory -Force -Path $SteerDir | Out-Null
     Copy-Item $AgentsMd (Join-Path $SteerDir "presentation-skills.md") -Force
   }
+
+  Sync-AgentsToTarget -Label ".agents\agents" -SourceDir (Join-Path $RepoRoot ".agents\agents") -TargetRoot (Join-Path $ResolvedProj ".agents\agents")
+  Sync-AgentsToTarget -Label ".kiro\agents"   -SourceDir (Join-Path $RepoRoot ".kiro\agents")   -TargetRoot (Join-Path $ResolvedProj ".kiro\agents")
 } else {
   Write-Host "Installing $($SkillFolders.Count) skill(s) globally for user: $env:USERPROFILE`n" -ForegroundColor Cyan
   Sync-SkillsToTarget -Label "Universal (~/.agents/skills)"       -TargetRoot "$env:USERPROFILE\.agents\skills"
@@ -89,6 +117,9 @@ if ($ProjectPath -ne "") {
   if (Test-Path "$env:USERPROFILE\.kiro\crew") {
     Sync-SkillsToTarget -Label "KiroCrew (~/.kiro/crew/skills)"   -TargetRoot "$env:USERPROFILE\.kiro\crew\skills" -PreserveExisting $true
   }
+
+  Sync-AgentsToTarget -Label "Universal Agents (~/.agents/agents)" -SourceDir (Join-Path $RepoRoot ".agents\agents") -TargetRoot "$env:USERPROFILE\.agents\agents"
+  Sync-AgentsToTarget -Label "Kiro Agents (~/.kiro/agents)"        -SourceDir (Join-Path $RepoRoot ".kiro\agents")   -TargetRoot "$env:USERPROFILE\.kiro\agents"
 }
 
 Write-Host "`nDone! All AI agents on this machine are ready to use the $($SkillFolders.Count) skills." -ForegroundColor Cyan

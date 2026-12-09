@@ -1,6 +1,6 @@
 # AI Agent Skills Arsenal
 
-A cross-AI collection of **22 specialized Agent Skills (`SKILL.md`)** for building **self-contained, zero-dependency interactive HTML presentations**, live browser-native simulators, production UI/UX design systems, and animated HTML+SVG architecture diagrams.
+A cross-AI collection of **347 specialized Agent Skills (`SKILL.md`)** and **2 custom Agent definitions** covering interactive HTML presentations, UI/UX design systems, animated SVG/3D/video pipelines, Google Cloud & GKE engineering, Genkit/Remotion/Three.js/GSAP, PowerPoint/Docs/Sheets workflows, and trading/automation agents.
 
 Designed for **one-command installation** across every major AI coding and desktop agent:
 - **Google Antigravity / Gemini CLI**
@@ -15,7 +15,7 @@ Designed for **one-command installation** across every major AI coding and deskt
 
 ```mermaid
 flowchart LR
-    Repo["ai-agent-skills-arsenal\n(.agents/skills/ — 22 Skills)"] --> Installer["install-skills.py / .ps1 / .sh"]
+    Repo["ai-agent-skills-arsenal\n(.agents/skills/ — 347 Skills\n.agents/agents/ & .kiro/agents/)"] --> Installer["install-skills.py / .ps1 / .sh"]
     Installer --> Universal["Universal Hub\n~/.agents/skills/\n(Cursor, Windsurf, Copilot, OpenCode)"]
     Installer --> Antigravity["Google Antigravity\n~/.gemini/config/plugins/\nhtml-presentation-studio/"]
     Installer --> Claude["Claude Code & Desktop\n~/.claude/skills/"]
@@ -53,7 +53,7 @@ cd ai-agent-skills-arsenal
   npx skills add itsmhp/ai-agent-skills-arsenal
   ```
 
-Once installed, all 22 skills are available **globally** across every project and workspace on your machine.
+Once installed, all 347 skills and custom agents are available **globally** across every project and workspace on your machine.
 
 ---
 
@@ -109,7 +109,18 @@ flowchart TD
 
 ---
 
-## Complete Catalog (22 Skills)
+## Custom Agents Included (2 Agents)
+
+| Agent | Path | Target Platform | Purpose |
+| :--- | :--- | :--- | :--- |
+| **`trade-planner`** | `.agents/agents/trade-planner.yaml` | Universal (`~/.agents/agents/`) | MetaTrader 5 pending order planner paired with `pending-order-planner` skill. |
+| **`9remote`** | `.kiro/agents/9remote.json` | Kiro CLI (`~/.kiro/agents/`) | 9Remote lifecycle notification hooks for Kiro CLI. |
+
+---
+
+## Core Interactive Presentation Catalog (22 Flagship Skills + 325 Extended Skills)
+
+Run `python install-skills.py --list` to browse all **347 skills** in the repository (including Google Cloud / GKE / BigQuery / Spanner, Genkit, Remotion, Three.js, GSAP, Antislop, BRI PowerPoint, Tavily, Figma, and more). Below are the 22 flagship presentation & visual craft skills:
 
 ### 1. Flagship Interactive Presentation Engine
 | Skill | Primary Purpose |

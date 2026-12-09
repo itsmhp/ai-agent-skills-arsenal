@@ -1,0 +1,158 @@
+﻿{
+    "source":  "https://github.com/op7418/guizang-ppt-skill",
+    "commit":  "c91369c449d34755d320a8b81d0734000d99d1ab",
+    "installed_at":  "2026-09-15T14:19:01.1291705+07:00",
+    "excluded":  [
+                     ".git",
+                     ".github",
+                     "skill-fuse"
+                 ],
+    "upstream_skill_sha256":  "BE0D3B32CFCB95925362706805477EB8BAAB7A1CE3B9A3FD037E5C5EE139DF5E",
+    "license":  "AGPL-3.0; LICENSE retained",
+    "files":  [
+                  {
+                      "path":  ".gitignore",
+                      "sha256":  "337C0472C0BE84BBDF2B483A8E10E891BA37951A14CB8008BB2339F536525B7C"
+                  },
+                  {
+                      "path":  "CONTRIBUTING.md",
+                      "sha256":  "FE833C8416DD23AEC365FFF181170CB70A3FD33F685FEFD8977FFA8318BE5FC2"
+                  },
+                  {
+                      "path":  "LICENSE",
+                      "sha256":  "E0EEDBA615D5CD1B986AFB6C5B3A4B1AE33713E7E9DC74D19DAEC5E3221F9D2E"
+                  },
+                  {
+                      "path":  "README.en.md",
+                      "sha256":  "0E19EDEF98E3724F94EF44F149C0934299A8F8C49F40150C68E880BBBA2D362E"
+                  },
+                  {
+                      "path":  "README.md",
+                      "sha256":  "DF73B5FD4725A601BEB23C59A2D2D13066A0F5F69D656DD0603C284B0ED2B28C"
+                  },
+                  {
+                      "path":  "SKILL.md",
+                      "sha256":  "BE0D3B32CFCB95925362706805477EB8BAAB7A1CE3B9A3FD037E5C5EE139DF5E"
+                  },
+                  {
+                      "path":  "SPONSORS.md",
+                      "sha256":  "FF3D7399F903AEC3E070B63EFED8BDADBABFCACDF3D00E2AAF43DF5360B2F551"
+                  },
+                  {
+                      "path":  "UPSTREAM_SKILL.md",
+                      "sha256":  "BE0D3B32CFCB95925362706805477EB8BAAB7A1CE3B9A3FD037E5C5EE139DF5E"
+                  },
+                  {
+                      "path":  "assets/motion.min.js",
+                      "sha256":  "F5B5BF27B7024C1FA0469BEC5829B4C20FB1B16CA888BCAE61F03699F31A367D"
+                  },
+                  {
+                      "path":  "assets/ppt-skill-showcase.png",
+                      "sha256":  "59123F156FA7F30617C754D551CD56B1343224EB005E3BD98ECF3CF3A09EACB4"
+                  },
+                  {
+                      "path":  "assets/template-swiss.html",
+                      "sha256":  "EE7490D6AA7218F98BBF5D1A78686D143EB8798DCAF66364D31D9922344D2FD2"
+                  },
+                  {
+                      "path":  "assets/template.html",
+                      "sha256":  "F74DBD8C518ABC0121A6A982FC069B33F9B0C163995AC53A359934012241C1EE"
+                  },
+                  {
+                      "path":  "assets/screenshot-backgrounds/style-a/dune.webp",
+                      "sha256":  "6456386EA5B98BDD43FBEF7E3C80B2527131F5580C3972AAFF3D9A7A596031C0"
+                  },
+                  {
+                      "path":  "assets/screenshot-backgrounds/style-a/forest-ink.webp",
+                      "sha256":  "E6F9DF859806344533B7425C64AED82E3DFBE1450CCB5FCCBECDCA9BE0E3CFD2"
+                  },
+                  {
+                      "path":  "assets/screenshot-backgrounds/style-a/indigo-porcelain.webp",
+                      "sha256":  "BB935571900303AE9D5FEBD04E1598E091BDF5BBDABD8766F8B108BAAA5638F8"
+                  },
+                  {
+                      "path":  "assets/screenshot-backgrounds/style-a/kraft-paper.webp",
+                      "sha256":  "0637A027068C2F14FACBFCA802EFE98ED9BD35FD15BDFC47B65CDDD53A054D9A"
+                  },
+                  {
+                      "path":  "assets/screenshot-backgrounds/style-a/monocle-classic.webp",
+                      "sha256":  "96C4EDC98C1FACB6C5F4D636F2C80D2BFD073F8B510075A4A4959F3C55ACCDF0"
+                  },
+                  {
+                      "path":  "assets/screenshot-backgrounds/style-b/ikb-dot-gradient.webp",
+                      "sha256":  "D0C43B937F1E61031FB5FF9DAF5E91FD5032EBA3CC72F40ABD93B0D93C2FD092"
+                  },
+                  {
+                      "path":  "assets/screenshot-backgrounds/style-b/lemon-green-dot-shadow.webp",
+                      "sha256":  "629EB0B45381D22BBC6A581D37CFC6C4A0E371570B8F8896619562A1420AB81C"
+                  },
+                  {
+                      "path":  "assets/screenshot-backgrounds/style-b/lemon-grid.webp",
+                      "sha256":  "41391448C19C5D52C7F35E953F0A9172D3272F1934E1C597987014BBA2E50CEF"
+                  },
+                  {
+                      "path":  "assets/screenshot-backgrounds/style-b/safety-orange-halftone.webp",
+                      "sha256":  "324DF63073F53B58A6424F8A56BEECC66CFA28AA4831315D7F19E135780579A6"
+                  },
+                  {
+                      "path":  "docs/unification-plan.md",
+                      "sha256":  "125EE1C3F496389DD602BD95E1C0C2C6A5EE249A7BC18A2707602278FC783492"
+                  },
+                  {
+                      "path":  "references/checklist.md",
+                      "sha256":  "151CA0B81090E7DD4E044B37827999B6F80A1A899B9E49CB7456FB474450E683"
+                  },
+                  {
+                      "path":  "references/components.md",
+                      "sha256":  "40CAE13D711717B0BC3813A225E0ED9877235E5C71B5F544823FEE6B81E05475"
+                  },
+                  {
+                      "path":  "references/image-prompts.md",
+                      "sha256":  "1E2D3C9B34C52384C15023CABE5B55A559B5FBAD0A3982F49CF93B7A70AB30DB"
+                  },
+                  {
+                      "path":  "references/layouts-swiss.md",
+                      "sha256":  "A4F7B5181F96147BB2B334F2A9531B0B812EAE499038490CF31317A8B5764C65"
+                  },
+                  {
+                      "path":  "references/layouts.md",
+                      "sha256":  "E576E0076124AABC24D966B1159F4156599265D6804943D6B99BBB1A697D7308"
+                  },
+                  {
+                      "path":  "references/presenter-mode.md",
+                      "sha256":  "00139AEB3B5BEE72E3296C01724933E1A46396CCBA654E7C0421F886F2D4292A"
+                  },
+                  {
+                      "path":  "references/screenshot-framing.md",
+                      "sha256":  "9204BE7FA9D5B39FF2EE1F97EF0C30CE9DA616A0DDBAB2FD36F6A9C9CFE46CEE"
+                  },
+                  {
+                      "path":  "references/swiss-layout-lock.md",
+                      "sha256":  "FA56079E686D98FC65262A7AAC5C5DE1DC333BDA23578B72198132ED51448CD0"
+                  },
+                  {
+                      "path":  "references/swiss-map-component.md",
+                      "sha256":  "828C2A4458CC9412B89903E5623869B71485F2BD6B5695FEF9E6912E30718D42"
+                  },
+                  {
+                      "path":  "references/themes-swiss.md",
+                      "sha256":  "1C3FFCE8034A7926035FD75CC8C7F188CC18FD1AD92F04B71D4AC88C6AD118BB"
+                  },
+                  {
+                      "path":  "references/themes.md",
+                      "sha256":  "7C9627556F8D04600EFC61E2FB17F73AF6EE7739B9EDC9457D10B35D98ED3569"
+                  },
+                  {
+                      "path":  "scripts/check-presenter-runtime-sync.mjs",
+                      "sha256":  "8B45837C04122B3A21DAD081D6DC82F39A90118F0848DA4E39723D68AD60FA13"
+                  },
+                  {
+                      "path":  "scripts/validate-presenter-mode.mjs",
+                      "sha256":  "EF509430349E0FBE023CF15765F799624B29A8956C86A0B2E46E60B72EBDA2EA"
+                  },
+                  {
+                      "path":  "scripts/validate-swiss-deck.mjs",
+                      "sha256":  "ADCDA905B34A3D8E2150C9C00A6D4604FE4B24C964B1064E44DFFD240B1E8670"
+                  }
+              ]
+}
