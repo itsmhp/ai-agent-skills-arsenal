@@ -55,6 +55,10 @@ cd ai-agent-skills-arsenal
 
 Once installed, all 347 skills and custom agents are available **globally** across every project and workspace on your machine.
 
+> **Panduan Lengkap, Pengelompokan & Combo Skill (dengan Diagram Mermaid):**
+> - [**SKILLS_GUIDE.md**](./SKILLS_GUIDE.md) — Peta ekosistem 4 pilar / 14 domain, *Decision Tree* "Mau bikin apa -> pakai skill apa", 12 resep combo terbaik (*Power Combos*), Matriks Sinergi, dan template prompt siap pakai.
+> - [**SKILLS_CATALOG.md**](./SKILLS_CATALOG.md) — Direktori lengkap seluruh **347 skill + 2 agent** beserta fungsi dan rekomendasi pasangan combo masing-masing.
+
 ---
 
 ## Advanced Installer Options (`install-skills.py`)
